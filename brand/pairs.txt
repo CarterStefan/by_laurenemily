@@ -1,0 +1,45 @@
+# By.LaurenEmily: every text and background pairing the site uses.
+# Check with: node ~/.claude/skills/brand-kit/scripts/contrast.mjs brand/tokens.css brand/pairs.txt
+
+# Body text
+--color-text-primary on --color-surface-page
+--color-text-primary on --color-surface-raised
+--color-text-primary on --color-surface-field
+--color-text-muted on --color-surface-page
+--color-text-muted on --color-surface-raised
+--color-text-muted on --color-surface-field
+
+# Links and accent text
+--color-accent on --color-surface-page
+--color-accent on --color-surface-raised
+--color-accent on --color-surface-field
+
+# Buttons and call-to-action band
+--color-accent-text on --color-accent
+--color-accent-text on --color-accent-hover
+--color-accent on --color-accent-text
+
+# Footer and other dark ground
+--color-text-on-inverse on --color-surface-inverse
+--color-text-on-inverse-muted on --color-surface-inverse
+
+# Over photos (the scrim adds more contrast on top of this)
+--color-text-on-photo on --color-surface-photo
+
+# Sage fill: deep pine text may sit on it (tags, ornaments)
+--color-text-primary on --color-surface-fill
+
+# Feedback
+--color-success on --color-surface-page
+--color-success on --color-success-surface
+--color-error on --color-surface-page
+--color-error on --color-error-surface
+
+# Things that must be seen but are not text
+--color-border-strong on --color-surface-page ui
+--color-border-strong on --color-surface-field ui
+--color-focus on --color-surface-page ui
+--color-focus on --color-surface-raised ui
+--color-accent on --color-surface-page ui
+--color-text-on-photo on --color-accent
+--color-text-on-photo on --color-accent ui

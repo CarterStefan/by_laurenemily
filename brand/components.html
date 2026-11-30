@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Components | By.LaurenEmily brand kit</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="../css/fonts.css">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="kit.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="olive-sprig" viewBox="0 0 120 48">
+    <path d="M4 40 C 30 34, 62 22, 116 8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+    <g fill="currentColor">
+      <ellipse cx="22" cy="31" rx="9" ry="3.2" transform="rotate(-38 22 31)"/>
+      <ellipse cx="30" cy="40" rx="9" ry="3.2" transform="rotate(14 30 40)"/>
+      <ellipse cx="46" cy="24" rx="10" ry="3.4" transform="rotate(-42 46 24)"/>
+      <ellipse cx="55" cy="33" rx="10" ry="3.4" transform="rotate(8 55 33)"/>
+      <ellipse cx="72" cy="15" rx="10" ry="3.4" transform="rotate(-46 72 15)"/>
+      <ellipse cx="81" cy="25" rx="10" ry="3.4" transform="rotate(2 81 25)"/>
+      <ellipse cx="100" cy="8" rx="9" ry="3.1" transform="rotate(-30 100 8)"/>
+    </g>
+  </symbol>
+</svg>
+
+<!-- ============ Header (live, responsive) ============ -->
+<header class="site-header">
+  <div class="container site-header__bar">
+    <a class="wordmark" href="#">By.LaurenEmily</a>
+    <nav class="nav-inline" aria-label="Main">
+      <ul>
+        <li><a href="#" aria-current="page">Treatments</a></li>
+        <li><a href="#">Mums-to-be</a></li>
+        <li><a href="#">Your first visit</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Reviews</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+      <a class="btn" href="#">Book on Fresha</a>
+    </nav>
+    <div class="site-header__actions">
+      <a class="btn" href="#">Book</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">
+        <span class="nav-toggle__icon" aria-hidden="true"></span><span>Menu</span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu-wrap" id="mobile-menu" hidden>
+    <nav class="container mobile-menu" aria-label="Main">
+      <ul>
+        <li><a href="#" aria-current="page">Treatments and prices</a></li>
+        <li><a href="#">Mums and mums-to-be</a></li>
+        <li><a href="#">Your first visit</a></li>
+        <li><a href="#">About Lauren</a></li>
+        <li><a href="#">The pod</a></li>
+        <li><a href="#">Reviews</a></li>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#">Gift vouchers</a></li>
+        <li><a href="#">Contact and finding me</a></li>
+      </ul>
+      <a class="btn" href="#">Book on Fresha</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ Hero ============ -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero__media">
+      <div class="photo-placeholder"><span class="photo-placeholder__label">Photo: the pod door (full-size original from Lauren)</span></div>
+    </div>
+    <div class="container hero__content">
+      <svg class="ornament" viewBox="0 0 120 48" aria-hidden="true" focusable="false"><use href="#olive-sprig"/></svg>
+      <h1 class="hero__title" id="hero-title">Your little space to slow down</h1>
+      <p class="hero__lead">Results-focused skincare in a quiet garden pod in Stafford.</p>
+      <div class="hero__actions">
+        <a class="btn" href="#">Book on Fresha</a>
+        <a class="btn btn--ghost-light" href="#">Your first visit</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="container kit-head">
+    <p class="kit-label">By.LaurenEmily brand kit | Direction: Celadon Sage | v1.0, November 2026</p>
+    <h2>Components</h2>
+    <p class="muted">Every part of the site, built from <code>tokens.css</code>. The header and hero above are live: resize the window to see the phone menu. Words marked as samples are placeholders, not final copy.</p>
+  </div>
+
+  <!-- ============ Type ============ -->
+  <section class="kit-section" aria-labelledby="k-type">
+    <div class="container">
+      <h2 id="k-type">Type</h2>
+      <p class="kit-note">Gilda Display for headings, quotes and the wordmark. Figtree for everything else. Phone sizes first; headings step up one size from 768px.</p>
+      <div class="type-row"><span class="type-row__spec">Hero | Gilda Display | 40 to 68px fluid</span><p class="display" style="font-size: var(--text-hero)">Rest, then glow</p></div>
+      <div class="type-row"><span class="type-row__spec">h1 | Gilda Display | 38px, 48px wide</span><h1>Treatments and prices</h1></div>
+      <div class="type-row"><span class="type-row__spec">h2 | Gilda Display | 30px, 38px wide</span><h2>Your first visit</h2></div>
+      <div class="type-row"><span class="type-row__spec">h3 | Gilda Display | 24px, 30px wide</span><h3>What happens on the day</h3></div>
+      <div class="type-row"><span class="type-row__spec">h4 | Gilda Display | 20px</span><h4>Do I need to bring anything?</h4></div>
+      <div class="type-row"><span class="type-row__spec">Lead | Figtree 400 | 20px</span><p class="lead">Sample copy. I'm Lauren, and this is my little garden pod. Come in, get comfy, and let's look after your skin.</p></div>
+      <div class="type-row"><span class="type-row__spec">Body | Figtree 400 | 17px, line height 1.6</span><p>Sample copy. Before every treatment we'll have a quick chat about your skin, what it needs and how you'd like to feel afterwards. There's no rush, and no pressure to buy anything. <a href="#">Read about your first visit</a>.</p></div>
+      <div class="type-row"><span class="type-row__spec">Bold | Figtree 600 | labels, buttons, prices</span><p><strong>Mon and Fri 10am to 8pm</strong></p></div>
+      <div class="type-row"><span class="type-row__spec">Small print | Figtree 400 | 13px, muted</span><p class="small">The full address is sent to you when you book.</p></div>
+    </div>
+  </section>
+
+  <!-- ============ Buttons ============ -->
+  <section class="kit-section" aria-labelledby="k-buttons">
+    <div class="container">
+      <h2 id="k-buttons">Buttons</h2>
+      <p class="kit-note">One primary button per section, almost always "Book on Fresha". All buttons are at least 44px tall. The hover and focus examples are fixed so you can see them; on the site they appear on hover and keyboard focus.</p>
+      <div class="kit-row"><p class="kit-row__label">Primary: default, hover, focus, disabled</p>
+        <a class="btn" href="#">Book on Fresha</a>
+        <a class="btn is-hover" href="#" tabindex="-1">Book on Fresha</a>
+        <a class="btn is-focus" href="#" tabindex="-1">Book on Fresha</a>
+        <button class="btn" type="button" disabled>Fully booked</button>
+      </div>
+      <div class="kit-row"><p class="kit-row__label">Secondary: default, hover, focus, disabled</p>
+        <a class="btn btn--secondary" href="#">More about this facial</a>
+        <a class="btn btn--secondary is-hover" href="#" tabindex="-1">More about this facial</a>
+        <a class="btn btn--secondary is-focus" href="#" tabindex="-1">More about this facial</a>
+        <button class="btn btn--secondary" type="button" disabled>More about this facial</button>
+      </div>
+      <div class="kit-row"><p class="kit-row__label">Text button: default, hover, focus, disabled</p>
+        <a class="btn btn--text" href="#">See all treatments</a>
+        <a class="btn btn--text is-hover" href="#" tabindex="-1">See all treatments</a>
+        <a class="btn btn--text is-focus" href="#" tabindex="-1">See all treatments</a>
+        <button class="btn btn--text" type="button" disabled>See all treatments</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Navigation ============ -->
+  <section class="kit-section" aria-labelledby="k-nav">
+    <div class="container">
+      <h2 id="k-nav">Navigation</h2>
+      <p class="kit-note">Screens 1024px and wider show six main links and the Book button (see the top of this page). Phones show the wordmark, a Book button and Menu, which opens every page. Below is the phone menu, open.</p>
+      <div class="kit-frame">
+        <div class="site-header__bar container">
+          <span class="wordmark">By.LaurenEmily</span>
+          <button class="nav-toggle" type="button" aria-expanded="true" tabindex="-1"><span class="nav-toggle__icon" aria-hidden="true"></span><span>Close</span></button>
+        </div>
+        <div class="container mobile-menu">
+          <ul>
+            <li><a href="#" aria-current="page" tabindex="-1">Treatments and prices</a></li>
+            <li><a href="#" tabindex="-1">Mums and mums-to-be</a></li>
+            <li><a href="#" tabindex="-1">Your first visit</a></li>
+            <li><a href="#" tabindex="-1">About Lauren</a></li>
+            <li><a href="#" tabindex="-1">The pod</a></li>
+            <li><a href="#" tabindex="-1">Reviews</a></li>
+            <li><a href="#" tabindex="-1">FAQ</a></li>
+            <li><a href="#" tabindex="-1">Gift vouchers</a></li>
+            <li><a href="#" tabindex="-1">Contact and finding me</a></li>
+          </ul>
+          <a class="btn" href="#" tabindex="-1">Book on Fresha</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Cards ============ -->
+  <section class="kit-section" aria-labelledby="k-cards">
+    <div class="container">
+      <h2 id="k-cards">Treatment cards</h2>
+      <p class="kit-note">Every treatment gets its own Book on Fresha button that links straight to that service. Prices and times come from Fresha.</p>
+      <div class="kit-grid kit-grid--2">
+        <article class="card">
+          <span class="tag" style="align-self: flex-start">For mums-to-be</span>
+          <h3 class="card__title">Mama Glow</h3>
+          <p class="card__meta"><strong>£ tbc</strong><span>Time tbc</span></p>
+          <p class="card__body">Sample copy. One or two lines on what the treatment does and how it will feel, in Lauren's words.</p>
+          <div class="card__actions">
+            <a class="btn" href="#">Book on Fresha</a>
+            <a class="btn btn--text" href="#">More about Mama Glow</a>
+          </div>
+        </article>
+        <article class="card">
+          <span class="tag" style="align-self: flex-start">For new mums</span>
+          <h3 class="card__title">Skin to Skin Facial</h3>
+          <p class="card__meta"><strong>£ tbc</strong><span>Time tbc</span></p>
+          <p class="card__body">Sample copy. One or two lines on what the treatment does and how it will feel, in Lauren's words.</p>
+          <div class="card__actions">
+            <a class="btn" href="#">Book on Fresha</a>
+            <a class="btn btn--text" href="#">More about this facial</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Arched photo ============ -->
+  <section class="kit-section" aria-labelledby="k-arch">
+    <div class="container">
+      <h2 id="k-arch">Arched photo and signature</h2>
+      <p class="kit-note">The arch comes from the pod door and is the one shape the brand repeats. Use it for photos of the pod and of Lauren, not for every image. The signature is a scan of Lauren's own handwriting, saved as an SVG.</p>
+      <div class="arch-card">
+        <div class="arch-frame">
+          <div class="photo-placeholder"><span class="photo-placeholder__label">Photo: Lauren in the pod</span></div>
+        </div>
+        <div>
+          <svg class="ornament" viewBox="0 0 120 48" aria-hidden="true" focusable="false"><use href="#olive-sprig"/></svg>
+          <h2>Hello, I'm Lauren</h2>
+          <p class="lead">Sample copy. I opened my garden pod so you'd have somewhere quiet to rest while I look after your skin.</p>
+          <p>Sample copy. A few lines on her training, her approach to skincare and why she works one to one.</p>
+          <div class="signature-slot">Lauren's handwritten signature (SVG)</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Reviews ============ -->
+  <section class="kit-section" aria-labelledby="k-reviews">
+    <div class="container">
+      <h2 id="k-reviews">Rating and reviews</h2>
+      <p class="kit-note">Reviews are copied word for word from Fresha, with first name and month. Never edited, never invented.</p>
+      <p class="rating"><span class="rating__score">5.0</span><span class="rating__label">on Fresha from 19 reviews</span></p>
+      <div class="kit-grid kit-grid--2">
+        <figure class="quote">
+          <blockquote><p>A review copied word for word from Fresha goes here.</p></blockquote>
+          <figcaption><strong>First name</strong>, Fresha review, month and year</figcaption>
+        </figure>
+        <figure class="quote">
+          <blockquote><p>Pick reviews that mention the facials, the calm of the pod, or how skin looked afterwards.</p></blockquote>
+          <figcaption><strong>First name</strong>, Fresha review, month and year</figcaption>
+        </figure>
+      </div>
+      <a class="btn btn--text" href="#">Read all reviews on Fresha</a>
+    </div>
+  </section>
+
+  <!-- ============ CTA band ============ -->
+  <section class="cta-band" aria-labelledby="k-cta">
+    <div class="container cta-band__inner">
+      <div>
+        <svg class="ornament" viewBox="0 0 120 48" aria-hidden="true" focusable="false"><use href="#olive-sprig"/></svg>
+        <h2 id="k-cta">Not sure what to book?</h2>
+        <p>Start with your first visit guide. It walks you through everything.</p>
+      </div>
+      <a class="btn btn--on-dark" href="#">Your first visit</a>
+    </div>
+  </section>
+
+  <!-- ============ Form ============ -->
+  <section class="kit-section" aria-labelledby="k-form">
+    <div class="container">
+      <h2 id="k-form">Enquiry form</h2>
+      <p class="kit-note">For questions and gift vouchers. Bookings go to Fresha, not this form. Shown with one field in its error state, then the message people see after sending.</p>
+      <div class="kit-grid kit-grid--2">
+        <form class="form" novalidate>
+          <div class="field">
+            <label for="f-name">Your name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" value="Sophie">
+          </div>
+          <div class="field">
+            <label for="f-email">Email</label>
+            <p class="field__hint" id="f-email-hint">I'll only use this to reply to you.</p>
+            <input id="f-email" name="email" type="email" autocomplete="email" aria-describedby="f-email-hint" value="sophie@example.com">
+          </div>
+          <div class="field field--invalid">
+            <label for="f-msg">Your question</label>
+            <textarea id="f-msg" name="message" aria-invalid="true" aria-describedby="f-msg-error"></textarea>
+            <p class="field__error" id="f-msg-error">Please tell me what you'd like to ask.</p>
+          </div>
+          <div class="form__actions">
+            <button class="btn" type="submit">Send</button>
+            <span class="small">Or message me on Instagram.</span>
+          </div>
+        </form>
+        <div>
+          <div class="alert alert--success" role="status">
+            <p class="alert__title">Thank you, your message is on its way.</p>
+            <p>I'll get back to you as soon as I can.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Colour ============ -->
+  <section class="kit-section" aria-labelledby="k-colour">
+    <div class="container">
+      <h2 id="k-colour">Colour roles</h2>
+      <p class="kit-note">60% porcelain page, 30% sage surfaces, hairlines and pine text, 10% deep sage accent. Components use these role names only.</p>
+      <div class="swatches">
+        <div class="swatch"><div class="swatch__chip" style="background: var(--color-surface-page); color: var(--color-text-primary)">Page</div><div class="swatch__info"><code>--color-surface-page</code>Porcelain #F6F5EF | 60%</div></div>
+        <div class="swatch"><div class="swatch__chip" style="background: var(--color-surface-raised); color: var(--color-text-primary)">Raised</div><div class="swatch__info"><code>--color-surface-raised</code>Pale sage #E6EADD | cards</div></div>
+        <div class="swatch"><div class="swatch__chip" style="background: var(--color-surface-fill); color: var(--color-text-primary)">Fill</div><div class="swatch__info"><code>--color-surface-fill</code>Sage leaf #AEBB9C | never as text</div></div>
+        <div class="swatch"><div class="swatch__chip" style="background: var(--color-border); color: var(--color-text-primary)">Border</div><div class="swatch__info"><code>--color-border</code>#D4DAC8 | decorative lines</div></div>
+        <div class="swatch"><div class="swatch__chip" style="background: var(--color-border-strong); color: var(--color-surface-field)">Border strong</div><div class="swatch__info"><code>--color-border-strong</code>#7A8775 | fields, 3.5:1</div></div>
+        <div class="swatch"><div class="swatch__chip" style="background: var(--color-accent); color: var(--color-accent-text)">Accent</div><div class="swatch__info"><code>--color-accent</code>Deep sage #52684F | 10%</div></div>
+        <div class="swatch"><div class="swatch__chip" style="background: var(--color-accent-hover); color: var(--color-accent-text)">Accent hover</div><div class="swatch__info"><code>--color-accent-hover</code>#435641</div></div>
+        <div class="swatch"><div class="swatch__chip" style="background: var(--color-text-primary); color: var(--color-surface-page)">Text</div><div class="swatch__info"><code>--color-text-primary</code>Deep pine #1F302C</div></div>
+        <div class="swatch"><div class="swatch__chip" style="background: var(--color-text-muted); color: var(--color-surface-page)">Muted</div><div class="swatch__info"><code>--color-text-muted</code>#5A6457</div></div>
+        <div class="swatch"><div class="swatch__chip" style="background: var(--color-focus); color: var(--color-surface-page)">Focus</div><div class="swatch__info"><code>--color-focus</code>Celadon teal #2F6B63 | focus ring only</div></div>
+        <div class="swatch"><div class="swatch__chip" style="background: var(--color-success); color: var(--color-surface-page)">Success</div><div class="swatch__info"><code>--color-success</code>#3D6B45</div></div>
+        <div class="swatch"><div class="swatch__chip" style="background: var(--color-error); color: var(--color-surface-page)">Error</div><div class="swatch__info"><code>--color-error</code>Clay #A33A2B</div></div>
+      </div>
+
+      <div class="contrast-table-wrap">
+        <table class="contrast-table">
+          <caption class="visually-hidden">Contrast results for each pairing</caption>
+          <thead><tr><th scope="col">Pairing</th><th scope="col">Sample</th><th scope="col">Ratio</th><th scope="col">Needs</th></tr></thead>
+          <tbody>
+            <tr><td>Text on page</td><td><span class="sample" style="color: var(--color-text-primary); background: var(--color-surface-page)">Aa</span></td><td class="num">12.67:1</td><td>4.5 | pass</td></tr>
+            <tr><td>Text on raised</td><td><span class="sample" style="color: var(--color-text-primary); background: var(--color-surface-raised)">Aa</span></td><td class="num">11.32:1</td><td>4.5 | pass</td></tr>
+            <tr><td>Muted on page</td><td><span class="sample" style="color: var(--color-text-muted); background: var(--color-surface-page)">Aa</span></td><td class="num">5.66:1</td><td>4.5 | pass</td></tr>
+            <tr><td>Muted on raised</td><td><span class="sample" style="color: var(--color-text-muted); background: var(--color-surface-raised)">Aa</span></td><td class="num">5.06:1</td><td>4.5 | pass</td></tr>
+            <tr><td>Accent link on page</td><td><span class="sample" style="color: var(--color-accent); background: var(--color-surface-page)">Aa</span></td><td class="num">5.57:1</td><td>4.5 | pass</td></tr>
+            <tr><td>Accent link on raised</td><td><span class="sample" style="color: var(--color-accent); background: var(--color-surface-raised)">Aa</span></td><td class="num">4.98:1</td><td>4.5 | pass</td></tr>
+            <tr><td>Button text on accent</td><td><span class="sample" style="color: var(--color-accent-text); background: var(--color-accent)">Aa</span></td><td class="num">5.57:1</td><td>4.5 | pass</td></tr>
+            <tr><td>Button text on hover</td><td><span class="sample" style="color: var(--color-accent-text); background: var(--color-accent-hover)">Aa</span></td><td class="num">7.27:1</td><td>4.5 | pass</td></tr>
+            <tr><td>Footer text</td><td><span class="sample" style="color: var(--color-text-on-inverse); background: var(--color-surface-inverse)">Aa</span></td><td class="num">12.67:1</td><td>4.5 | pass</td></tr>
+            <tr><td>Footer muted</td><td><span class="sample" style="color: var(--color-text-on-inverse-muted); background: var(--color-surface-inverse)">Aa</span></td><td class="num">8.67:1</td><td>4.5 | pass</td></tr>
+            <tr><td>White on photo placeholder</td><td><span class="sample" style="color: var(--color-text-on-photo); background: var(--color-surface-photo)">Aa</span></td><td class="num">5.29:1</td><td>4.5 | pass</td></tr>
+            <tr><td>Text on sage fill</td><td><span class="sample" style="color: var(--color-text-primary); background: var(--color-surface-fill)">Aa</span></td><td class="num">6.85:1</td><td>4.5 | pass</td></tr>
+            <tr><td>Error on page</td><td><span class="sample" style="color: var(--color-error); background: var(--color-surface-page)">Aa</span></td><td class="num">6.01:1</td><td>4.5 | pass</td></tr>
+            <tr><td>Success on pale sage</td><td><span class="sample" style="color: var(--color-success); background: var(--color-success-surface)">Aa</span></td><td class="num">5.07:1</td><td>4.5 | pass</td></tr>
+            <tr><td>Field border on page</td><td><span class="sample" style="color: var(--color-border-strong); background: var(--color-surface-page)">ui</span></td><td class="num">3.46:1</td><td>3 | pass</td></tr>
+            <tr><td>Focus ring on page</td><td><span class="sample" style="color: var(--color-focus); background: var(--color-surface-page)">ui</span></td><td class="num">5.65:1</td><td>3 | pass</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ Footer ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <div>
+      <a class="wordmark" href="#">By.LaurenEmily</a>
+      <p>Your little space to slow down.</p>
+      <a class="btn btn--on-dark" href="#">Book on Fresha</a>
+    </div>
+    <div>
+      <h3>Finding me</h3>
+      <p>A garden pod in Stafford, ST18 (Milwich area). Women only. Parking on site. Your full address is sent when you book.</p>
+    </div>
+    <div>
+      <h3>Opening hours</h3>
+      <ul>
+        <li>Mon and Fri: 10am to 8pm</li>
+        <li>Sat and Sun: 10am to 4pm</li>
+        <li>Tue to Thu: closed</li>
+        <li>(Sample: hours to be confirmed)</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Elsewhere</h3>
+      <ul>
+        <li><a href="#">Instagram @by.lauren_emily</a></li>
+        <li><a href="#">Reviews on Fresha</a></li>
+        <li><a href="#">Gift vouchers</a></li>
+        <li><a href="#">FAQ</a></li>
+      </ul>
+    </div>
+    <div class="site-footer__legal">
+      <p>&copy; 2026 By.LaurenEmily</p>
+      <ul>
+        <li><a href="#">Privacy</a></li>
+        <li><a href="#">Cookies</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Phone menu: show and hide, keep aria-expanded in step, close on Escape.
+  (function () {
+    var toggle = document.querySelector('.site-header__actions .nav-toggle');
+    var menu = document.getElementById('mobile-menu');
+    if (!toggle || !menu) return;
+    var label = toggle.querySelector('span:last-child');
+    function setOpen(open) {
+      toggle.setAttribute('aria-expanded', String(open));
+      menu.hidden = !open;
+      label.textContent = open ? 'Close' : 'Menu';
+    }
+    toggle.addEventListener('click', function () {
+      setOpen(toggle.getAttribute('aria-expanded') !== 'true');
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+        setOpen(false);
+        toggle.focus();
+      }
+    });
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+# Agent tooling, installed per machine and not part of the site
+.claude/
+
+# Client working files: discovery notes and the priced proposal.
+# _config.yml keeps them off the built site, but anything committed is
+# still readable in a public repo, so they stay on this machine.
+client-notes/
+client-docs/
+
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini

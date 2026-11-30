@@ -1,0 +1,16 @@
+/* Self-hosted fonts, latin subset. Both SIL Open Font License, free for commercial use.
+   No requests go to Google, so visitors' IP addresses are not shared. */
+@font-face {
+  font-family: "Gilda Display";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/gilda-display-latin.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Figtree";
+  font-style: normal;
+  font-weight: 400 600; /* one variable file covers both weights */
+  font-display: swap;
+  src: url("../fonts/figtree-latin.woff2") format("woff2");
+}

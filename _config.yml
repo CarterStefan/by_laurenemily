@@ -1,0 +1,11 @@
+# GitHub Pages: keep studio and client working files off the public site.
+exclude:
+  - client-notes
+  - client-docs
+  - unslop
+  - DESIGN.md
+  - README.md
+  - brand/BRIEF.md
+  - brand/BRAND.md
+  - brand/pairs.txt
+  - brand/directions.html

@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brand directions | By.LaurenEmily</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Figtree:wght@400;600&family=Gilda+Display&family=Mrs+Saint+Delafield&family=Mulish:wght@400;700&family=Nunito+Sans:wght@400;700&family=Young+Serif&display=swap" rel="stylesheet">
+<style>
+/* Page chrome: deliberately plain so the three directions do the talking. */
+:root {
+  --chrome-bg: #ECEBE7;
+  --chrome-text: #1D1D1B;
+  --chrome-muted: #5B5A56;
+  --chrome-rule: #CFCDC7;
+  --chrome-font: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html { color-scheme: light; }
+body {
+  margin: 0;
+  background: var(--chrome-bg);
+  color: var(--chrome-text);
+  font: 15px/1.55 var(--chrome-font);
+  text-wrap: pretty;
+}
+.page { max-width: 90rem; margin: 0 auto; padding: 2.5rem clamp(1rem, 3vw, 2rem) 4rem; }
+.intro { max-width: 44rem; margin-bottom: 2.5rem; }
+.intro h1 { font-size: 1.75rem; line-height: 1.2; margin: 0 0 0.75rem; }
+.intro p { margin: 0 0 0.75rem; color: var(--chrome-muted); }
+.intro strong { color: var(--chrome-text); }
+
+.grid { display: grid; gap: 2.5rem; }
+@media (min-width: 48rem) { .grid { grid-template-columns: repeat(2, 1fr); gap: 1.75rem; } }
+@media (min-width: 88rem) { .grid { grid-template-columns: repeat(4, 1fr); gap: 1.5rem; } }
+
+.label { font-size: 0.8rem; font-weight: 600; color: var(--chrome-muted); margin: 0 0 0.25rem; }
+.dir-name { font-size: 1.4rem; margin: 0 0 0.75rem; }
+dl.lines { margin: 0 0 1.25rem; display: grid; grid-template-columns: 5.5rem 1fr; gap: 0.35rem 0.75rem; font-size: 0.9rem; }
+dl.lines dt { font-weight: 600; }
+dl.lines dd { margin: 0; color: var(--chrome-muted); }
+.verdict { font-size: 0.9rem; border-top: 1px solid var(--chrome-rule); padding-top: 0.9rem; margin-top: 1.25rem; }
+.verdict p { margin: 0 0 0.5rem; }
+.verdict b { font-weight: 600; }
+
+/* ===== Each direction sets its own tokens ===== */
+.dir {
+  --d-page: #fff; --d-raised: #eee; --d-text: #222; --d-muted: #555;
+  --d-accent: #333; --d-accent-text: #fff; --d-border: #ddd;
+  --d-fill: #ccc; --d-band: #333; --d-band-text: #fff; --d-band-muted: #ddd;
+  --d-photo: #444; --d-photo-door: #555; --d-photo-text: #fff;
+  --d-display: serif; --d-text-font: sans-serif;
+  --d-display-weight: 400; --d-radius: 8px; --d-btn-radius: 999px;
+}
+.celadon {
+  --d-page: #F7F6F1; --d-raised: #ECEFE8; --d-text: #1F302C; --d-muted: #56645F;
+  --d-accent: #2F6B63; --d-accent-text: #F7F6F1; --d-border: #D3DBD1;
+  --d-fill: #B9C8B4; --d-band: #2F6B63; --d-band-text: #F7F6F1; --d-band-muted: #DCE6DF;
+  --d-photo: #4E6E64; --d-photo-door: #6E8C80; --d-photo-text: #FBFAF6;
+  --d-display: "Gilda Display", "Didot", Georgia, serif;
+  --d-text-font: "Figtree", system-ui, sans-serif;
+  --d-display-weight: 400; --d-radius: 4px; --d-btn-radius: 4px;
+}
+.celadon-sage {
+  --d-page: #F6F5EF; --d-raised: #E6EADD; --d-text: #1F302C; --d-muted: #5A6457;
+  --d-accent: #52684F; --d-accent-text: #F6F5EF; --d-border: #D4DAC8;
+  --d-fill: #AEBB9C; --d-band: #52684F; --d-band-text: #F6F5EF; --d-band-muted: #E4EADB;
+  --d-photo: #5A6E57; --d-photo-door: #7B8D72; --d-photo-text: #FBFAF6;
+  --d-display: "Gilda Display", "Didot", Georgia, serif;
+  --d-text-font: "Figtree", system-ui, sans-serif;
+  --d-display-weight: 400; --d-radius: 4px; --d-btn-radius: 4px;
+}
+.pod {
+  --d-page: #F4EFE6; --d-raised: #EAE2D4; --d-text: #1E3A36; --d-muted: #5A6763;
+  --d-accent: #3D6A60; --d-accent-text: #F4EFE6; --d-border: #DCD2C1;
+  --d-fill: #C9A57E; --d-band: #C9A57E; --d-band-text: #1E3A36; --d-band-muted: #1E3A36;
+  --d-photo: #3F5E55; --d-photo-door: #5F8276; --d-photo-text: #FBF8F2;
+  --d-display: "Cormorant Garamond", Garamond, Georgia, serif;
+  --d-text-font: "Mulish", system-ui, sans-serif;
+  --d-display-weight: 600; --d-radius: 14px; --d-btn-radius: 999px;
+}
+.evening {
+  --d-page: #F3ECE0; --d-raised: #E9DFCD; --d-text: #2E2A22; --d-muted: #655D50;
+  --d-accent: #8A5532; --d-accent-text: #F3ECE0; --d-border: #D9CCB5;
+  --d-fill: #8E9468; --d-band: #1D3B37; --d-band-text: #F3ECE0; --d-band-muted: #C9B79A;
+  --d-photo: #26302B; --d-photo-door: #3D4F47; --d-photo-text: #FBF6EC;
+  --d-display: "Young Serif", Georgia, serif;
+  --d-text-font: "Nunito Sans", system-ui, sans-serif;
+  --d-display-weight: 400; --d-radius: 10px; --d-btn-radius: 10px;
+}
+
+/* ===== Phone-width homepage mock ===== */
+.mock {
+  background: var(--d-page);
+  color: var(--d-text);
+  font-family: var(--d-text-font);
+  font-size: 16px;
+  line-height: 1.6;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.06), 0 8px 24px rgb(0 0 0 / 0.08);
+  max-width: 26rem;
+}
+@media (min-width: 48rem) { .mock { max-width: none; } }
+.m-nav { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.9rem 1.1rem; border-bottom: 1px solid var(--d-border); }
+.wordmark { font-family: var(--d-display); font-weight: var(--d-display-weight); font-size: 1.3rem; letter-spacing: 0.01em; }
+.btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 44px; padding: 0 1.15rem;
+  border-radius: var(--d-btn-radius);
+  font: 600 0.95rem/1 var(--d-text-font);
+  text-decoration: none; border: 1.5px solid var(--d-accent);
+  background: var(--d-accent); color: var(--d-accent-text);
+}
+.btn.secondary { background: transparent; color: var(--d-accent); }
+.btn.small { min-height: 40px; padding: 0 0.95rem; font-size: 0.88rem; }
+
+.m-hero {
+  position: relative; background: var(--d-photo); color: var(--d-photo-text);
+  min-height: 22rem; padding: 1.5rem 1.25rem; display: flex; flex-direction: column; justify-content: flex-end;
+  overflow: hidden;
+}
+.m-hero .door {
+  position: absolute; right: 12%; top: 1.5rem; width: 38%; height: 52%;
+  background: var(--d-photo-door); border-radius: 999px 999px 0 0; opacity: 0.9;
+}
+.m-hero .door::after {
+  content: ""; position: absolute; inset: 14% 18% 0; border-radius: 999px 999px 0 0;
+  border: 2px solid rgb(255 255 255 / 0.18); border-bottom: 0;
+}
+.m-hero .photo-note { position: absolute; top: 0.75rem; left: 1.25rem; font-size: 0.75rem; opacity: 0.8; }
+.m-hero h2 {
+  position: relative; margin: 0 0 0.6rem;
+  font-family: var(--d-display); font-weight: var(--d-display-weight);
+  font-size: 2.35rem; line-height: 1.08; max-width: 12ch;
+}
+.m-hero p { position: relative; margin: 0; max-width: 28ch; opacity: 0.92; }
+.sprig { position: relative; width: 5.5rem; height: auto; color: var(--d-photo-text); opacity: 0.85; margin-bottom: 0.5rem; }
+
+.m-body { padding: 1.5rem 1.25rem; }
+.m-body h3 { font-family: var(--d-display); font-weight: var(--d-display-weight); font-size: 1.55rem; line-height: 1.15; margin: 0 0 0.5rem; }
+.m-body p { margin: 0 0 0.9rem; }
+.muted { color: var(--d-muted); }
+.signature { font-family: "Mrs Saint Delafield", cursive; font-size: 2.6rem; line-height: 1; color: var(--d-accent); margin: 0.25rem 0 0; }
+
+.m-card { background: var(--d-raised); border-radius: var(--d-radius); padding: 1.1rem; margin: 0 1.25rem 1.25rem; }
+.m-card h4 { font-family: var(--d-display); font-weight: var(--d-display-weight); font-size: 1.3rem; margin: 0 0 0.2rem; }
+.m-card .meta { font-size: 0.85rem; color: var(--d-muted); margin: 0 0 0.6rem; }
+.m-card p { margin: 0 0 0.9rem; font-size: 0.95rem; }
+.m-card .actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+
+.m-proof { display: flex; align-items: baseline; gap: 0.6rem; padding: 0 1.25rem 1.25rem; }
+.m-proof .score { font-family: var(--d-display); font-weight: var(--d-display-weight); font-size: 2.2rem; line-height: 1; color: var(--d-accent); }
+.m-proof .of { font-size: 0.9rem; color: var(--d-muted); }
+
+.m-band { background: var(--d-band); color: var(--d-band-text); padding: 1.5rem 1.25rem; }
+.m-band h3 { font-family: var(--d-display); font-weight: var(--d-display-weight); font-size: 1.5rem; line-height: 1.15; margin: 0 0 0.4rem; }
+.m-band p { margin: 0 0 1rem; color: var(--d-band-muted); }
+.m-band .btn { background: var(--d-band-text); color: var(--d-band); border-color: var(--d-band-text); }
+
+/* ===== Swatches and type ===== */
+.swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(6.5rem, 1fr)); gap: 0.5rem; margin: 1.25rem 0 0; }
+.sw { border-radius: 8px; padding: 0.6rem; min-height: 5rem; font-size: 0.75rem; line-height: 1.35; display: flex; flex-direction: column; justify-content: flex-end; border: 1px solid rgb(0 0 0 / 0.08); }
+.sw b { display: block; font-size: 0.8rem; }
+
+.specimen { margin-top: 1.25rem; background: var(--d-page); color: var(--d-text); border-radius: 12px; padding: 1.1rem; }
+.specimen .big { font-family: var(--d-display); font-weight: var(--d-display-weight); font-size: 2.6rem; line-height: 1.05; margin: 0 0 0.35rem; }
+.specimen .names { font-size: 0.8rem; color: var(--d-muted); font-family: var(--chrome-font); margin: 0 0 0.75rem; }
+.specimen .body { font-family: var(--d-text-font); margin: 0; font-size: 1rem; }
+
+.contrast { font-size: 0.82rem; margin: 1rem 0 0; padding: 0; list-style: none; }
+.contrast li { display: flex; justify-content: space-between; gap: 1rem; padding: 0.3rem 0; border-bottom: 1px solid var(--chrome-rule); }
+.contrast li span:last-child { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+.footnote { margin-top: 3rem; max-width: 44rem; font-size: 0.88rem; color: var(--chrome-muted); }
+.footnote p { margin: 0 0 0.6rem; }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="sprig" viewBox="0 0 120 48">
+    <path d="M4 40 C 30 34, 62 22, 116 8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+    <g fill="currentColor">
+      <ellipse cx="22" cy="31" rx="9" ry="3.2" transform="rotate(-38 22 31)"/>
+      <ellipse cx="30" cy="40" rx="9" ry="3.2" transform="rotate(14 30 40)"/>
+      <ellipse cx="46" cy="24" rx="10" ry="3.4" transform="rotate(-42 46 24)"/>
+      <ellipse cx="55" cy="33" rx="10" ry="3.4" transform="rotate(8 55 33)"/>
+      <ellipse cx="72" cy="15" rx="10" ry="3.4" transform="rotate(-46 72 15)"/>
+      <ellipse cx="81" cy="25" rx="10" ry="3.4" transform="rotate(2 81 25)"/>
+      <ellipse cx="100" cy="8" rx="9" ry="3.1" transform="rotate(-30 100 8)"/>
+    </g>
+  </symbol>
+</svg>
+
+<div class="page">
+  <header class="intro">
+    <p class="label">By.LaurenEmily | Brand directions | 29 November 2026</p>
+    <h1>Three ways to carry Lauren's Instagram look onto a website</h1>
+    <p><strong>Update:</strong> Celadon now has a second version, Celadon Sage (1b), with a greener, greyer sage in place of the blue-leaning teal.</p>
+    <p>All three keep what she already has: sage and teal green, warm wood, white serif over photos, a handwritten touch and olive branches. They differ in <strong>which of those leads</strong>. Each is shown as the top of a phone homepage, then its colours and type.</p>
+    <p>The dark blocks with an arch stand in for her photos of the pod. The words are sample copy to show the voice, not final text. The handwritten "Lauren" would be a drawn signature graphic on the real site, not a third font.</p>
+  </header>
+
+  <div class="grid">
+
+    <!-- ========== 1. Celadon ========== -->
+    <section class="dir celadon" aria-labelledby="d1">
+      <p class="label">Direction 1 | As first shown</p>
+      <h2 class="dir-name" id="d1">Celadon</h2>
+      <dl class="lines">
+        <dt>Feel</dt><dd>Clean, expert and calm, like a Korean skincare counter, but warm enough to feel like Lauren's pod.</dd>
+        <dt>Colour</dt><dd>Porcelain ground, deep pine text, celadon teal accent. Sage as fill only.</dd>
+        <dt>Type</dt><dd>Gilda Display + Figtree. Both free for commercial use (SIL Open Font License).</dd>
+        <dt>Reference</dt><dd>Goryeo celadon pottery: the pale sage-teal of the glaze on cream porcelain.</dd>
+      </dl>
+
+      <div class="mock">
+        <div class="m-nav"><span class="wordmark">By.LaurenEmily</span><a class="btn small" href="#">Book</a></div>
+        <div class="m-hero">
+          <span class="photo-note">Photo: the pod door</span>
+          <div class="door" aria-hidden="true"></div>
+          <svg class="sprig" aria-hidden="true"><use href="#sprig"/></svg>
+          <h2>Your little space to slow down</h2>
+          <p>Results-focused skincare in a quiet garden pod in Stafford.</p>
+        </div>
+        <div class="m-body">
+          <h3>I'm Lauren. Come in and get comfy.</h3>
+          <p class="muted">Sample copy. Every treatment here is unhurried, and I'll talk you through what your skin needs before we start.</p>
+          <p class="signature" aria-label="Signature: Lauren">Lauren</p>
+        </div>
+        <div class="m-card">
+          <h4>Mama Glow</h4>
+          <p class="meta">For mums-to-be | price and time from Fresha</p>
+          <p>Sample line describing the treatment and how it feels.</p>
+          <div class="actions"><a class="btn" href="#">Book on Fresha</a><a class="btn secondary" href="#">More about it</a></div>
+        </div>
+        <div class="m-proof"><span class="score">5.0</span><span class="of">on Fresha from 19 reviews</span></div>
+        <div class="m-band">
+          <h3>Not sure what to book?</h3>
+          <p>Start with your first visit guide.</p>
+          <a class="btn" href="#">Your first visit</a>
+        </div>
+      </div>
+
+      <div class="swatches">
+        <div class="sw" style="background:#F7F6F1;color:#1F302C"><b>Porcelain</b>#F7F6F1<br>ground</div>
+        <div class="sw" style="background:#ECEFE8;color:#1F302C"><b>Pale glaze</b>#ECEFE8<br>cards</div>
+        <div class="sw" style="background:#B9C8B4;color:#1F302C"><b>Sage</b>#B9C8B4<br>fill only</div>
+        <div class="sw" style="background:#2F6B63;color:#F7F6F1"><b>Celadon teal</b>#2F6B63<br>accent</div>
+        <div class="sw" style="background:#1F302C;color:#F7F6F1"><b>Deep pine</b>#1F302C<br>text</div>
+      </div>
+      <div class="specimen">
+        <p class="big">Rest, then glow</p>
+        <p class="names">Gilda Display 400 for headings | Figtree 400 and 600 for text</p>
+        <p class="body">Figtree is clear and friendly at small sizes, so prices and opening hours read easily on a phone.</p>
+      </div>
+      <ul class="contrast" aria-label="Contrast checks">
+        <li><span>Pine text on porcelain</span><span>12.8:1 pass</span></li>
+        <li><span>Teal links on porcelain</span><span>5.7:1 pass</span></li>
+        <li><span>Porcelain on teal button</span><span>5.7:1 pass</span></li>
+        <li><span>Muted text on porcelain</span><span>5.7:1 pass</span></li>
+      </ul>
+      <div class="verdict">
+        <p><b>Strongest at:</b> trust. It looks expert and clean, which answers "can I trust her with my skin?" and echoes the Korean brands she admires.</p>
+        <p><b>Watch for:</b> it is the coolest of the three. Her warm photos and the signature carry the cosiness.</p>
+      </div>
+    </section>
+
+    <!-- ========== 1b. Celadon Sage ========== -->
+    <section class="dir celadon-sage" aria-labelledby="d1b">
+      <p class="label">Direction 1b | Recommended</p>
+      <h2 class="dir-name" id="d1b">Celadon Sage</h2>
+      <dl class="lines">
+        <dt>Feel</dt><dd>The same clean, expert calm as Celadon, with the soft grey-green of a sage leaf leading.</dd>
+        <dt>Colour</dt><dd>Porcelain ground, deep pine text, deep sage accent. Soft sage for fills and cards.</dd>
+        <dt>Type</dt><dd>Gilda Display + Figtree. Both free for commercial use (SIL Open Font License).</dd>
+        <dt>Reference</dt><dd>Grey-green celadon glaze, the colour of dried sage leaves, on cream porcelain.</dd>
+      </dl>
+
+      <div class="mock">
+        <div class="m-nav"><span class="wordmark">By.LaurenEmily</span><a class="btn small" href="#">Book</a></div>
+        <div class="m-hero">
+          <span class="photo-note">Photo: the pod door</span>
+          <div class="door" aria-hidden="true"></div>
+          <svg class="sprig" aria-hidden="true"><use href="#sprig"/></svg>
+          <h2>Your little space to slow down</h2>
+          <p>Results-focused skincare in a quiet garden pod in Stafford.</p>
+        </div>
+        <div class="m-body">
+          <h3>I'm Lauren. Come in and get comfy.</h3>
+          <p class="muted">Sample copy. Every treatment here is unhurried, and I'll talk you through what your skin needs before we start.</p>
+          <p class="signature" aria-label="Signature: Lauren">Lauren</p>
+        </div>
+        <div class="m-card">
+          <h4>Mama Glow</h4>
+          <p class="meta">For mums-to-be | price and time from Fresha</p>
+          <p>Sample line describing the treatment and how it feels.</p>
+          <div class="actions"><a class="btn" href="#">Book on Fresha</a><a class="btn secondary" href="#">More about it</a></div>
+        </div>
+        <div class="m-proof"><span class="score">5.0</span><span class="of">on Fresha from 19 reviews</span></div>
+        <div class="m-band">
+          <h3>Not sure what to book?</h3>
+          <p>Start with your first visit guide.</p>
+          <a class="btn" href="#">Your first visit</a>
+        </div>
+      </div>
+
+      <div class="swatches">
+        <div class="sw" style="background:#F6F5EF;color:#1F302C"><b>Porcelain</b>#F6F5EF<br>ground</div>
+        <div class="sw" style="background:#E6EADD;color:#1F302C"><b>Pale sage</b>#E6EADD<br>cards</div>
+        <div class="sw" style="background:#AEBB9C;color:#1F302C"><b>Sage leaf</b>#AEBB9C<br>fill only</div>
+        <div class="sw" style="background:#52684F;color:#F6F5EF"><b>Deep sage</b>#52684F<br>accent</div>
+        <div class="sw" style="background:#1F302C;color:#F6F5EF"><b>Deep pine</b>#1F302C<br>text</div>
+      </div>
+      <div class="specimen">
+        <p class="big">Rest, then glow</p>
+        <p class="names">Gilda Display 400 for headings | Figtree 400 and 600 for text</p>
+        <p class="body">Teal stays in the deep pine text colour, so the link to her teal tunic is still there, just quieter.</p>
+      </div>
+      <ul class="contrast" aria-label="Contrast checks">
+        <li><span>Pine text on porcelain</span><span>12.7:1 pass</span></li>
+        <li><span>Sage links on porcelain</span><span>5.6:1 pass</span></li>
+        <li><span>Porcelain on sage button</span><span>5.6:1 pass</span></li>
+        <li><span>Muted text on pale sage</span><span>5.1:1 pass</span></li>
+      </ul>
+      <div class="verdict">
+        <p><b>Strongest at:</b> the closest true sage of the four, while keeping Celadon's clean, expert look.</p>
+        <p><b>Watch for:</b> a readable sage has to be fairly deep. The soft sage everyone pictures is too pale for text, so it goes on cards and fills.</p>
+      </div>
+    </section>
+
+    <!-- ========== 2. Garden Pod ========== -->
+    <section class="dir pod" aria-labelledby="d2">
+      <p class="label">Direction 2</p>
+      <h2 class="dir-name" id="d2">Garden Pod</h2>
+      <dl class="lines">
+        <dt>Feel</dt><dd>Stepping through the arched door into a warm, quiet room at the bottom of the garden.</dd>
+        <dt>Colour</dt><dd>Oat linen ground, deep teal text, pod-door sage teal accent. Warm oak as fill only.</dd>
+        <dt>Type</dt><dd>Cormorant Garamond + Mulish. Both free for commercial use (SIL Open Font License).</dd>
+        <dt>Reference</dt><dd>The painted arched door and oak cladding of her own garden pod.</dd>
+      </dl>
+
+      <div class="mock">
+        <div class="m-nav"><span class="wordmark">By.LaurenEmily</span><a class="btn small" href="#">Book</a></div>
+        <div class="m-hero">
+          <span class="photo-note">Photo: the pod door</span>
+          <div class="door" aria-hidden="true"></div>
+          <svg class="sprig" aria-hidden="true"><use href="#sprig"/></svg>
+          <h2>Your little space to slow down</h2>
+          <p>Results-focused skincare in a quiet garden pod in Stafford.</p>
+        </div>
+        <div class="m-body">
+          <h3>I'm Lauren. Come in and get comfy.</h3>
+          <p class="muted">Sample copy. Every treatment here is unhurried, and I'll talk you through what your skin needs before we start.</p>
+          <p class="signature" aria-label="Signature: Lauren">Lauren</p>
+        </div>
+        <div class="m-card">
+          <h4>Mama Glow</h4>
+          <p class="meta">For mums-to-be | price and time from Fresha</p>
+          <p>Sample line describing the treatment and how it feels.</p>
+          <div class="actions"><a class="btn" href="#">Book on Fresha</a><a class="btn secondary" href="#">More about it</a></div>
+        </div>
+        <div class="m-proof"><span class="score">5.0</span><span class="of">on Fresha from 19 reviews</span></div>
+        <div class="m-band">
+          <h3>Not sure what to book?</h3>
+          <p>Start with your first visit guide.</p>
+          <a class="btn" href="#">Your first visit</a>
+        </div>
+      </div>
+
+      <div class="swatches">
+        <div class="sw" style="background:#F4EFE6;color:#1E3A36"><b>Oat linen</b>#F4EFE6<br>ground</div>
+        <div class="sw" style="background:#EAE2D4;color:#1E3A36"><b>Linen fold</b>#EAE2D4<br>cards</div>
+        <div class="sw" style="background:#C9A57E;color:#1E3A36"><b>Warm oak</b>#C9A57E<br>fill only</div>
+        <div class="sw" style="background:#3D6A60;color:#F4EFE6"><b>Pod door</b>#3D6A60<br>accent</div>
+        <div class="sw" style="background:#1E3A36;color:#F4EFE6"><b>Deep teal</b>#1E3A36<br>text</div>
+      </div>
+      <div class="specimen">
+        <p class="big">Rest, then glow</p>
+        <p class="names">Cormorant Garamond 600 for headings | Mulish 400 and 700 for text</p>
+        <p class="body">Cormorant is the closest match to the white serif on her Instagram posts. It needs to be set large; it gets thin below about 24px.</p>
+      </div>
+      <ul class="contrast" aria-label="Contrast checks">
+        <li><span>Teal text on linen</span><span>10.7:1 pass</span></li>
+        <li><span>Door teal links on linen</span><span>5.4:1 pass</span></li>
+        <li><span>Linen on door teal button</span><span>5.4:1 pass</span></li>
+        <li><span>Teal text on oak band</span><span>5.4:1 pass</span></li>
+      </ul>
+      <div class="verdict">
+        <p><b>Strongest at:</b> continuity. Someone arriving from Instagram will feel they are in the same place.</p>
+        <p><b>Watch for:</b> it is the most expected look for a beauty room, so it relies on her photos to feel personal.</p>
+      </div>
+    </section>
+
+    <!-- ========== 3. Olive Evening ========== -->
+    <section class="dir evening" aria-labelledby="d3">
+      <p class="label">Direction 3</p>
+      <h2 class="dir-name" id="d3">Olive Evening</h2>
+      <dl class="lines">
+        <dt>Feel</dt><dd>The pod at dusk with the lamp on: wrapped up, unhurried, cosy.</dd>
+        <dt>Colour</dt><dd>Warm cream ground, olive-brown ink text, oiled oak accent. Deep teal for dark bands, olive as fill.</dd>
+        <dt>Type</dt><dd>Young Serif + Nunito Sans. Both free for commercial use (SIL Open Font License).</dd>
+        <dt>Reference</dt><dd>An oak-framed garden room lit in the evening, olive branches on the sill.</dd>
+      </dl>
+
+      <div class="mock">
+        <div class="m-nav"><span class="wordmark">By.LaurenEmily</span><a class="btn small" href="#">Book</a></div>
+        <div class="m-hero">
+          <span class="photo-note">Photo: the pod in the evening</span>
+          <div class="door" aria-hidden="true"></div>
+          <svg class="sprig" aria-hidden="true"><use href="#sprig"/></svg>
+          <h2>Your little space to slow down</h2>
+          <p>Results-focused skincare in a quiet garden pod in Stafford.</p>
+        </div>
+        <div class="m-body">
+          <h3>I'm Lauren. Come in and get comfy.</h3>
+          <p class="muted">Sample copy. Every treatment here is unhurried, and I'll talk you through what your skin needs before we start.</p>
+          <p class="signature" aria-label="Signature: Lauren">Lauren</p>
+        </div>
+        <div class="m-card">
+          <h4>Mama Glow</h4>
+          <p class="meta">For mums-to-be | price and time from Fresha</p>
+          <p>Sample line describing the treatment and how it feels.</p>
+          <div class="actions"><a class="btn" href="#">Book on Fresha</a><a class="btn secondary" href="#">More about it</a></div>
+        </div>
+        <div class="m-proof"><span class="score">5.0</span><span class="of">on Fresha from 19 reviews</span></div>
+        <div class="m-band">
+          <h3>Not sure what to book?</h3>
+          <p>Start with your first visit guide.</p>
+          <a class="btn" href="#">Your first visit</a>
+        </div>
+      </div>
+
+      <div class="swatches">
+        <div class="sw" style="background:#F3ECE0;color:#2E2A22"><b>Warm cream</b>#F3ECE0<br>ground</div>
+        <div class="sw" style="background:#E9DFCD;color:#2E2A22"><b>Parchment</b>#E9DFCD<br>cards</div>
+        <div class="sw" style="background:#8E9468;color:#2E2A22"><b>Olive leaf</b>#8E9468<br>fill only</div>
+        <div class="sw" style="background:#8A5532;color:#F3ECE0"><b>Oiled oak</b>#8A5532<br>accent</div>
+        <div class="sw" style="background:#1D3B37;color:#F3ECE0"><b>Evening teal</b>#1D3B37<br>dark bands</div>
+        <div class="sw" style="background:#2E2A22;color:#F3ECE0"><b>Olive ink</b>#2E2A22<br>text</div>
+      </div>
+      <div class="specimen">
+        <p class="big">Rest, then glow</p>
+        <p class="names">Young Serif 400 for headings | Nunito Sans 400 and 700 for text</p>
+        <p class="body">Young Serif is soft and rounded, so headings feel friendly rather than formal. It has one weight, which keeps things simple.</p>
+      </div>
+      <ul class="contrast" aria-label="Contrast checks">
+        <li><span>Ink text on cream</span><span>12.2:1 pass</span></li>
+        <li><span>Oak links on cream</span><span>5.2:1 pass</span></li>
+        <li><span>Cream on oak button</span><span>5.2:1 pass</span></li>
+        <li><span>Cream on evening teal</span><span>10.3:1 pass</span></li>
+      </ul>
+      <div class="verdict">
+        <p><b>Strongest at:</b> cosiness. The warmest and most distinctive of the three, with the most contrast between light and dark sections.</p>
+        <p><b>Watch for:</b> green moves into the dark bands and brown leads the buttons, so it drifts furthest from her sage and teal.</p>
+      </div>
+    </section>
+
+  </div>
+
+  <div class="footnote">
+    <p>Every colour pairing shown passes WCAG AA contrast (4.5:1 for text). Sage, oak and olive are too pale or mid-toned to carry body text, so they are used as fills and decoration only.</p>
+    <p>Once a direction is chosen, it becomes the full set of brand files: tokens, a components page and a short usage guide.</p>
+  </div>
+</div>
+</body>
+</html>

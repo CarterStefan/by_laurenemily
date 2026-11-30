@@ -1,0 +1,119 @@
+/* ==========================================================================
+   By.LaurenEmily design tokens                              v1.0 · Nov 2026
+   Direction: Celadon Sage.
+   Load this before any other stylesheet. Everything else uses these
+   variables, so a colour or size changes in one place.
+   Fonts: Gilda Display 400 and Figtree 400, 600 (both SIL Open Font License),
+   self-hosted from /fonts and declared in css/fonts.css. Load fonts.css
+   straight after this file.
+   ========================================================================== */
+:root {
+  /* Colour: raw palette. Never used directly in components. */
+  --palette-porcelain-50: #F6F5EF;   /* page ground */
+  --palette-porcelain-25: #FBFAF6;   /* warm white: text on photos, form fields */
+  --palette-sage-100: #E6EADD;       /* pale sage */
+  --palette-sage-200: #D4DAC8;       /* sage hairline */
+  --palette-sage-300: #AEBB9C;       /* sage leaf: fill and decoration only */
+  --palette-sage-450: #7A8775;       /* field borders */
+  --palette-sage-550: #5A6E57;       /* photo placeholder */
+  --palette-sage-600: #52684F;       /* deep sage: the accent */
+  --palette-sage-700: #435641;       /* deep sage, pressed and hover */
+  --palette-pine-600: #5A6457;       /* muted text */
+  --palette-pine-900: #1F302C;       /* deep pine: text and dark ground */
+  --palette-pine-200: #C5D0BF;       /* muted text on dark ground */
+  --palette-celadon-600: #2F6B63;    /* celadon teal: focus ring only */
+  --palette-leaf-600: #3D6B45;       /* success */
+  --palette-clay-600: #A33A2B;       /* error */
+  --palette-clay-50: #F7E7E2;        /* error surface */
+
+  /* Colour split, by how much of each screen it covers:
+     60% dominant: --color-surface-page.
+     30% secondary: --color-surface-raised, --color-surface-fill,
+          --color-surface-inverse (footer), --color-border, --color-border-strong,
+          --color-text-primary, --color-text-muted.
+     10% accent: --color-accent and --color-accent-hover, used for the Book
+          buttons, links, the rating figure and one call-to-action band per page.
+     Outside the split: photography, --color-success, --color-error, --color-focus. */
+
+  /* Colour: roles. Components use only these. */
+  --color-surface-page: var(--palette-porcelain-50);
+  --color-surface-raised: var(--palette-sage-100);
+  --color-surface-field: var(--palette-porcelain-25);
+  --color-surface-fill: var(--palette-sage-300);       /* decoration and tags; never a text colour */
+  --color-surface-photo: var(--palette-sage-550);      /* placeholder until a real photo is in */
+  --color-surface-inverse: var(--palette-pine-900);
+  --color-text-primary: var(--palette-pine-900);
+  --color-text-muted: var(--palette-pine-600);
+  --color-text-on-photo: var(--palette-porcelain-25);
+  --color-text-on-inverse: var(--palette-porcelain-50);
+  --color-text-on-inverse-muted: var(--palette-pine-200);
+  --color-accent: var(--palette-sage-600);
+  --color-accent-hover: var(--palette-sage-700);
+  --color-accent-text: var(--palette-porcelain-50);    /* text that sits on the accent */
+  --color-border: var(--palette-sage-200);             /* decorative hairlines only */
+  --color-border-strong: var(--palette-sage-450);      /* form fields and anything that must be seen */
+  --color-focus: var(--palette-celadon-600);
+  --color-success: var(--palette-leaf-600);
+  --color-success-surface: var(--palette-sage-100);
+  --color-error: var(--palette-clay-600);
+  --color-error-surface: var(--palette-clay-50);
+  --color-photo-scrim: rgb(31 48 44 / 0.55);           /* laid over photos under white text */
+
+  /* Type */
+  --font-display: "Gilda Display", "Didot", "Bodoni 72", Georgia, "Times New Roman", serif;
+  --font-text: "Figtree", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --text-xs: 0.8125rem;    /* 13px  small print */
+  --text-sm: 0.9375rem;    /* 15px  meta, captions */
+  --text-base: 1.0625rem;  /* 17px  body */
+  --text-lg: 1.25rem;      /* 20px  lead paragraph */
+  --text-xl: 1.5rem;       /* 24px  h4, card titles */
+  --text-2xl: 1.875rem;    /* 30px  h3 */
+  --text-3xl: 2.375rem;    /* 38px  h2 */
+  --text-4xl: 3rem;        /* 48px  h1 */
+  --text-hero: clamp(2.5rem, 7vw + 0.5rem, 4.25rem);
+  --leading-tight: 1.15;
+  --leading-body: 1.6;
+  --weight-regular: 400;
+  --weight-bold: 600;
+  --tracking-display: 0.005em;
+
+  /* Space: a 4px grid */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+
+  /* Shape and depth */
+  --radius-sm: 4px;        /* buttons, fields */
+  --radius-md: 8px;        /* cards */
+  --radius-lg: 16px;       /* large panels */
+  --radius-arch: 999px 999px 0 0;  /* the pod door: photo frames only */
+  /* The pod's curved edge exactly as the home hero shows it: rising from the
+     bottom corner on the text side, leaning gently in towards the top. Traced
+     from the photo and kept at its true proportions, scaled to the photo's
+     height. Used as a mask; the wide SVG covers any photo width. */
+  --mask-pod-curve: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='2000' height='292' viewBox='0 0 2000 292'><path d='M0 292A290 444 0 0 1 94 0H2000V292Z'/></svg>");
+  --mask-pod-curve-mirror: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='2000' height='292' viewBox='0 0 2000 292'><path d='M2000 292A290 444 0 0 0 1906 0H0V292Z'/></svg>");
+  --shadow-raised: 0 1px 2px rgb(31 48 44 / 0.06), 0 8px 24px rgb(31 48 44 / 0.08);
+  --border-width: 1px;
+  --focus-width: 3px;
+  --target-min: 44px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --duration-fast: 150ms;
+  --duration-slow: 400ms;
+
+  /* Layout */
+  --measure: 65ch;
+  --page-max: 90rem;
+  --gutter: clamp(1.25rem, 5vw, 4rem);
+}
