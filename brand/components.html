@@ -3,8 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Components | By.LaurenEmily brand kit</title>
+<!-- LAUNCH: remove the preview gate (this script and the robots tag below) -->
+<script src="../js/gate.js"></script>
+<title>Components | The Little Green Pod brand kit</title>
 <meta name="robots" content="noindex">
+<script>document.documentElement.classList.add("js")</script>
 <link rel="stylesheet" href="tokens.css">
 <link rel="stylesheet" href="../css/fonts.css">
 <link rel="stylesheet" href="components.css">
@@ -31,7 +34,7 @@
 <!-- ============ Header (live, responsive) ============ -->
 <header class="site-header">
   <div class="container site-header__bar">
-    <a class="wordmark" href="#">By.LaurenEmily</a>
+    <a class="wordmark" href="#"><span class="wordmark__name">The Little Green Pod</span></a>
     <nav class="nav-inline" aria-label="Main">
       <ul>
         <li><a href="#" aria-current="page">Treatments</a></li>
@@ -87,7 +90,7 @@
   </section>
 
   <div class="container kit-head">
-    <p class="kit-label">By.LaurenEmily brand kit | Direction: Celadon Sage | v1.0, November 2026</p>
+    <p class="kit-label">The Little Green Pod by.LaurenEmily brand kit | From Lauren's brand guidelines | v2.0, November 2026</p>
     <h2>Components</h2>
     <p class="muted">Every part of the site, built from <code>tokens.css</code>. The header and hero above are live: resize the window to see the phone menu. Words marked as samples are placeholders, not final copy.</p>
   </div>
@@ -96,16 +99,17 @@
   <section class="kit-section" aria-labelledby="k-type">
     <div class="container">
       <h2 id="k-type">Type</h2>
-      <p class="kit-note">Gilda Display for headings, quotes and the wordmark. Figtree for everything else. Phone sizes first; headings step up one size from 768px.</p>
-      <div class="type-row"><span class="type-row__spec">Hero | Gilda Display | 40 to 68px fluid</span><p class="display" style="font-size: var(--text-hero)">Rest, then glow</p></div>
-      <div class="type-row"><span class="type-row__spec">h1 | Gilda Display | 38px, 48px wide</span><h1>Treatments and prices</h1></div>
-      <div class="type-row"><span class="type-row__spec">h2 | Gilda Display | 30px, 38px wide</span><h2>Your first visit</h2></div>
-      <div class="type-row"><span class="type-row__spec">h3 | Gilda Display | 24px, 30px wide</span><h3>What happens on the day</h3></div>
-      <div class="type-row"><span class="type-row__spec">h4 | Gilda Display | 20px</span><h4>Do I need to bring anything?</h4></div>
-      <div class="type-row"><span class="type-row__spec">Lead | Figtree 400 | 20px</span><p class="lead">Sample copy. I'm Lauren, and this is my little garden pod. Come in, get comfy, and let's look after your skin.</p></div>
-      <div class="type-row"><span class="type-row__spec">Body | Figtree 400 | 17px, line height 1.6</span><p>Sample copy. Before every treatment we'll have a quick chat about your skin, what it needs and how you'd like to feel afterwards. There's no rush, and no pressure to buy anything. <a href="#">Read about your first visit</a>.</p></div>
-      <div class="type-row"><span class="type-row__spec">Bold | Figtree 600 | labels, buttons, prices</span><p><strong>Mon and Fri 10am to 8pm</strong></p></div>
-      <div class="type-row"><span class="type-row__spec">Small print | Figtree 400 | 13px, muted</span><p class="small">The full address is sent to you when you book.</p></div>
+      <p class="kit-note">Lancelot for large headings, quotes and the wordmark. Optima (Belleza where Optima isn't installed) for sub-headings and the written word, one weight. Sacramento in place of Handsome for a few words of script. Phone sizes first; headings step up one size from 768px.</p>
+      <div class="type-row"><span class="type-row__spec">Script | Sacramento | 32 to 44px fluid</span><p class="script">a place for wellness</p></div>
+      <div class="type-row"><span class="type-row__spec">Hero | Lancelot | 44 to 76px fluid</span><p class="display" style="font-size: var(--text-hero)">Rest, then glow</p></div>
+      <div class="type-row"><span class="type-row__spec">h1 | Lancelot | 42px, 52px wide</span><h1>Treatments and prices</h1></div>
+      <div class="type-row"><span class="type-row__spec">h2 | Lancelot | 32px, 42px wide</span><h2>Your first visit</h2></div>
+      <div class="type-row"><span class="type-row__spec">h3 | Optima / Belleza | 26px, 32px wide</span><h3>What happens on the day</h3></div>
+      <div class="type-row"><span class="type-row__spec">h4 | Optima / Belleza | 21px</span><h4>Do I need to bring anything?</h4></div>
+      <div class="type-row"><span class="type-row__spec">Lead | Optima / Belleza | 21px</span><p class="lead">Sample copy. I'm Lauren, and this is my little garden pod. Come in, get comfy, and let's look after your skin.</p></div>
+      <div class="type-row"><span class="type-row__spec">Body | Optima / Belleza | 18px, line height 1.6</span><p>Sample copy. Before every treatment we'll have a quick chat about your skin, what it needs and how you'd like to feel when you leave.</p></div>
+      <div class="type-row"><span class="type-row__spec">Labels | Optima / Belleza | labels, buttons, prices</span><p><strong>Mon and Fri 10am to 8pm</strong></p></div>
+      <div class="type-row"><span class="type-row__spec">Small print | Optima / Belleza | 14px, muted</span><p class="small">The full address is sent to you when you book.</p></div>
     </div>
   </section>
 
@@ -142,7 +146,7 @@
       <p class="kit-note">Screens 1024px and wider show six main links and the Book button (see the top of this page). Phones show the wordmark, a Book button and Menu, which opens every page. Below is the phone menu, open.</p>
       <div class="kit-frame">
         <div class="site-header__bar container">
-          <span class="wordmark">By.LaurenEmily</span>
+          <span class="wordmark"><span class="wordmark__name">The Little Green Pod</span> <span class="wordmark__by">by.<i>L</i>aurenEmily</span></span>
           <button class="nav-toggle" type="button" aria-expanded="true" tabindex="-1"><span class="nav-toggle__icon" aria-hidden="true"></span><span>Close</span></button>
         </div>
         <div class="container mobile-menu">
@@ -285,18 +289,19 @@
   <section class="kit-section" aria-labelledby="k-colour">
     <div class="container">
       <h2 id="k-colour">Colour roles</h2>
-      <p class="kit-note">60% porcelain page, 30% sage surfaces, hairlines and pine text, 10% deep sage accent. Components use these role names only.</p>
+      <p class="kit-note">60% warm white page, 30% cream bands and cards, hairlines and olive text, 10% deep sage accent. Components use these role names only.</p>
       <div class="swatches">
-        <div class="swatch"><div class="swatch__chip" style="background: var(--color-surface-page); color: var(--color-text-primary)">Page</div><div class="swatch__info"><code>--color-surface-page</code>Porcelain #F6F5EF | 60%</div></div>
-        <div class="swatch"><div class="swatch__chip" style="background: var(--color-surface-raised); color: var(--color-text-primary)">Raised</div><div class="swatch__info"><code>--color-surface-raised</code>Pale sage #E6EADD | cards</div></div>
-        <div class="swatch"><div class="swatch__chip" style="background: var(--color-surface-fill); color: var(--color-text-primary)">Fill</div><div class="swatch__info"><code>--color-surface-fill</code>Sage leaf #AEBB9C | never as text</div></div>
-        <div class="swatch"><div class="swatch__chip" style="background: var(--color-border); color: var(--color-text-primary)">Border</div><div class="swatch__info"><code>--color-border</code>#D4DAC8 | decorative lines</div></div>
-        <div class="swatch"><div class="swatch__chip" style="background: var(--color-border-strong); color: var(--color-surface-field)">Border strong</div><div class="swatch__info"><code>--color-border-strong</code>#7A8775 | fields, 3.5:1</div></div>
-        <div class="swatch"><div class="swatch__chip" style="background: var(--color-accent); color: var(--color-accent-text)">Accent</div><div class="swatch__info"><code>--color-accent</code>Deep sage #52684F | 10%</div></div>
-        <div class="swatch"><div class="swatch__chip" style="background: var(--color-accent-hover); color: var(--color-accent-text)">Accent hover</div><div class="swatch__info"><code>--color-accent-hover</code>#435641</div></div>
-        <div class="swatch"><div class="swatch__chip" style="background: var(--color-text-primary); color: var(--color-surface-page)">Text</div><div class="swatch__info"><code>--color-text-primary</code>Deep pine #1F302C</div></div>
-        <div class="swatch"><div class="swatch__chip" style="background: var(--color-text-muted); color: var(--color-surface-page)">Muted</div><div class="swatch__info"><code>--color-text-muted</code>#5A6457</div></div>
-        <div class="swatch"><div class="swatch__chip" style="background: var(--color-focus); color: var(--color-surface-page)">Focus</div><div class="swatch__info"><code>--color-focus</code>Celadon teal #2F6B63 | focus ring only</div></div>
+        <div class="swatch"><div class="swatch__chip" style="background: var(--color-surface-page); color: var(--color-text-primary)">Page</div><div class="swatch__info"><code>--color-surface-page</code>Warm white #FBF8F3 | 60%</div></div>
+        <div class="swatch"><div class="swatch__chip" style="background: var(--color-surface-raised); color: var(--color-text-primary)">Raised</div><div class="swatch__info"><code>--color-surface-raised</code>Cream #EFE7DD (brand) | cards, bands</div></div>
+        <div class="swatch"><div class="swatch__chip" style="background: var(--color-surface-fill); color: var(--color-text-on-inverse)">Fill</div><div class="swatch__info"><code>--color-surface-fill</code>Sage #78947C (brand) | fills only, large text at most</div></div>
+        <div class="swatch"><div class="swatch__chip" style="background: var(--color-surface-quiet); color: var(--color-text-primary)">Quiet</div><div class="swatch__info"><code>--color-surface-quiet</code>Grey sage #9DA28F (brand) | decoration</div></div>
+        <div class="swatch"><div class="swatch__chip" style="background: var(--color-border); color: var(--color-text-primary)">Border</div><div class="swatch__info"><code>--color-border</code>#E2D9CC | decorative lines</div></div>
+        <div class="swatch"><div class="swatch__chip" style="background: var(--color-border-strong); color: var(--color-surface-field)">Border strong</div><div class="swatch__info"><code>--color-border-strong</code>Khaki #7C765C (brand) | fields, tags</div></div>
+        <div class="swatch"><div class="swatch__chip" style="background: var(--color-accent); color: var(--color-accent-text)">Accent</div><div class="swatch__info"><code>--color-accent</code>Deep sage #506453 | 10%</div></div>
+        <div class="swatch"><div class="swatch__chip" style="background: var(--color-accent-hover); color: var(--color-accent-text)">Accent hover</div><div class="swatch__info"><code>--color-accent-hover</code>Dark olive #464A3D</div></div>
+        <div class="swatch"><div class="swatch__chip" style="background: var(--color-text-primary); color: var(--color-surface-page)">Text</div><div class="swatch__info"><code>--color-text-primary</code>Dark olive #464A3D (brand)</div></div>
+        <div class="swatch"><div class="swatch__chip" style="background: var(--color-text-muted); color: var(--color-surface-page)">Muted</div><div class="swatch__info"><code>--color-text-muted</code>Deepened khaki #6C6953</div></div>
+        <div class="swatch"><div class="swatch__chip" style="background: var(--color-focus); color: var(--color-surface-page)">Focus</div><div class="swatch__info"><code>--color-focus</code>Khaki #7C765C | focus ring</div></div>
         <div class="swatch"><div class="swatch__chip" style="background: var(--color-success); color: var(--color-surface-page)">Success</div><div class="swatch__info"><code>--color-success</code>#3D6B45</div></div>
         <div class="swatch"><div class="swatch__chip" style="background: var(--color-error); color: var(--color-surface-page)">Error</div><div class="swatch__info"><code>--color-error</code>Clay #A33A2B</div></div>
       </div>
@@ -306,22 +311,22 @@
           <caption class="visually-hidden">Contrast results for each pairing</caption>
           <thead><tr><th scope="col">Pairing</th><th scope="col">Sample</th><th scope="col">Ratio</th><th scope="col">Needs</th></tr></thead>
           <tbody>
-            <tr><td>Text on page</td><td><span class="sample" style="color: var(--color-text-primary); background: var(--color-surface-page)">Aa</span></td><td class="num">12.67:1</td><td>4.5 | pass</td></tr>
-            <tr><td>Text on raised</td><td><span class="sample" style="color: var(--color-text-primary); background: var(--color-surface-raised)">Aa</span></td><td class="num">11.32:1</td><td>4.5 | pass</td></tr>
-            <tr><td>Muted on page</td><td><span class="sample" style="color: var(--color-text-muted); background: var(--color-surface-page)">Aa</span></td><td class="num">5.66:1</td><td>4.5 | pass</td></tr>
-            <tr><td>Muted on raised</td><td><span class="sample" style="color: var(--color-text-muted); background: var(--color-surface-raised)">Aa</span></td><td class="num">5.06:1</td><td>4.5 | pass</td></tr>
-            <tr><td>Accent link on page</td><td><span class="sample" style="color: var(--color-accent); background: var(--color-surface-page)">Aa</span></td><td class="num">5.57:1</td><td>4.5 | pass</td></tr>
-            <tr><td>Accent link on raised</td><td><span class="sample" style="color: var(--color-accent); background: var(--color-surface-raised)">Aa</span></td><td class="num">4.98:1</td><td>4.5 | pass</td></tr>
-            <tr><td>Button text on accent</td><td><span class="sample" style="color: var(--color-accent-text); background: var(--color-accent)">Aa</span></td><td class="num">5.57:1</td><td>4.5 | pass</td></tr>
-            <tr><td>Button text on hover</td><td><span class="sample" style="color: var(--color-accent-text); background: var(--color-accent-hover)">Aa</span></td><td class="num">7.27:1</td><td>4.5 | pass</td></tr>
-            <tr><td>Footer text</td><td><span class="sample" style="color: var(--color-text-on-inverse); background: var(--color-surface-inverse)">Aa</span></td><td class="num">12.67:1</td><td>4.5 | pass</td></tr>
-            <tr><td>Footer muted</td><td><span class="sample" style="color: var(--color-text-on-inverse-muted); background: var(--color-surface-inverse)">Aa</span></td><td class="num">8.67:1</td><td>4.5 | pass</td></tr>
-            <tr><td>White on photo placeholder</td><td><span class="sample" style="color: var(--color-text-on-photo); background: var(--color-surface-photo)">Aa</span></td><td class="num">5.29:1</td><td>4.5 | pass</td></tr>
-            <tr><td>Text on sage fill</td><td><span class="sample" style="color: var(--color-text-primary); background: var(--color-surface-fill)">Aa</span></td><td class="num">6.85:1</td><td>4.5 | pass</td></tr>
-            <tr><td>Error on page</td><td><span class="sample" style="color: var(--color-error); background: var(--color-surface-page)">Aa</span></td><td class="num">6.01:1</td><td>4.5 | pass</td></tr>
-            <tr><td>Success on pale sage</td><td><span class="sample" style="color: var(--color-success); background: var(--color-success-surface)">Aa</span></td><td class="num">5.07:1</td><td>4.5 | pass</td></tr>
-            <tr><td>Field border on page</td><td><span class="sample" style="color: var(--color-border-strong); background: var(--color-surface-page)">ui</span></td><td class="num">3.46:1</td><td>3 | pass</td></tr>
-            <tr><td>Focus ring on page</td><td><span class="sample" style="color: var(--color-focus); background: var(--color-surface-page)">ui</span></td><td class="num">5.65:1</td><td>3 | pass</td></tr>
+            <tr><td>Text on page</td><td><span class="sample" style="color: var(--color-text-primary); background: var(--color-surface-page)">Aa</span></td><td class="num">8.59:1</td><td>4.5 | pass</td></tr>
+            <tr><td>Text on cream</td><td><span class="sample" style="color: var(--color-text-primary); background: var(--color-surface-raised)">Aa</span></td><td class="num">7.43:1</td><td>4.5 | pass</td></tr>
+            <tr><td>Muted on page</td><td><span class="sample" style="color: var(--color-text-muted); background: var(--color-surface-page)">Aa</span></td><td class="num">5.24:1</td><td>4.5 | pass</td></tr>
+            <tr><td>Muted on cream</td><td><span class="sample" style="color: var(--color-text-muted); background: var(--color-surface-raised)">Aa</span></td><td class="num">4.53:1</td><td>4.5 | pass</td></tr>
+            <tr><td>Accent link on page</td><td><span class="sample" style="color: var(--color-accent); background: var(--color-surface-page)">Aa</span></td><td class="num">6.03:1</td><td>4.5 | pass</td></tr>
+            <tr><td>Accent link on cream</td><td><span class="sample" style="color: var(--color-accent); background: var(--color-surface-raised)">Aa</span></td><td class="num">5.21:1</td><td>4.5 | pass</td></tr>
+            <tr><td>Button text on accent</td><td><span class="sample" style="color: var(--color-accent-text); background: var(--color-accent)">Aa</span></td><td class="num">6.03:1</td><td>4.5 | pass</td></tr>
+            <tr><td>Button text on hover</td><td><span class="sample" style="color: var(--color-accent-text); background: var(--color-accent-hover)">Aa</span></td><td class="num">8.59:1</td><td>4.5 | pass</td></tr>
+            <tr><td>Footer text</td><td><span class="sample" style="color: var(--color-text-on-inverse); background: var(--color-surface-inverse)">Aa</span></td><td class="num">8.59:1</td><td>4.5 | pass</td></tr>
+            <tr><td>Footer muted</td><td><span class="sample" style="color: var(--color-text-on-inverse-muted); background: var(--color-surface-inverse)">Aa</span></td><td class="num">6.12:1</td><td>4.5 | pass</td></tr>
+            <tr><td>White on photo placeholder</td><td><span class="sample" style="color: var(--color-text-on-photo); background: var(--color-surface-photo)">Aa</span></td><td class="num">6.03:1</td><td>4.5 | pass</td></tr>
+            <tr><td>Large white on sage fill</td><td><span class="sample" style="color: var(--color-text-on-inverse); background: var(--color-surface-fill)">Aa</span></td><td class="num">3.13:1</td><td>3 (large) | pass</td></tr>
+            <tr><td>Error on page</td><td><span class="sample" style="color: var(--color-error); background: var(--color-surface-page)">Aa</span></td><td class="num">6.20:1</td><td>4.5 | pass</td></tr>
+            <tr><td>Success on cream</td><td><span class="sample" style="color: var(--color-success); background: var(--color-success-surface)">Aa</span></td><td class="num">5.06:1</td><td>4.5 | pass</td></tr>
+            <tr><td>Field border on page</td><td><span class="sample" style="color: var(--color-border-strong); background: var(--color-surface-page)">ui</span></td><td class="num">4.31:1</td><td>3 | pass</td></tr>
+            <tr><td>Focus ring on page</td><td><span class="sample" style="color: var(--color-focus); background: var(--color-surface-page)">ui</span></td><td class="num">4.31:1</td><td>3 | pass</td></tr>
           </tbody>
         </table>
       </div>
@@ -332,39 +337,50 @@
 
 <!-- ============ Footer ============ -->
 <footer class="site-footer">
-  <div class="container site-footer__inner">
-    <div>
-      <a class="wordmark" href="#">By.LaurenEmily</a>
-      <p>Your little space to slow down.</p>
-      <a class="btn btn--on-dark" href="#">Book on Fresha</a>
+  <div class="container site-footer__top">
+    <div class="site-footer__intro">
+      <p class="site-footer__line">Your little space to slow down.</p>
+      <a class="btn btn--on-dark" href="https://www.fresha.com/a/by-laurenemily-stafford-archford-gardens-ejxsmpq6/booking" target="_blank" rel="noopener">Book on Fresha<span class="visually-hidden"> (opens in a new tab)</span></a>
     </div>
-    <div>
-      <h3>Finding me</h3>
-      <p>A garden pod in Stafford, ST18 (Milwich area). Women only. Parking on site. Your full address is sent when you book.</p>
+    <div class="site-footer__cols">
+      <div>
+        <h2 class="h3">Finding me</h2>
+        <p>A garden pod at my home in Stafford, ST18 (Milwich area). Women only. Parking available. Your full address is in your booking confirmation.</p>
+      </div>
+      <div>
+        <h2 class="h3">Opening hours</h2>
+        <!-- CONFIRM: Fresha's summary line says Mon to Fri 10 to 8. These match Fresha's day-by-day hours. -->
+        <ul>
+          <li>Mon and Fri: 10am to 8pm</li>
+          <li>Sat and Sun: 10am to 4pm</li>
+          <li>Tue to Thu: closed</li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="h3">More</h2>
+        <ul>
+          <li><a href="../reviews.html">Reviews</a></li>
+          <li><a href="../faq.html">Questions</a></li>
+          <li><a href="../gift-vouchers.html">Gift vouchers</a></li>
+          <li><a href="https://www.instagram.com/by.lauren_emily/">Instagram @by.lauren_emily</a></li>
+        </ul>
+      </div>
     </div>
-    <div>
-      <h3>Opening hours</h3>
-      <ul>
-        <li>Mon and Fri: 10am to 8pm</li>
-        <li>Sat and Sun: 10am to 4pm</li>
-        <li>Tue to Thu: closed</li>
-        <li>(Sample: hours to be confirmed)</li>
-      </ul>
-    </div>
-    <div>
-      <h3>Elsewhere</h3>
-      <ul>
-        <li><a href="#">Instagram @by.lauren_emily</a></li>
-        <li><a href="#">Reviews on Fresha</a></li>
-        <li><a href="#">Gift vouchers</a></li>
-        <li><a href="#">FAQ</a></li>
-      </ul>
-    </div>
+  </div>
+  <div class="container site-footer__base">
+    <!-- The logo at the full width of the page. LAUNCH: swap the illustration for Lauren's original artwork (SVG, or PNG at 1000px+) -->
+    <a class="site-footer__logo" href="../index.html">
+      <img class="site-footer__mark" src="../images/brand/pod-door-illustration.webp" width="341" height="355" alt="" loading="lazy" decoding="async">
+      <span class="site-footer__words">
+        <span class="site-footer__name">The Little Green Pod</span>
+        <span class="site-footer__by">by.<i>L</i>aurenEmily</span>
+      </span>
+      <span class="visually-hidden">, home page</span>
+    </a>
     <div class="site-footer__legal">
-      <p>&copy; 2026 By.LaurenEmily</p>
+      <p>&copy; 2026 The Little Green Pod by.LaurenEmily</p>
       <ul>
-        <li><a href="#">Privacy</a></li>
-        <li><a href="#">Cookies</a></li>
+        <li><a href="../privacy.html">Privacy</a></li>
       </ul>
     </div>
   </div>

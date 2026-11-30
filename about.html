@@ -3,23 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>About Lauren | By.LaurenEmily</title>
-<meta name="description" content="Meet Lauren, the therapist behind By.LaurenEmily: results-focused skincare and relaxing treatments in a cosy garden pod in Stafford.">
+<!-- LAUNCH: remove the preview gate (this script and the robots tag below) -->
+<script src="js/gate.js"></script>
+<meta name="robots" content="noindex, nofollow">
+<title>About Lauren | The Little Green Pod</title>
+<meta name="description" content="Meet Lauren, the therapist behind The Little Green Pod: results-focused skincare and relaxing treatments in a cosy garden pod in Stafford.">
 <meta name="theme-color" content="#F6F5EF">
 <!-- LAUNCH: add <link rel="canonical"> and make og:url and og:image absolute once the domain is set. -->
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="By.LaurenEmily">
-<meta property="og:title" content="About Lauren | By.LaurenEmily">
-<meta property="og:description" content="Meet Lauren, the therapist behind By.LaurenEmily: results-focused skincare and relaxing treatments in a cosy garden pod in Stafford.">
+<meta property="og:site_name" content="The Little Green Pod by.LaurenEmily">
+<meta property="og:title" content="About Lauren | The Little Green Pod">
+<meta property="og:description" content="Meet Lauren, the therapist behind The Little Green Pod: results-focused skincare and relaxing treatments in a cosy garden pod in Stafford.">
 <meta property="og:image" content="images/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The sage-green arched door of Lauren's garden pod">
+<meta property="og:image:alt" content="Lauren's sage-green garden pod, with a wreath on the door">
 <meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/gilda-display-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.classList.add("js")</script>
 <link rel="stylesheet" href="brand/tokens.css">
 <link rel="stylesheet" href="css/fonts.css">
 <link rel="stylesheet" href="brand/components.css">
@@ -45,12 +49,11 @@
 
 <header class="site-header">
   <div class="container site-header__bar">
-    <a class="wordmark" href="index.html">By.LaurenEmily</a>
+    <a class="wordmark" href="index.html"><span class="wordmark__name">The Little Green Pod</span></a>
     <nav class="nav-inline" aria-label="Main">
       <ul>
           <li><a href="treatments.html">Treatments</a></li>
           <li><a href="mums.html">For mums</a></li>
-          <li><a href="first-visit.html">Your first visit</a></li>
           <li><a href="about.html" aria-current="page">About</a></li>
           <li><a href="the-pod.html">The pod</a></li>
           <li><a href="contact.html">Contact</a></li>
@@ -70,7 +73,6 @@
           <li><a href="index.html">Home</a></li>
           <li><a href="treatments.html">Treatments and prices</a></li>
           <li><a href="mums.html">Mums and mums-to-be</a></li>
-          <li><a href="first-visit.html">Your first visit</a></li>
           <li><a href="about.html" aria-current="page">About Lauren</a></li>
           <li><a href="the-pod.html">The pod</a></li>
           <li><a href="reviews.html">Reviews</a></li>
@@ -84,44 +86,67 @@
 </header>
 
 <main id="main">
-  <div class="page-header half">
+  <div class="page-header page-header--card half half--card">
     <div class="half__text">
       <svg class="ornament" viewBox="0 0 120 48" aria-hidden="true" focusable="false"><use href="#olive-sprig"/></svg>
       <h1>Hello, I'm Lauren</h1>
-      <p class="lead">I'm the owner and therapist at By.LaurenEmily, and the person who will look after you when you visit.</p>
+      <p class="lead">I'm the owner and therapist at The Little Green Pod, and the person who will look after you when you visit.</p>
       <a class="btn" href="https://www.fresha.com/a/by-laurenemily-stafford-archford-gardens-ejxsmpq6/booking" target="_blank" rel="noopener">Book on Fresha<span class="visually-hidden"> (opens in a new tab)</span></a>
     </div>
-    <div class="half__media" style="--focus: 57% 30%">
-      <img src="images/lauren-1280.webp" srcset="images/lauren-720.webp 720w, images/lauren-1280.webp 1280w" sizes="(min-width: 48rem) 50vw, 100vw" width="1280" height="720" alt="Lauren, smiling, in a teal tunic inside her wooden treatment pod" fetchpriority="high" decoding="async">
+    <div class="half__media" style="--focus: 50% 25%">
+      <img src="images/photos/lauren-portrait-1200.webp" srcset="images/photos/lauren-portrait-480.webp 480w, images/photos/lauren-portrait-800.webp 800w, images/photos/lauren-portrait-1200.webp 1200w, images/photos/lauren-portrait-1600.webp 1600w" sizes="(min-width: 90rem) 44rem, (min-width: 48rem) 48vw, 100vw" width="1600" height="2400" alt="Lauren, smiling, in her teal tunic beside the treatment bed in the pod" fetchpriority="high" decoding="async">
     </div>
   </div>
 
-  <section class="section half half--sticky half--media-left" style="padding-top: 0" aria-labelledby="why">
-    <div class="half__text prose">
-      <h2 id="why">A little space to slow down</h2>
-      <p>By.LaurenEmily is a cosy, home-based beauty retreat in Stafford, created to offer more than just a treatment. It's a place where you can take a breath, leave the outside world behind and enjoy a little time dedicated entirely to you.</p>
-      <p>Whether you're looking to unwind with a relaxing facial, refresh and sculpt your skin, experience the benefits of lymphatic drainage or simply enjoy a well-deserved moment of calm, every treatment is designed with your comfort, wellbeing and individual needs in mind.</p>
-      <p>From advanced skin treatments to soothing, restorative experiences, my approach combines results-focused skincare with thoughtful touches that make your appointment feel truly special.</p>
-      <p>I also offer my Skin to Skin Facial, created especially for new mums who deserve a moment of care without having to be apart from their little one.</p>
+  <section class="section section--raised" aria-labelledby="why">
+    <div class="container stack-cards">
+      <div class="half half--card half--media-left">
+        <div class="half__text">
+          <h2 id="why">A little space to slow down</h2>
+          <p>The Little Green Pod is a cosy, home-based beauty retreat in Stafford, created to offer more than just a treatment.</p>
+          <p>It's a place where you can take a breath, leave the outside world behind and enjoy a little time dedicated entirely to you.</p>
+          <p>Whether you're looking to unwind with a relaxing facial, refresh and sculpt your skin, experience the benefits of lymphatic drainage or simply enjoy a well-deserved moment of calm, every treatment is designed with your comfort, wellbeing and individual needs in mind.</p>
+        </div>
+        <div class="half__media" style="--focus: 50% 55%">
+          <img src="images/photos/bed-lamp-1200.webp" srcset="images/photos/bed-lamp-480.webp 480w, images/photos/bed-lamp-800.webp 800w, images/photos/bed-lamp-1200.webp 1200w, images/photos/bed-lamp-1600.webp 1600w" sizes="(min-width: 90rem) 44rem, (min-width: 48rem) 48vw, 100vw" width="1600" height="2400" alt="The treatment bed under a curved lamp, seen past olive leaves" loading="lazy" decoding="async">
+        </div>
+      </div>
 
-      <h2>How I work</h2>
-      <p>Every appointment starts with your skin: its history, what's bothering you and what you'd like to change. I assess it on the day and choose the treatment it needs. No fixed facial. No guesswork.</p>
-      <p>You'll always leave knowing how to look after your skin at home and what to do next.</p>
-      <!-- CONFIRM with Lauren: training, qualifications and how long she has been practising, and whether to mention her love of Korean skincare. -->
-      <p class="lead">Your time. Your skin. Your moment. I look forward to welcoming you.</p>
-    </div>
-    <div class="half__media" style="--focus: 55% 50%">
-      <img src="images/pod-bed-lamp-1280.webp" srcset="images/pod-bed-lamp-720.webp 720w, images/pod-bed-lamp-1280.webp 1280w" sizes="(min-width: 48rem) 50vw, 100vw" width="1280" height="720" alt="The treatment bed with white pillows and a sage velvet cushion, under a curved lamp" loading="lazy" decoding="async">
+      <div class="half half--card">
+        <div class="half__text">
+          <h2 id="approach">Skincare with thoughtful touches</h2>
+          <p>From advanced skin treatments to soothing, restorative experiences, my approach combines results-focused skincare with thoughtful touches that make your appointment feel truly special.</p>
+          <p>I also offer my <a href="mums.html#skin-to-skin">Skin to Skin Facial</a>, created especially for new mums who deserve a moment of care without having to be apart from their little one.</p>
+        </div>
+        <div class="half__media" style="--focus: 50% 70%">
+          <img src="images/photos/treatment-bowl-1200.webp" srcset="images/photos/treatment-bowl-480.webp 480w, images/photos/treatment-bowl-800.webp 800w, images/photos/treatment-bowl-1200.webp 1200w, images/photos/treatment-bowl-1600.webp 1600w" sizes="(min-width: 90rem) 44rem, (min-width: 48rem) 48vw, 100vw" width="1600" height="2400" alt="Lauren mixing a treatment in a small gold bowl" loading="lazy" decoding="async">
+        </div>
+      </div>
+
+      <div class="half half--card half--media-left">
+        <div class="half__text">
+          <h2 id="how">How I work</h2>
+          <p>Every appointment starts with your skin: its history, what's bothering you and what you'd like to change.</p>
+          <p>I assess it on the day and choose the treatment it needs. No fixed facial. No guesswork.</p>
+          <p>You'll always leave knowing how to look after your skin at home and what to do next.</p>
+          <!-- CONFIRM with Lauren: training, qualifications and how long she has been practising, and whether to mention her love of Korean skincare. -->
+        </div>
+        <div class="half__media" style="--focus: 50% 55%">
+          <img src="images/photos/skin-check-1200.webp" srcset="images/photos/skin-check-480.webp 480w, images/photos/skin-check-800.webp 800w, images/photos/skin-check-1200.webp 1200w, images/photos/skin-check-1600.webp 1600w" sizes="(min-width: 90rem) 44rem, (min-width: 48rem) 48vw, 100vw" width="1600" height="2400" alt="Lauren treating a client's skin under the lamp" loading="lazy" decoding="async">
+        </div>
+      </div>
+
+      <p class="sign-off">Your time. Your skin. Your moment.<br>I look forward to welcoming you.</p>
     </div>
   </section>
 
-  <section class="section section--raised" aria-labelledby="about-quote">
+  <section class="section section--statement" aria-labelledby="about-quote">
     <div class="container">
       <h2 id="about-quote" class="visually-hidden">From a client</h2>
-      <figure class="quote quote--feature">
-          <blockquote><p>I went for my second microneedling treatment with Lauren today, and the results are amazing already! She was so knowledgeable with what products will work with my skin type, and helped by advising on the next treatment I should have in order to maximise glowing, nourished skin! Thank you ✨✨✨</p></blockquote>
-          <figcaption><strong>Lydia E</strong>, Microneedling: skin renewal<span class="quote__meta">Fresha review, November 2026</span></figcaption>
-        </figure>
+      <figure class="statement statement--long">
+        <blockquote><p>I went for my second microneedling treatment with Lauren today, and the results are amazing already! She was so knowledgeable with what products will work with my skin type, and helped by advising on the next treatment I should have in order to maximise glowing, nourished skin! Thank you ✨✨✨</p></blockquote>
+        <figcaption><span class="statement__name">Lydia E</span><span class="statement__detail">Microneedling: skin renewal<span aria-hidden="true"> · </span><span class="visually-hidden">, </span>Fresha review, November 2026</span></figcaption>
+      </figure>
     </div>
   </section>
 
@@ -138,36 +163,48 @@
 </main>
 
 <footer class="site-footer">
-  <div class="container site-footer__inner">
-    <div>
-      <a class="wordmark" href="index.html">By.LaurenEmily</a>
-      <p>Your little space to slow down.</p>
+  <div class="container site-footer__top">
+    <div class="site-footer__intro">
+      <p class="site-footer__line">Your little space to slow down.</p>
       <a class="btn btn--on-dark" href="https://www.fresha.com/a/by-laurenemily-stafford-archford-gardens-ejxsmpq6/booking" target="_blank" rel="noopener">Book on Fresha<span class="visually-hidden"> (opens in a new tab)</span></a>
     </div>
-    <div>
-      <h2 class="h3">Finding me</h2>
-      <p>A garden pod at my home in Stafford, ST18 (Milwich area). Women only. Parking available. Your full address is in your booking confirmation.</p>
+    <div class="site-footer__cols">
+      <div>
+        <h2 class="h3">Finding me</h2>
+        <p>A garden pod at my home in Stafford, ST18 (Milwich area). Women only. Parking available. Your full address is in your booking confirmation.</p>
+      </div>
+      <div>
+        <h2 class="h3">Opening hours</h2>
+        <!-- CONFIRM: Fresha's summary line says Mon to Fri 10 to 8. These match Fresha's day-by-day hours. -->
+        <ul>
+          <li>Mon and Fri: 10am to 8pm</li>
+          <li>Sat and Sun: 10am to 4pm</li>
+          <li>Tue to Thu: closed</li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="h3">More</h2>
+        <ul>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="faq.html">Questions</a></li>
+          <li><a href="gift-vouchers.html">Gift vouchers</a></li>
+          <li><a href="https://www.instagram.com/by.lauren_emily/">Instagram @by.lauren_emily</a></li>
+        </ul>
+      </div>
     </div>
-    <div>
-      <h2 class="h3">Opening hours</h2>
-      <!-- CONFIRM: Fresha's summary line says Mon to Fri 10 to 8. These match Fresha's day-by-day hours. -->
-      <ul>
-        <li>Mon and Fri: 10am to 8pm</li>
-        <li>Sat and Sun: 10am to 4pm</li>
-        <li>Tue to Thu: closed</li>
-      </ul>
-    </div>
-    <div>
-      <h2 class="h3">More</h2>
-      <ul>
-        <li><a href="reviews.html">Reviews</a></li>
-        <li><a href="faq.html">Questions</a></li>
-        <li><a href="gift-vouchers.html">Gift vouchers</a></li>
-        <li><a href="https://www.instagram.com/by.lauren_emily/">Instagram @by.lauren_emily</a></li>
-      </ul>
-    </div>
+  </div>
+  <div class="container site-footer__base">
+    <!-- The logo at the full width of the page. LAUNCH: swap the illustration for Lauren's original artwork (SVG, or PNG at 1000px+) -->
+    <a class="site-footer__logo" href="index.html">
+      <img class="site-footer__mark" src="images/brand/pod-door-illustration.webp" width="341" height="355" alt="" loading="lazy" decoding="async">
+      <span class="site-footer__words">
+        <span class="site-footer__name">The Little Green Pod</span>
+        <span class="site-footer__by">by.<i>L</i>aurenEmily</span>
+      </span>
+      <span class="visually-hidden">, home page</span>
+    </a>
     <div class="site-footer__legal">
-      <p>&copy; 2026 By.LaurenEmily</p>
+      <p>&copy; 2026 The Little Green Pod by.LaurenEmily</p>
       <ul>
         <li><a href="privacy.html">Privacy</a></li>
       </ul>

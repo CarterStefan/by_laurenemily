@@ -1,34 +1,35 @@
-# DESIGN.md: By.LaurenEmily
+# DESIGN.md: The Little Green Pod by.LaurenEmily
 
-Read before designing any page. The values live in `brand/tokens.css`; every component is in `brand/components.html` and `brand/components.css`. The usage guide is `brand/BRAND.md`.
+Read before designing any page. The values live in `brand/tokens.css`; every component is in `brand/components.html` and `brand/components.css`. The usage guide is `brand/BRAND.md`, built from Lauren's brand guidelines (The Emilie Edit), which win over anything here.
 
 ## Direction
 
-- **Name:** Celadon Sage
-- **Feel:** Calm and quietly expert, like a Korean skincare counter, with the warmth of Lauren's garden pod.
-- **Colour:** Porcelain ground, deep pine text, deep sage accent. Soft sage for cards and fills.
-- **Type:** Gilda Display (headings) + Figtree (text).
-- **Reference:** Grey-green celadon glaze, the colour of dried sage leaves, on cream porcelain.
+- **Name:** The Little Green Pod
+- **Feel:** Calm and professional, quietly luxurious, with a natural and motherly warmth. "A place for wellness."
+- **Colour:** Warm white ground, dark olive text, cream bands and cards, deep sage buttons. Sage green and grey sage as fills.
+- **Type:** Lancelot (large headings) + Optima, or Belleza where Optima isn't installed (sub-headings and text) + Sacramento standing in for Handsome (script flourishes).
+- **Reference:** The illustrated pod door in the logo.
 
 ## Colour roles
 
 | Role | Value | Use |
 | --- | --- | --- |
-| `--color-surface-page` | #F6F5EF porcelain | Page ground |
-| `--color-surface-raised` | #E6EADD pale sage | Cards, section bands |
-| `--color-surface-field` | #FBFAF6 | Form fields |
-| `--color-surface-fill` | #AEBB9C sage leaf | Tags, ornaments. Never a text colour |
-| `--color-surface-photo` | #5A6E57 | Photo placeholder |
-| `--color-surface-inverse` | #1F302C deep pine | Footer |
-| `--color-text-primary` | #1F302C | Text |
-| `--color-text-muted` | #5A6457 | Meta, hints |
-| `--color-text-on-photo` | #FBFAF6 | Over photos, with `--color-photo-scrim` |
-| `--color-text-on-inverse` / `-muted` | #F6F5EF / #C5D0BF | Footer text |
-| `--color-accent` / `-hover` | #52684F / #435641 | Book buttons, links, rating, one CTA band |
-| `--color-accent-text` | #F6F5EF | Text on the accent |
-| `--color-border` | #D4DAC8 | Decorative hairlines |
-| `--color-border-strong` | #7A8775 | Form fields (3.5:1) |
-| `--color-focus` | #2F6B63 celadon teal | Focus ring only |
+| `--color-surface-page` | #FBF8F3 warm white | Page ground |
+| `--color-surface-raised` | #EFE7DD cream (brand) | Cards, section bands |
+| `--color-surface-field` | #FBF8F3 | Form fields |
+| `--color-surface-fill` | #78947C sage (brand) | Fills only. Never small text on it or in it |
+| `--color-surface-quiet` | #9DA28F grey sage (brand) | Decoration only |
+| `--color-surface-photo` | #506453 | Behind photos while they load |
+| `--color-surface-inverse` | #464A3D dark olive (brand) | Footer |
+| `--color-text-primary` | #464A3D | Text |
+| `--color-text-muted` | #6C6953 (deepened khaki) | Meta, hints |
+| `--color-text-on-photo` | #FBF8F3 | Over photos, with `--color-photo-scrim` |
+| `--color-text-on-inverse` / `-muted` | #FBF8F3 / #D3D5C9 | Footer text |
+| `--color-accent` / `-hover` | #506453 deep sage / #464A3D olive | Book buttons, links, rating, script, one CTA band |
+| `--color-accent-text` | #FBF8F3 | Text on the accent |
+| `--color-border` | #E2D9CC | Decorative hairlines |
+| `--color-border-strong` | #7C765C khaki (brand) | Form fields, tags (4.3:1) |
+| `--color-focus` | #7C765C khaki | Focus ring |
 | `--color-success` / `--color-error` | #3D6B45 / #A33A2B | Form feedback |
 
 **60/30/10 split, by screen area:**
@@ -40,29 +41,39 @@ Read before designing any page. The values live in `brand/tokens.css`; every com
 
 ## Type
 
-- Gilda Display 400 for h1 to h4, the hero, quotes and the wordmark. One weight only, never bold.
-- Figtree 400 for text, 600 for labels, buttons and prices.
-- Scale (rem): xs 0.8125, sm 0.9375, base 1.0625, lg 1.25, xl 1.5, 2xl 1.875, 3xl 2.375, 4xl 3, hero clamp(2.5rem, 7vw + 0.5rem, 4.25rem).
-- Leading: 1.15 headings, 1.6 body. Measure 65ch.
+- Lancelot 400 for h1, h2, the hero, quotes, the rating and the wordmark name.
+- Optima for h3, h4, body, buttons, labels and prices, falling back to self-hosted Belleza (one weight: nothing is bold, `font-synthesis-weight: none`).
+- Sacramento for script flourishes (`.script`): a few words, large, in the accent or white over photos. At most one per screen.
+- Scale (rem): xs 0.875, sm 1, base 1.125, lg 1.3125, xl 1.625, 2xl 2, 3xl 2.625, 4xl 3.25, hero clamp(2.75rem, 7vw + 0.5rem, 4.75rem).
+- Leading: 1.1 headings, 1.6 body. Measure 65ch.
 
 ## Space, shape, layout
 
 - Space on a 4px grid: `--space-1` (4px) to `--space-24` (96px). Sections use `--space-12` on phones, `--space-16` from 48rem, `--space-24` from 64rem.
 - Radius: 4px buttons and fields, 8px cards, 16px panels, `--radius-arch` (999px 999px 0 0) for arched photo frames only. Photos beside text are shaped with `--mask-pod-curve` (a mask, not a radius).
 - One soft shadow, `--shadow-raised`, used sparingly. Cards are flat sage, not shadowed.
-- Page max 90rem, gutter clamp(1.25rem, 5vw, 4rem): use the width, keep the air. Text stays at 65ch; photos and layout fill the rest. Arch frames up to 32rem. Phone first. Layout steps up at 48rem; the header switches from the phone menu to the full menu at 64rem, because six links and the Book button need the room.
-- Site files: pages at the project root load brand/tokens.css, css/fonts.css (self-hosted fonts), brand/components.css, then css/site.css (page layouts).
+- Page max 90rem, gutter clamp(1.25rem, 5vw, 4rem): use the width, keep the air. Text stays at 65ch; photos and layout fill the rest. Arch frames up to 32rem. Phone first. Layout steps up at 48rem; the header switches from the phone menu to the full menu at 68rem (about 1090px), because five links at 21px and the Book button need the room. Buttons, nav links and the treatment-type pills use `--text-lg` (21px). On phones the Menu button drops its visible word below about 430px.
+- Site files: pages at the project root load brand/tokens.css, css/fonts.css (self-hosted Lancelot, Belleza, Sacramento), brand/components.css, then css/site.css (page layouts).
 
 ## Component rules
 
 - Every treatment card has its own **Book on Fresha** button linking to that service. One primary button per section.
-- Treatment cards stack one per row at full width. From 48rem: name and price on the left, description and note on the right, then a footer row under a hairline with the tag bottom left and Book on Fresha bottom right (right even when there is no tag). On a sage band the cards sit on porcelain.
+- Treatments page from 64rem: each category (name and intro) sits in a left column and stays in view (sticky) while its cards scroll past on the right; the next category's section pushes it away and takes its place. Cards stack name above description between 64rem and 80rem, then go back to two columns. Phones and tablets: category above its cards.
+- Treatment cards stack one per row at full width. From 48rem: name and price on the left, description and note on the right, then a footer row under a hairline with the tag bottom left and Book on Fresha bottom right (right even when there is no tag). On a cream band the cards sit on the warm white ground.
 - Every link to Fresha (booking, gift vouchers, reviews) opens in a new tab, with a visually hidden "(opens in a new tab)" for screen readers.
-- Home hero is about two thirds of the screen high (`clamp(32rem, 72dvh, 50rem)`), so the next section peeks above the fold.
+- Header (every page): a floating rounded bar (`--radius-lg`), inset from the screen edges by `--gutter-edge` (8px on phones), sticky 12px from the top. At the top of a page it is see-through with olive type (white type and an outline Book button over the home photo). Once the page scrolls, js/site.js adds `.is-scrolled` and it fills with deep sage (`--color-accent`) with warm white type and a light Book button. Opening the phone menu, or no JavaScript, shows the deep sage state. The home hero fills the screen (`100svh`) under it.
+- Home hero entrance (CSS only, `--ease-lux`): the photo settles from a 1.08 zoom over 2.8s, the headline rises word by word from behind its baseline (95ms apart), then the script line, lead and booking card drift up with a soft blur, finishing by about 2.7s. Reduced motion: no animation.
 - Photos beside text slide in from their screen edge as you scroll down (js/site.js). They start 40% of the way out, never fully hidden, move only forwards and stay put when you scroll back up. No JavaScript or reduced motion: they sit in place.
-- Hero: her photo full-bleed, dark scrim from the bottom, white Gilda headline on the calm part of the image, Book on Fresha plus one light ghost button.
-- Every photo beside text uses `.half`: the section splits in two and the photo fills one half right to the screen edge, shaped by the pod's curved edge (`--mask-pod-curve`, mirrored on the left): the stretch you see in the home hero photo at its true proportions, rising from the bottom corner on the text side and leaning gently in. At the top it takes in about a third of the photo's height; it never stretches across the photo. Never taller than the view. Alternate sides down a page. Long text uses `.half--sticky` so the photo stays in view. On the home page the photo sections use `.half--card` instead: a porcelain card inside the page width on a sage band, photo filling one half of the card edge to edge, text the other. The home bands alternate sage (photo cards) and porcelain (Where to start, reviews). The olive sprig appears at most once per screen.
+- Hero: the pod photo full-bleed under an even olive wash (`--color-photo-dim`), deeper at the top behind the navbar and at the bottom behind the words (`--color-photo-scrim`). Big white Gilda headline and lead bottom left. Bottom right, a dark olive booking card (`--color-surface-glass`, blurred) for Begin your skin journey with a small photo of Lauren and a What to expect link, and a light full-width Book on Fresha button attached below. On phones the card sits under the words.
+- Page-top card (About, Mums, Gift vouchers, Treatments): the opening section is `.page-header--card`, a cream card exactly as wide as the header, with the text on the left and a photo filling the right half edge to edge (pod curve), at least 72vh tall from 48rem. Treatments uses the treatment bed photo. The section below it alternates colour so the card never sits on cream.
+- Every photo beside text uses `.half`: the section splits in two and the photo fills one half right to the screen edge, shaped by the pod's curved edge (`--mask-pod-curve`, mirrored on the left): the stretch you see in the home hero photo at its true proportions, rising from the bottom corner on the text side and leaning gently in. At the top it takes in about a third of the photo's height; it never stretches across the photo. Never taller than the view. Alternate sides down a page. On the home page, the Mums gift section and the About text section, photo sections use `.half--card` instead: a warm white card inside the page width on a cream band, photo filling one half of the card edge to edge, text the other. The home bands alternate cream (photo cards) and warm white (Where to start, reviews). The olive sprig appears at most once per screen.
+- Header: "The Little Green Pod" alone, in Lancelot (`.wordmark`). The full lockup, with "by.LaurenEmily" in Optima centred beneath (italic L), is used in the footer and on the password screen.
 - Treatments page: "Not sure which to choose?" is a full-width dark sage card (`.help-card`, `--color-accent` ground) with Book Begin your skin journey and Send me a message. It is the only accent card on the site.
+- Footer (every page), dark olive: a sign-off line ("Your little space to slow down.") with Book on Fresha, three columns (Finding me, Opening hours, More), then the logo, in the proportions of Lauren's logo artwork and sized from the illustration's width (`--mark`). From 48rem: the pod door illustration (`images/brand/pod-door-illustration.webp`, 30cqi up to 24rem) on the left, "The Little Green Pod" in Lancelot (1.35 times the illustration's width) with "by.LaurenEmily" in Optima centred beneath, centred on the page with clear space of 9cqi above and below. On phones it stacks, the name about as wide as the illustration. The floating header slides away while the footer logo is on screen (`.is-away`), as on the Michelle Handley site, so two logos never share a screen.
+- Home hero photo: the pod in the garden (`pod-garden`), a 16:10 crop on wide screens and the full portrait photo on phones.
+- The pod page: a bento grid of eight rounded tiles (`.bento`), four columns from 64rem with two large and two tall tiles, two columns below. Each caption sits on the photo in a small paper chip.
+- Reviews: one at a time, as a big statement quote (`.statement`) in a break between sections, after the Tengile MalaMala site. Lancelot in deep sage, about 54px on desktop and 30px on phones (smaller for reviews over 220 characters, `.statement--long`), left-aligned and set in from the page edge, with the opening quote mark hanging outside the text. A small attribution beneath: name in Lancelot, then treatment and date. No card. Home (Leona, with the 5.0 rating), About (Lydia), The pod (Evie), Treatments between the relaxing and advanced groups (Georgina), and on the Reviews page all six one after another, parted by hairlines. No star ratings: Fresha only gives the overall 5.0.
+- Contact page: the intro and Book on Fresha on the left, the message form in a cream card on the right (`.contact-top`, `.contact-card`), so visitors can choose either. Phones: the card follows the intro.
 - Reviews are copied word for word from Fresha, with first name and month. Never invented or edited.
 - Location shows area and postcode district only (Stafford, ST18, Milwich area). The full address is sent after booking.
 - Hardening: visible focus ring, real labels, 44px targets, `prefers-reduced-motion`, `dvh` not `100vh`, no raw hex outside `tokens.css`.

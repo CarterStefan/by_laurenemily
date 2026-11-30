@@ -3,23 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Pregnancy and new mum facials in Stafford | By.LaurenEmily</title>
+<!-- LAUNCH: remove the preview gate (this script and the robots tag below) -->
+<script src="js/gate.js"></script>
+<meta name="robots" content="noindex, nofollow">
+<title>Pregnancy and new mum facials in Stafford | The Little Green Pod</title>
 <meta name="description" content="The Mama Glow facial for pregnancy and breastfeeding, and the Skin to Skin Facial where your baby comes too. In a calm garden pod in Stafford.">
 <meta name="theme-color" content="#F6F5EF">
 <!-- LAUNCH: add <link rel="canonical"> and make og:url and og:image absolute once the domain is set. -->
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="By.LaurenEmily">
-<meta property="og:title" content="Pregnancy and new mum facials in Stafford | By.LaurenEmily">
+<meta property="og:site_name" content="The Little Green Pod by.LaurenEmily">
+<meta property="og:title" content="Pregnancy and new mum facials in Stafford | The Little Green Pod">
 <meta property="og:description" content="The Mama Glow facial for pregnancy and breastfeeding, and the Skin to Skin Facial where your baby comes too. In a calm garden pod in Stafford.">
 <meta property="og:image" content="images/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The sage-green arched door of Lauren's garden pod">
+<meta property="og:image:alt" content="Lauren's sage-green garden pod, with a wreath on the door">
 <meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/gilda-display-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.classList.add("js")</script>
 <link rel="stylesheet" href="brand/tokens.css">
 <link rel="stylesheet" href="css/fonts.css">
 <link rel="stylesheet" href="brand/components.css">
@@ -45,12 +49,11 @@
 
 <header class="site-header">
   <div class="container site-header__bar">
-    <a class="wordmark" href="index.html">By.LaurenEmily</a>
+    <a class="wordmark" href="index.html"><span class="wordmark__name">The Little Green Pod</span></a>
     <nav class="nav-inline" aria-label="Main">
       <ul>
           <li><a href="treatments.html">Treatments</a></li>
           <li><a href="mums.html" aria-current="page">For mums</a></li>
-          <li><a href="first-visit.html">Your first visit</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="the-pod.html">The pod</a></li>
           <li><a href="contact.html">Contact</a></li>
@@ -70,7 +73,6 @@
           <li><a href="index.html">Home</a></li>
           <li><a href="treatments.html">Treatments and prices</a></li>
           <li><a href="mums.html" aria-current="page">Mums and mums-to-be</a></li>
-          <li><a href="first-visit.html">Your first visit</a></li>
           <li><a href="about.html">About Lauren</a></li>
           <li><a href="the-pod.html">The pod</a></li>
           <li><a href="reviews.html">Reviews</a></li>
@@ -84,7 +86,7 @@
 </header>
 
 <main id="main">
-  <div class="page-header half">
+  <div class="page-header page-header--card half half--card">
     <div class="half__text">
       <svg class="ornament" viewBox="0 0 120 48" aria-hidden="true" focusable="false"><use href="#olive-sprig"/></svg>
       <h1>For mums and mums-to-be</h1>
@@ -94,12 +96,12 @@
         <a class="btn btn--secondary" href="#skin-to-skin">The Skin to Skin Facial</a>
       </div>
     </div>
-    <div class="half__media" style="--focus: 60% 50%">
-      <img src="images/pod-bed-olive-1280.webp" srcset="images/pod-bed-olive-720.webp 720w, images/pod-bed-olive-1280.webp 1280w" sizes="(min-width: 48rem) 50vw, 100vw" width="1280" height="720" alt="The treatment bed with a sage cushion, seen through olive leaves" fetchpriority="high" decoding="async">
+    <div class="half__media" style="--focus: 45% 55%">
+      <img src="images/photos/bed-olive-1200.webp" srcset="images/photos/bed-olive-480.webp 480w, images/photos/bed-olive-800.webp 800w, images/photos/bed-olive-1200.webp 1200w, images/photos/bed-olive-1600.webp 1600w" sizes="(min-width: 90rem) 44rem, (min-width: 48rem) 48vw, 100vw" width="1600" height="2400" alt="The treatment bed seen through the open door, past olive branches" fetchpriority="high" decoding="async">
     </div>
   </div>
 
-  <section class="section section--raised" aria-labelledby="mum-treatments">
+  <section class="section" aria-labelledby="mum-treatments">
     <div class="container">
       <h2 id="mum-treatments" class="visually-hidden">Treatments</h2>
       <div class="treatment-list">
@@ -157,17 +159,21 @@
     </div>
   </section>
 
-  <section class="section section--raised half" aria-labelledby="gift-mum">
-    <div class="half__text">
-      <h2 id="gift-mum">A gift for a new mum</h2>
-      <p class="lead">A thoughtful way to give a new mum something she may not think to ask for herself.</p>
-      <div class="page-header__actions">
-        <a class="btn" href="https://www.fresha.com/en-GB/a/by-laurenemily-stafford-archford-gardens-ejxsmpq6/gift-cards" target="_blank" rel="noopener">Buy a gift voucher<span class="visually-hidden"> (opens in a new tab)</span></a>
-        <a class="btn btn--text" href="gift-vouchers.html">How vouchers work</a>
+  <section class="section section--raised" aria-labelledby="gift-mum">
+    <div class="container">
+      <div class="half half--card">
+        <div class="half__text">
+          <h2 id="gift-mum">A gift for a new mum</h2>
+          <p class="lead">A thoughtful way to give a new mum something she may not think to ask for herself.</p>
+          <div class="page-header__actions">
+            <a class="btn" href="https://www.fresha.com/en-GB/a/by-laurenemily-stafford-archford-gardens-ejxsmpq6/gift-cards" target="_blank" rel="noopener">Buy a gift voucher<span class="visually-hidden"> (opens in a new tab)</span></a>
+            <a class="btn btn--text" href="gift-vouchers.html">How vouchers work</a>
+          </div>
+        </div>
+        <div class="half__media" style="--focus: 50% 65%">
+          <img src="images/photos/pillows-1200.webp" srcset="images/photos/pillows-480.webp 480w, images/photos/pillows-800.webp 800w, images/photos/pillows-1200.webp 1200w, images/photos/pillows-1600.webp 1600w" sizes="(min-width: 90rem) 44rem, (min-width: 48rem) 48vw, 100vw" width="1600" height="2400" alt="A sage velvet cushion on white pillows on the treatment bed" loading="lazy" decoding="async">
+        </div>
       </div>
-    </div>
-    <div class="half__media">
-      <img src="images/pod-bed-1280.webp" srcset="images/pod-bed-720.webp 720w, images/pod-bed-1280.webp 1280w" sizes="(min-width: 48rem) 50vw, 100vw" width="1280" height="720" alt="The treatment bed made up with white linen and a sage velvet cushion" loading="lazy" decoding="async">
     </div>
   </section>
 
@@ -184,36 +190,48 @@
 </main>
 
 <footer class="site-footer">
-  <div class="container site-footer__inner">
-    <div>
-      <a class="wordmark" href="index.html">By.LaurenEmily</a>
-      <p>Your little space to slow down.</p>
+  <div class="container site-footer__top">
+    <div class="site-footer__intro">
+      <p class="site-footer__line">Your little space to slow down.</p>
       <a class="btn btn--on-dark" href="https://www.fresha.com/a/by-laurenemily-stafford-archford-gardens-ejxsmpq6/booking" target="_blank" rel="noopener">Book on Fresha<span class="visually-hidden"> (opens in a new tab)</span></a>
     </div>
-    <div>
-      <h2 class="h3">Finding me</h2>
-      <p>A garden pod at my home in Stafford, ST18 (Milwich area). Women only. Parking available. Your full address is in your booking confirmation.</p>
+    <div class="site-footer__cols">
+      <div>
+        <h2 class="h3">Finding me</h2>
+        <p>A garden pod at my home in Stafford, ST18 (Milwich area). Women only. Parking available. Your full address is in your booking confirmation.</p>
+      </div>
+      <div>
+        <h2 class="h3">Opening hours</h2>
+        <!-- CONFIRM: Fresha's summary line says Mon to Fri 10 to 8. These match Fresha's day-by-day hours. -->
+        <ul>
+          <li>Mon and Fri: 10am to 8pm</li>
+          <li>Sat and Sun: 10am to 4pm</li>
+          <li>Tue to Thu: closed</li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="h3">More</h2>
+        <ul>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="faq.html">Questions</a></li>
+          <li><a href="gift-vouchers.html">Gift vouchers</a></li>
+          <li><a href="https://www.instagram.com/by.lauren_emily/">Instagram @by.lauren_emily</a></li>
+        </ul>
+      </div>
     </div>
-    <div>
-      <h2 class="h3">Opening hours</h2>
-      <!-- CONFIRM: Fresha's summary line says Mon to Fri 10 to 8. These match Fresha's day-by-day hours. -->
-      <ul>
-        <li>Mon and Fri: 10am to 8pm</li>
-        <li>Sat and Sun: 10am to 4pm</li>
-        <li>Tue to Thu: closed</li>
-      </ul>
-    </div>
-    <div>
-      <h2 class="h3">More</h2>
-      <ul>
-        <li><a href="reviews.html">Reviews</a></li>
-        <li><a href="faq.html">Questions</a></li>
-        <li><a href="gift-vouchers.html">Gift vouchers</a></li>
-        <li><a href="https://www.instagram.com/by.lauren_emily/">Instagram @by.lauren_emily</a></li>
-      </ul>
-    </div>
+  </div>
+  <div class="container site-footer__base">
+    <!-- The logo at the full width of the page. LAUNCH: swap the illustration for Lauren's original artwork (SVG, or PNG at 1000px+) -->
+    <a class="site-footer__logo" href="index.html">
+      <img class="site-footer__mark" src="images/brand/pod-door-illustration.webp" width="341" height="355" alt="" loading="lazy" decoding="async">
+      <span class="site-footer__words">
+        <span class="site-footer__name">The Little Green Pod</span>
+        <span class="site-footer__by">by.<i>L</i>aurenEmily</span>
+      </span>
+      <span class="visually-hidden">, home page</span>
+    </a>
     <div class="site-footer__legal">
-      <p>&copy; 2026 By.LaurenEmily</p>
+      <p>&copy; 2026 The Little Green Pod by.LaurenEmily</p>
       <ul>
         <li><a href="privacy.html">Privacy</a></li>
       </ul>

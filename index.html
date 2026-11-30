@@ -3,23 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Facials and beauty treatments in Stafford | By.LaurenEmily</title>
+<!-- LAUNCH: remove the preview gate (this script and the robots tag below) -->
+<script src="js/gate.js"></script>
+<meta name="robots" content="noindex, nofollow">
+<title>Facials and beauty treatments in Stafford | The Little Green Pod</title>
 <meta name="description" content="A cosy, home-based beauty retreat in Stafford. Relaxing facials, results-focused skincare and treatments for mums-to-be and new mums. Book on Fresha.">
 <meta name="theme-color" content="#F6F5EF">
 <!-- LAUNCH: add <link rel="canonical"> and make og:url and og:image absolute once the domain is set. -->
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="By.LaurenEmily">
-<meta property="og:title" content="Facials and beauty treatments in Stafford | By.LaurenEmily">
+<meta property="og:site_name" content="The Little Green Pod by.LaurenEmily">
+<meta property="og:title" content="Facials and beauty treatments in Stafford | The Little Green Pod">
 <meta property="og:description" content="A cosy, home-based beauty retreat in Stafford. Relaxing facials, results-focused skincare and treatments for mums-to-be and new mums. Book on Fresha.">
 <meta property="og:image" content="images/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The sage-green arched door of Lauren's garden pod">
+<meta property="og:image:alt" content="Lauren's sage-green garden pod, with a wreath on the door">
 <meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/gilda-display-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.classList.add("js")</script>
 <link rel="stylesheet" href="brand/tokens.css">
 <link rel="stylesheet" href="css/fonts.css">
 <link rel="stylesheet" href="brand/components.css">
@@ -29,7 +33,8 @@
 {
   "@context": "https://schema.org",
   "@type": "BeautySalon",
-  "name": "By.LaurenEmily",
+  "name": "The Little Green Pod by.LaurenEmily",
+  "alternateName": ["The Little Green Pod", "By.LaurenEmily"],
   "description": "A cosy, home-based beauty retreat in Stafford for relaxing facials and results-focused skincare, including treatments for mums and mums-to-be.",
   "image": "images/og-image.jpg",
   "address": {
@@ -85,14 +90,13 @@
   </symbol>
 </svg>
 
-<header class="site-header">
+<header class="site-header site-header--over">
   <div class="container site-header__bar">
-    <a class="wordmark" href="index.html" aria-current="page">By.LaurenEmily</a>
+    <a class="wordmark" href="index.html" aria-current="page"><span class="wordmark__name">The Little Green Pod</span></a>
     <nav class="nav-inline" aria-label="Main">
       <ul>
           <li><a href="treatments.html">Treatments</a></li>
           <li><a href="mums.html">For mums</a></li>
-          <li><a href="first-visit.html">Your first visit</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="the-pod.html">The pod</a></li>
           <li><a href="contact.html">Contact</a></li>
@@ -112,7 +116,6 @@
           <li><a href="index.html" aria-current="page">Home</a></li>
           <li><a href="treatments.html">Treatments and prices</a></li>
           <li><a href="mums.html">Mums and mums-to-be</a></li>
-          <li><a href="first-visit.html">Your first visit</a></li>
           <li><a href="about.html">About Lauren</a></li>
           <li><a href="the-pod.html">The pod</a></li>
           <li><a href="reviews.html">Reviews</a></li>
@@ -128,16 +131,29 @@
 <main id="main">
   <section class="hero hero--full" aria-labelledby="hero-title">
     <div class="hero__media">
-      <img src="images/pod-door-1280.webp" srcset="images/pod-door-720.webp 720w, images/pod-door-1280.webp 1280w" sizes="100vw" width="1280" height="720" alt="The sage-green arched door of Lauren's garden pod, with a wreath and potted olive trees" fetchpriority="high" decoding="async">
+      <picture>
+        <source media="(min-aspect-ratio: 1/1)" srcset="images/photos/pod-garden-wide-1280.webp 1280w, images/photos/pod-garden-wide-1920.webp 1920w, images/photos/pod-garden-wide-2560.webp 2560w" sizes="100vw" width="2560" height="1600">
+        <img src="images/photos/pod-garden-1200.webp" srcset="images/photos/pod-garden-800.webp 800w, images/photos/pod-garden-1200.webp 1200w, images/photos/pod-garden-1600.webp 1600w" sizes="100vw" width="1600" height="2400" alt="Lauren's sage-green garden pod in the sunshine, with a wreath on the door and potted plants on the patio" fetchpriority="high" decoding="async">
+      </picture>
     </div>
     <div class="container hero__content">
-      <svg class="ornament" viewBox="0 0 120 48" aria-hidden="true" focusable="false"><use href="#olive-sprig"/></svg>
-      <h1 class="hero__title" id="hero-title">Your little space to slow down</h1>
-      <p class="hero__lead">Relaxing facials and results-focused skincare in a cosy garden pod in Stafford.</p>
-      <div class="hero__actions">
-        <a class="btn" href="https://www.fresha.com/a/by-laurenemily-stafford-archford-gardens-ejxsmpq6/booking" target="_blank" rel="noopener">Book on Fresha<span class="visually-hidden"> (opens in a new tab)</span></a>
-        <a class="btn btn--ghost-light" href="first-visit.html">Your first visit</a>
+      <div class="hero__text">
+        <p class="script hero__script">a place for wellness</p>
+        <h1 class="hero__title" id="hero-title"><span class="hero__word" style="--i: 0"><span>Your</span></span> <span class="hero__word" style="--i: 1"><span>little</span></span> <span class="hero__word" style="--i: 2"><span>space</span></span> <span class="hero__word" style="--i: 3"><span>to</span></span> <span class="hero__word" style="--i: 4"><span>slow</span></span> <span class="hero__word" style="--i: 5"><span>down</span></span></h1>
+        <p class="hero__lead">Relaxing facials and results-focused skincare in a cosy garden pod in Stafford.</p>
       </div>
+      <aside class="hero-card" aria-labelledby="hero-card-title">
+        <div class="hero-card__panel">
+          <div>
+            <p class="hero-card__label">New to me?</p>
+            <h2 class="hero-card__title" id="hero-card-title">Begin your skin journey</h2>
+            <p class="hero-card__meta">A consultation, then the treatment your skin needs on the day. From £60, 1 hr.</p>
+            <a class="hero-card__link" href="faq.html#first-visit">What to expect</a>
+          </div>
+          <img class="hero-card__img" src="images/photos/lauren-portrait-480.webp" width="480" height="720" alt="" loading="eager" decoding="async">
+        </div>
+        <a class="btn hero-card__btn" href="https://www.fresha.com/a/by-laurenemily-stafford-archford-gardens-ejxsmpq6/booking?offerItemId=s:25664418" target="_blank" rel="noopener">Book on Fresha<span class="visually-hidden">: Begin your skin journey (opens in a new tab)</span></a>
+      </aside>
     </div>
   </section>
 
@@ -151,8 +167,8 @@
           <p>There's no rush, no pressure and no need to be anything other than yourself.</p>
           <a class="btn btn--text" href="about.html">More about me</a>
         </div>
-        <div class="half__media" style="--focus: 55% 30%">
-          <img src="images/lauren-1280.webp" srcset="images/lauren-720.webp 720w, images/lauren-1280.webp 1280w" sizes="(min-width: 48rem) 50vw, 100vw" width="1280" height="720" alt="Lauren, smiling, in a teal tunic inside her wooden treatment pod" loading="lazy" decoding="async">
+        <div class="half__media" style="--focus: 50% 30%">
+          <img src="images/photos/lauren-mug-1200.webp" srcset="images/photos/lauren-mug-480.webp 480w, images/photos/lauren-mug-800.webp 800w, images/photos/lauren-mug-1200.webp 1200w, images/photos/lauren-mug-1600.webp 1600w" sizes="(min-width: 90rem) 44rem, (min-width: 48rem) 48vw, 100vw" width="1600" height="2400" alt="Lauren sitting on the treatment bed with a mug, smiling" loading="lazy" decoding="async">
         </div>
       </div>
     </div>
@@ -208,32 +224,21 @@
           <p>Inside there's a warm bed with soft blankets, candlelight and the smell of wood. It's a women-only space, and there's parking when you arrive.</p>
           <a class="btn btn--text" href="the-pod.html">See the pod</a>
         </div>
-        <div class="half__media">
-          <img src="images/pod-corner-1280.webp" srcset="images/pod-corner-720.webp 720w, images/pod-corner-1280.webp 1280w" sizes="(min-width: 48rem) 50vw, 100vw" width="1280" height="720" alt="Inside the pod: wooden walls, a lamp, candles, dried flowers and a white sideboard" loading="lazy" decoding="async">
+        <div class="half__media" style="--focus: 50% 62%">
+          <img src="images/photos/bed-arch-1200.webp" srcset="images/photos/bed-arch-480.webp 480w, images/photos/bed-arch-800.webp 800w, images/photos/bed-arch-1200.webp 1200w, images/photos/bed-arch-1600.webp 1600w" sizes="(min-width: 90rem) 44rem, (min-width: 48rem) 48vw, 100vw" width="1600" height="2400" alt="The treatment bed with a sage cushion, under the pod's curved wooden ceiling" loading="lazy" decoding="async">
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section" aria-labelledby="reviews">
+  <section class="section section--statement" aria-labelledby="reviews">
     <div class="container">
-      <div class="section__head">
-        <h2 id="reviews">What clients say</h2>
-        <p class="rating"><span class="rating__score">5.0</span><span class="rating__label">on Fresha from 19 reviews</span></p>
-      </div>
-      <div class="reviews">
-        <figure class="quote">
-          <blockquote><p>My skin feels amazing and is glowing! Facial was very relaxing. Lovely relaxing pod.</p></blockquote>
-          <figcaption><strong>Georgina B</strong>, The Relax and Restore Facial<span class="quote__meta">Fresha review, November 2026</span></figcaption>
-        </figure>
-        <figure class="quote">
-          <blockquote><p>Amazing amazing amazing!! I have never felt so relaxed, it was a perfect end to the evening, my skin feels hydrated and refreshed, absolute perfection😌</p></blockquote>
-          <figcaption><strong>Leona M</strong>, Begin your skin journey<span class="quote__meta">Fresha review, November 2026</span></figcaption>
-        </figure>
-      </div>
-      <div class="section__foot">
-        <a class="btn btn--text" href="reviews.html">Read more reviews</a>
-      </div>
+      <h2 id="reviews" class="visually-hidden">What clients say</h2>
+      <figure class="statement">
+        <blockquote><p>Amazing amazing amazing!! I have never felt so relaxed, it was a perfect end to the evening, my skin feels hydrated and refreshed, absolute perfection😌</p></blockquote>
+        <figcaption><span class="statement__name">Leona M</span><span class="statement__detail">Begin your skin journey<span aria-hidden="true"> · </span><span class="visually-hidden">, </span>Fresha review, November 2026</span></figcaption>
+      </figure>
+      <p class="statement__foot"><span class="rating__score">5.0</span> on Fresha from 19 reviews. <a href="reviews.html">Read more reviews</a></p>
     </div>
   </section>
 
@@ -248,8 +253,8 @@
             <a class="btn btn--text" href="gift-vouchers.html">How vouchers work</a>
           </div>
         </div>
-        <div class="half__media">
-          <img src="images/pod-shelf-1280.webp" srcset="images/pod-shelf-720.webp 720w, images/pod-shelf-1280.webp 1280w" sizes="(min-width: 48rem) 50vw, 100vw" width="1280" height="720" alt="Candles, an amber jar and a soap bottle on a gold tray in the pod" loading="lazy" decoding="async">
+        <div class="half__media" style="--focus: 50% 62%">
+          <img src="images/photos/products-1200.webp" srcset="images/photos/products-480.webp 480w, images/photos/products-800.webp 800w, images/photos/products-1200.webp 1200w, images/photos/products-1600.webp 1600w" sizes="(min-width: 90rem) 44rem, (min-width: 48rem) 48vw, 100vw" width="1600" height="2400" alt="Candles, skincare and a vase of dried flowers on a tray in the pod" loading="lazy" decoding="async">
         </div>
       </div>
     </div>
@@ -259,45 +264,57 @@
     <div class="container cta-band__inner">
       <div>
         <svg class="ornament" viewBox="0 0 120 48" aria-hidden="true" focusable="false"><use href="#olive-sprig"/></svg>
-        <h2 id="cta-first">Not sure what to book?</h2>
-        <p>My first visit guide walks you through everything, from choosing a treatment to heading home.</p>
+        <h2 id="cta-first">Questions before your first visit?</h2>
+        <p>From choosing a treatment to parking and patch tests, it's all answered in one place.</p>
       </div>
-      <a class="btn btn--on-dark" href="first-visit.html">Your first visit</a>
+      <a class="btn btn--on-dark" href="faq.html">Your questions answered</a>
     </div>
   </section>
 </main>
 
 <footer class="site-footer">
-  <div class="container site-footer__inner">
-    <div>
-      <a class="wordmark" href="index.html">By.LaurenEmily</a>
-      <p>Your little space to slow down.</p>
+  <div class="container site-footer__top">
+    <div class="site-footer__intro">
+      <p class="site-footer__line">Your little space to slow down.</p>
       <a class="btn btn--on-dark" href="https://www.fresha.com/a/by-laurenemily-stafford-archford-gardens-ejxsmpq6/booking" target="_blank" rel="noopener">Book on Fresha<span class="visually-hidden"> (opens in a new tab)</span></a>
     </div>
-    <div>
-      <h2 class="h3">Finding me</h2>
-      <p>A garden pod at my home in Stafford, ST18 (Milwich area). Women only. Parking available. Your full address is in your booking confirmation.</p>
+    <div class="site-footer__cols">
+      <div>
+        <h2 class="h3">Finding me</h2>
+        <p>A garden pod at my home in Stafford, ST18 (Milwich area). Women only. Parking available. Your full address is in your booking confirmation.</p>
+      </div>
+      <div>
+        <h2 class="h3">Opening hours</h2>
+        <!-- CONFIRM: Fresha's summary line says Mon to Fri 10 to 8. These match Fresha's day-by-day hours. -->
+        <ul>
+          <li>Mon and Fri: 10am to 8pm</li>
+          <li>Sat and Sun: 10am to 4pm</li>
+          <li>Tue to Thu: closed</li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="h3">More</h2>
+        <ul>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="faq.html">Questions</a></li>
+          <li><a href="gift-vouchers.html">Gift vouchers</a></li>
+          <li><a href="https://www.instagram.com/by.lauren_emily/">Instagram @by.lauren_emily</a></li>
+        </ul>
+      </div>
     </div>
-    <div>
-      <h2 class="h3">Opening hours</h2>
-      <!-- CONFIRM: Fresha's summary line says Mon to Fri 10 to 8. These match Fresha's day-by-day hours. -->
-      <ul>
-        <li>Mon and Fri: 10am to 8pm</li>
-        <li>Sat and Sun: 10am to 4pm</li>
-        <li>Tue to Thu: closed</li>
-      </ul>
-    </div>
-    <div>
-      <h2 class="h3">More</h2>
-      <ul>
-        <li><a href="reviews.html">Reviews</a></li>
-        <li><a href="faq.html">Questions</a></li>
-        <li><a href="gift-vouchers.html">Gift vouchers</a></li>
-        <li><a href="https://www.instagram.com/by.lauren_emily/">Instagram @by.lauren_emily</a></li>
-      </ul>
-    </div>
+  </div>
+  <div class="container site-footer__base">
+    <!-- The logo at the full width of the page. LAUNCH: swap the illustration for Lauren's original artwork (SVG, or PNG at 1000px+) -->
+    <a class="site-footer__logo" href="index.html">
+      <img class="site-footer__mark" src="images/brand/pod-door-illustration.webp" width="341" height="355" alt="" loading="lazy" decoding="async">
+      <span class="site-footer__words">
+        <span class="site-footer__name">The Little Green Pod</span>
+        <span class="site-footer__by">by.<i>L</i>aurenEmily</span>
+      </span>
+      <span class="visually-hidden">, home page</span>
+    </a>
     <div class="site-footer__legal">
-      <p>&copy; 2026 By.LaurenEmily</p>
+      <p>&copy; 2026 The Little Green Pod by.LaurenEmily</p>
       <ul>
         <li><a href="privacy.html">Privacy</a></li>
       </ul>

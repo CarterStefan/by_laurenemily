@@ -1,4 +1,9 @@
+# Preview: keep search engines out while the site is password protected.
 User-agent: *
-Allow: /
-Disallow: /brand/
-# LAUNCH: add "Sitemap: https://<domain>/sitemap.xml" once the domain is set.
+Disallow: /
+
+# LAUNCH: replace everything above with these rules (uncomment them).
+# User-agent: *
+# Allow: /
+# Disallow: /brand/
+# Sitemap: https://<domain>/sitemap.xml

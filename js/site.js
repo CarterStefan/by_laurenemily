@@ -1,4 +1,4 @@
-// By.LaurenEmily site script. Progressive enhancement only: every page works without it.
+// The Little Green Pod by.LaurenEmily site script. Progressive enhancement only: every page works without it.
 
 // Phone menu: show and hide, keep aria-expanded in step, close on Escape.
 (function () {
@@ -138,4 +138,40 @@
   requestAnimationFrame(function () { document.documentElement.classList.add('js-slide-ready'); });
   window.addEventListener('scroll', onScroll, { passive: true });
   window.addEventListener('resize', onScroll);
+})();
+
+/* The floating header fills with deep sage once the page has scrolled */
+(function () {
+  var header = document.querySelector('.site-header');
+  if (!header) return;
+  var queued = false;
+  function update() {
+    queued = false;
+    header.classList.toggle('is-scrolled', window.scrollY > 8);
+  }
+  update();
+  window.addEventListener('scroll', function () {
+    if (!queued) { queued = true; requestAnimationFrame(update); }
+  }, { passive: true });
+})();
+
+/* A link to a question (faq.html#first-visit) opens that answer */
+(function () {
+  function openTarget() {
+    var id = decodeURIComponent(location.hash.slice(1));
+    var el = id && document.getElementById(id);
+    if (el && el.tagName === 'DETAILS') { el.open = true; el.scrollIntoView(); }
+  }
+  openTarget();
+  window.addEventListener('hashchange', openTarget);
+})();
+
+/* The floating header steps aside while the big footer logo is on screen */
+(function () {
+  var header = document.querySelector('.site-header');
+  var logo = document.querySelector('.site-footer__logo');
+  if (!header || !logo || !('IntersectionObserver' in window)) return;
+  new IntersectionObserver(function (entries) {
+    header.classList.toggle('is-away', entries[0].isIntersecting);
+  }, { rootMargin: '0px 0px -25% 0px' }).observe(logo);
 })();

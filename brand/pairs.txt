@@ -1,4 +1,4 @@
-# By.LaurenEmily: every text and background pairing the site uses.
+# The Little Green Pod by.LaurenEmily: every text and background pairing the site uses.
 # Check with: node ~/.claude/skills/brand-kit/scripts/contrast.mjs brand/tokens.css brand/pairs.txt
 
 # Body text
@@ -26,8 +26,9 @@
 # Over photos (the scrim adds more contrast on top of this)
 --color-text-on-photo on --color-surface-photo
 
-# Sage fill: deep pine text may sit on it (tags, ornaments)
---color-text-primary on --color-surface-fill
+# The brand sage and grey sage are fills: only large text sits on them
+--color-text-on-inverse on --color-surface-fill large
+--color-text-primary on --color-surface-quiet large
 
 # Feedback
 --color-success on --color-surface-page
@@ -43,3 +44,7 @@
 --color-accent on --color-surface-page ui
 --color-text-on-photo on --color-accent
 --color-text-on-photo on --color-accent ui
+
+# Script flourishes are large and set in the accent
+--color-accent on --color-surface-page large
+--color-accent on --color-surface-raised large

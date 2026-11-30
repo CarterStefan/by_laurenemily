@@ -1,13 +1,13 @@
-# Brand brief: By.LaurenEmily
+# Brand brief: The Little Green Pod by.LaurenEmily
 
-Taken from the discovery call (29 November 2026). Lauren's words are kept as given. Anything marked *inferred* was worked out from the notes or her Instagram and Fresha pages, not said on the call.
+Taken from the discovery call (29 November 2026), then updated from Lauren's brand guidelines by The Emilie Edit (30 November 2026), which take priority. Lauren's words are kept as given. Anything marked *inferred* was worked out from the notes or her Instagram and Fresha pages, not said on the call.
 
 ## The business
 
 - **In her words:** "Your little space to slow down. A cosy, home-based beauty retreat in Stafford focused on relaxation and results-focused skincare."
 - **Who:** Lauren, owner and therapist. Works alone. Sole trader.
 - **Where:** A garden pod at her home in Stafford (ST18, Milwich area). Women only, parking available. The site shows the area only; the full address is given after booking.
-- **Name:** By.LaurenEmily. The old name, Sage Beauty, is retired.
+- **Name:** The Little Green Pod by.LaurenEmily, from her brand guidelines (November 2026). On the discovery call it was By.LaurenEmily, which is still the name of her Fresha listing. The old name, Sage Beauty, is retired.
 
 ## The site
 
@@ -40,3 +40,13 @@ Taken from the discovery call (29 November 2026). Lauren's words are kept as giv
 - The booking link in her Instagram bio goes to the old Sage Beauty Fresha page.
 - Whether she sells gift vouchers, and how.
 - Product brands she uses, and whether they are vegan, cruelty free and suitable for sensitive skin (all common client questions).
+
+## Brand guidelines (The Emilie Edit, received 30 November 2026)
+
+- **Name and logo:** "The Little Green Pod" with "by.LaurenEmily" beneath. An illustrated pod door (sage arch, cream door, wreath, potted olive trees) above the name, or the name on its own. Light and dark versions. No faces, as she asked.
+- **Colours:** #78947C sage green, #464A3D dark olive, #7C765C khaki, #EFE7DD warm cream, #9DA28F grey sage.
+- **Fonts:** Lancelot (large headings), Optima (sub-headings and the written word), Handsome (italic script).
+- **Mood board:** "Calm and professional", "luxury vibe" (a polished, calm salon), "personality" (an approachable therapist), and "calm, natural and motherly tone of voice". Sunflowers, daisies, terracotta pots, line-drawn flowers.
+- **Feed lines:** "a place for wellness", "wellness pod", "Take a moment to pause, breathe, and reconnect with yourself. True wellness begins when you give yourself the time and space to recharge, restore, and feel your best."
+- **Not yet received as files:** the logo artwork and the line-drawn flowers. The PDF only.
+

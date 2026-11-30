@@ -1,16 +1,25 @@
-/* Self-hosted fonts, latin subset. Both SIL Open Font License, free for commercial use.
-   No requests go to Google, so visitors' IP addresses are not shared. */
+/* Self-hosted fonts, latin subset. All SIL Open Font License, free for commercial use.
+   No requests go to Google, so visitors' IP addresses are not shared.
+   Lancelot is the guidelines' heading face. Belleza stands in for Optima and
+   Sacramento for Handsome, which both need paid web licences. */
 @font-face {
-  font-family: "Gilda Display";
+  font-family: "Lancelot";
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url("../fonts/gilda-display-latin.woff2") format("woff2");
+  src: url("../fonts/lancelot-latin.woff2") format("woff2");
 }
 @font-face {
-  font-family: "Figtree";
+  font-family: "Belleza";
   font-style: normal;
-  font-weight: 400 600; /* one variable file covers both weights */
+  font-weight: 400;
   font-display: swap;
-  src: url("../fonts/figtree-latin.woff2") format("woff2");
+  src: url("../fonts/belleza-latin.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Sacramento";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/sacramento-latin.woff2") format("woff2");
 }

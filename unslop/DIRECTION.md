@@ -1,14 +1,14 @@
-# Direction: By.LaurenEmily
+# Direction: The Little Green Pod by.LaurenEmily
 
-Set by the brand kit, November 2026. Values in `brand/tokens.css`.
+From Lauren's brand guidelines (The Emilie Edit), November 2026. Values in `brand/tokens.css`; usage in `brand/BRAND.md`.
 
 ## Five lines
 
 - **Product:** A one-woman, home-based beauty retreat in a garden pod in Stafford, offering relaxing, results-focused facials to women, including mums-to-be and new mums. The site helps them choose a treatment and book it on Fresha.
-- **Character:** Calm, unhurried, quietly expert.
-- **World:** Celadon glaze and dried sage leaves on cream porcelain. Her garden pod: the arched sage door, warm wood, olive branches.
-- **Moments:** Her own photos of the pod and treatments, full-bleed with white serif text over them. The 5.0 Fresha rating. Arched photo frames on the About and The pod pages.
-- **Signature:** The arch of the pod door, used to frame photos of the pod and of Lauren. The olive sprig is a quiet second.
+- **Character:** Calm and professional, natural and motherly, with a quietly luxurious finish.
+- **World:** The little green pod itself: sage arch, cream door, wreath, potted olive trees, warm wood inside. Line-drawn daisies and sprigs on cream.
+- **Moments:** Her own photos of the pod and treatments, full-bleed with white Lancelot text over them. The 5.0 Fresha rating. A few words of script, "a place for wellness".
+- **Signature:** The arch of the pod door, as in the logo and the guidelines' arched colour swatches. The olive sprig is a quiet second.
 
 ## Surface
 
@@ -16,13 +16,13 @@ Persuade: a small business marketing site whose one job is to send visitors to b
 
 ## Ramp
 
-Warm porcelain to deep pine, tinted toward sage:
-#FBFAF6, #F6F5EF (page), #E6EADD (raised), #D4DAC8 (hairline), #AEBB9C (sage fill), #7A8775 (field border), #5A6457 (muted text), #1F302C (text and footer).
+Warm white to dark olive, through the brand cream and khaki:
+#FBF8F3 (page), #EFE7DD (cream: cards, bands), #E2D9CC (hairline), #9DA28F (grey sage fill), #78947C (sage fill), #7C765C (khaki: field border, focus), #6C6953 (muted text), #464A3D (dark olive: text and footer).
 
 ## Accent
 
-Deep sage #52684F, hover #435641, porcelain text on it. Used for Book on Fresha buttons, links, the rating and one CTA band per page. Celadon teal #2F6B63 is the focus ring only.
+Deep sage #506453 (the brand sage #78947C deepened to pass contrast), hover dark olive #464A3D, warm white text on it. Used for Book on Fresha buttons, links, the rating, script flourishes and one CTA band per page.
 
 ## Type
 
-Gilda Display 400 for headings, quotes and the wordmark. Figtree 400 and 600 for everything else. Self-host both at launch.
+Lancelot for large headings, quotes and the wordmark. Optima, or self-hosted Belleza in its place, for sub-headings and text, one weight. Sacramento in place of Handsome for a few words of script. Optima and Handsome need web licences before they can be self-hosted.

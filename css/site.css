@@ -13,16 +13,113 @@
 .stack > * + * { margin-top: var(--space-4); }
 
 /* ---------- Home hero: photo sits towards the door ---------- */
-.hero__media img { object-position: 50% 45%; }
+.hero__media img { object-position: 50% 40%; }
 
-/* ---------- Home: a tall hero that still lets the next section peek above the fold ---------- */
-.hero--full { min-height: clamp(32rem, 72dvh, 50rem); }
+/* ---------- Home: full-screen hero under the floating header ----------
+   The header (brand/components.css) floats over the photo, so pull the hero up
+   under it. Without JavaScript the header sits above the hero instead. */
+.js .site-header--over { margin-bottom: calc(-4rem - var(--space-3)); }
+
+.hero--full { min-height: 100svh; }
+/* The home hero and its header run nearly edge to edge, with slim margins */
+.hero--full .hero__content { max-width: none; padding-inline: var(--gutter); }
+@media (min-width: 48rem) {
+  /* lines up with the logo in the floating header */
+  .hero--full .hero__content { padding-inline: calc(var(--gutter-edge) + var(--space-6)); }
+}
+/* An even olive wash over the whole photo, deeper at the top behind the navbar
+   and towards the bottom where the words sit */
+.hero--full::after {
+  background:
+    linear-gradient(to bottom, var(--color-photo-scrim) 0%, transparent 9rem),
+    linear-gradient(to top, var(--color-photo-scrim) 0%, var(--color-photo-scrim) 20%, transparent 65%),
+    var(--color-photo-dim);
+}
+.hero--full .hero__content {
+  width: 100%; display: grid; gap: var(--space-8);
+  padding-block: calc(4rem + var(--space-12)) var(--gutter-edge);
+}
+.hero--full .hero__title {
+  font-size: clamp(3rem, 5.5vw + 1rem, 6.25rem); line-height: 1.02;
+  max-width: 10ch; margin-bottom: var(--space-5);
+}
+.hero--full .hero__lead { font-size: var(--text-lg); max-width: 30ch; margin: 0; }
+.hero__script { color: var(--color-text-on-photo); }
+
+/* Entrance: the photo settles from a slight zoom, the headline rises word by
+   word from behind its own baseline, then the script, lead and booking card
+   drift up in turn. CSS only; with reduced motion everything simply appears. */
+.hero__word { display: inline-block; }
+@media (prefers-reduced-motion: no-preference) {
+  .hero--full .hero__media img { animation: hero-settle 2.8s var(--ease-lux) both; }
+  .hero__word {
+    overflow: clip; vertical-align: top;
+    padding-bottom: 0.14em; margin-bottom: -0.14em;   /* room for descenders */
+  }
+  .hero__word > span {
+    display: inline-block;
+    animation: hero-word 1.2s var(--ease-lux) both;
+    animation-delay: calc(450ms + var(--i) * 95ms);
+  }
+  .hero__script { animation: hero-float 1.4s var(--ease-lux) 250ms both; }
+  .hero--full .hero__lead { animation: hero-float 1.4s var(--ease-lux) 1100ms both; }
+  .hero-card { animation: hero-float 1.4s var(--ease-lux) 1350ms both; }
+  .site-header--over .site-header__bar { animation: hero-fade 1.2s var(--ease-lux) 150ms both; }
+}
+@keyframes hero-settle { from { transform: scale(1.08); } }
+@keyframes hero-word { from { transform: translateY(110%); } }
+@keyframes hero-float { from { opacity: 0; transform: translateY(1.5rem); filter: blur(6px); } }
+@keyframes hero-fade { from { opacity: 0; } }
+
+/* Booking card, bottom right: a dark olive panel with a light button attached below */
+.hero-card { display: grid; gap: var(--space-2); width: 100%; }
+.hero-card__panel {
+  display: grid; grid-template-columns: minmax(0, 1fr) 5.5rem; gap: var(--space-4); align-items: end;
+  padding: var(--space-5);
+  background: var(--color-surface-glass);
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  border-radius: var(--radius-md);
+  color: var(--color-text-on-inverse);
+}
+.hero-card__label { margin: 0 0 var(--space-2); font-size: var(--text-xs); color: var(--color-text-on-inverse-muted); }
+.hero-card__title { margin: 0 0 var(--space-2); font-size: var(--text-xl); color: var(--color-text-on-inverse); }
+.hero-card__meta { margin: 0 0 var(--space-2); font-size: var(--text-sm); color: var(--color-text-on-inverse-muted); }
+.hero-card__link {
+  display: inline-flex; align-items: center; min-height: var(--target-min);
+  font-size: var(--text-sm); color: var(--color-text-on-inverse);
+  text-underline-offset: 0.3em;
+}
+.hero-card__link:hover { color: var(--color-text-on-inverse); text-decoration-thickness: 2px; }
+.hero-card__img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: 50% 20%; border-radius: var(--radius-sm); }
+.hero-card__btn {
+  width: 100%; min-height: 3.5rem; border-radius: var(--radius-md);
+  background: var(--color-surface-field); border-color: var(--color-surface-field); color: var(--color-text-primary);
+}
+.hero-card__btn:hover { background: var(--color-surface-raised); border-color: var(--color-surface-raised); color: var(--color-text-primary); }
+
+@media (min-width: 48rem) {
+  .hero--full .hero__content {
+    grid-template-columns: minmax(0, 1fr) 24rem; align-items: end; column-gap: var(--space-12);
+    padding-bottom: var(--gutter-edge);
+  }
+  .hero--full .hero__lead { font-size: var(--text-xl); }
+}
 
 /* ---------- Inner page header ---------- */
 .page-header { padding-block: var(--space-10) var(--space-8); }
 .page-header h1 { margin-bottom: var(--space-4); }
 .page-header .lead { margin-bottom: var(--space-6); }
 .page-header .ornament { margin-bottom: var(--space-4); }
+/* Page-top card (About, Mums, Gift vouchers, Treatments): the opening section
+   as a cream card, the same width as the floating header, photo filling one
+   half edge to edge as on the home page cards */
+.page-header.page-header--card {
+  margin: var(--space-4) var(--space-2) 0;
+  padding-block: 0;
+  background: var(--color-surface-raised);
+}
+.page-header--card + .section,
+.page-header--card + .container > .treatment-group:first-child { margin-top: var(--space-4); }
 .page-header__actions { display: flex; flex-wrap: wrap; gap: var(--space-3); }
 
 /* ---------- Photos ---------- */
@@ -32,6 +129,17 @@
 
 /* ---------- Split: text beside a form (Contact). Photos use .half instead. ---------- */
 .split { display: grid; gap: var(--space-8); align-items: center; }
+
+/* ---------- A run of cards in one band (About) ---------- */
+.stack-cards { display: grid; gap: var(--space-6); }
+.sign-off {
+  font-family: var(--font-display); font-size: var(--text-2xl); line-height: 1.25;
+  text-align: center; margin: var(--space-10) auto 0; max-width: 28ch;
+}
+@media (min-width: 48rem) {
+  .stack-cards { gap: var(--space-10); }
+  .sign-off { font-size: var(--text-3xl); margin-top: var(--space-12); }
+}
 
 /* ---------- Where to start (home) ---------- */
 .paths { list-style: none; margin: 0; padding: 0; border-top: var(--border-width) solid var(--color-border); }
@@ -47,17 +155,17 @@
   display: inline-flex; align-items: center; min-height: var(--target-min);
   padding: 0 var(--space-4); border-radius: 999px;
   border: var(--border-width) solid var(--color-border-strong);
-  color: var(--color-text-primary); text-decoration: none; font-size: var(--text-sm); font-weight: var(--weight-bold);
+  color: var(--color-text-primary); text-decoration: none; font-size: var(--text-lg); font-weight: var(--weight-bold);
 }
 .jump-links a:hover { border-color: var(--color-accent); color: var(--color-accent); }
 
-.treatment-group { padding-block: var(--space-10); border-top: var(--border-width) solid var(--color-border); scroll-margin-top: var(--space-16); }
+.treatment-group { padding-block: var(--space-10); border-top: var(--border-width) solid var(--color-border); }
 .treatment-group__head { max-width: 40rem; margin-bottom: var(--space-6); }
 /* One card per row, full width. Phone: head, body, actions stacked.
    Wide: name and price on the left, description on the right,
    then a footer row with the tag bottom left and Book on Fresha bottom right. */
 .treatment-list { display: grid; gap: var(--space-5); }
-.treatment { scroll-margin-top: var(--space-16); gap: var(--space-4); }
+.treatment { gap: var(--space-4); }
 .treatment__head { display: grid; gap: var(--space-2); align-content: start; }
 .treatment .card__body { margin: 0; max-width: var(--measure); }
 .treatment .card__body p { margin-bottom: var(--space-3); }
@@ -70,7 +178,7 @@
 }
 .treatment .card__actions .btn { margin-inline-start: auto; }
 .price { font-variant-numeric: tabular-nums; }
-/* Cards on a sage band sit on porcelain so they still read as cards */
+/* Cards on a cream band sit on the paper ground so they still read as cards */
 .section--raised .treatment { background: var(--color-surface-page); }
 
 /* ---------- Help card (treatments): the one place a dark sage card is used ---------- */
@@ -86,6 +194,26 @@
 .help-card__actions { display: flex; flex-wrap: wrap; gap: var(--space-3); }
 .price-note { margin: var(--space-4) 0 var(--space-12); }
 
+/* ---------- Contact: two choices side by side ----------
+   Left, the page intro with Book on Fresha. Right, the message form in a
+   cream card. Phones: the card follows the intro. */
+.contact-top { display: grid; gap: var(--space-8); align-items: start; }
+.contact__or { margin-bottom: var(--space-4); }
+.contact-card {
+  background: var(--color-surface-raised); border-radius: var(--radius-lg);
+  padding: var(--space-6);
+}
+.contact-card h2 { font-size: var(--text-2xl); }
+.contact-card .form { max-width: none; margin-top: var(--space-6); }
+.contact-card .field input, .contact-card .field textarea { background: var(--color-surface-page); }
+@media (min-width: 48rem) {
+  .contact-card { padding: var(--space-10); }
+}
+@media (min-width: 64rem) {
+  .contact-top { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: var(--space-16); }
+  .contact-top__intro { position: sticky; top: calc(4rem + var(--space-12)); padding-top: var(--space-8); }
+}
+
 /* ---------- Note box ---------- */
 .note {
   border: var(--border-width) solid var(--color-border-strong);
@@ -97,25 +225,13 @@
 .note p + p { margin-top: var(--space-2); }
 .note strong { font-weight: var(--weight-bold); }
 
-/* ---------- Steps (first visit) ---------- */
-.steps { list-style: none; margin: 0; padding: 0; counter-reset: step; display: grid; gap: var(--space-10); }
-.steps > li { counter-increment: step; display: grid; grid-template-columns: 3rem 1fr; gap: var(--space-4); }
-.steps > li::before {
-  content: counter(step);
-  font-family: var(--font-display); font-size: var(--text-3xl); line-height: 1;
-  color: var(--color-accent);
-}
-.steps h2 { font-size: var(--text-2xl); margin-bottom: var(--space-3); }
-.steps ul { padding-left: var(--space-5); margin: 0 0 var(--space-4); }
-.steps li li { margin-bottom: var(--space-2); max-width: var(--measure); }
-
 /* ---------- FAQ ---------- */
 .faq { max-width: 48rem; border-top: var(--border-width) solid var(--color-border); }
 .faq details { border-bottom: var(--border-width) solid var(--color-border); }
 .faq summary {
   display: flex; justify-content: space-between; align-items: center; gap: var(--space-4);
   min-height: var(--target-min); padding-block: var(--space-4);
-  font-family: var(--font-display); font-size: var(--text-xl); line-height: 1.3;
+  font-family: var(--font-text); font-size: var(--text-lg); line-height: 1.35;
   cursor: pointer; list-style: none;
 }
 .faq summary::-webkit-details-marker { display: none; }
@@ -132,17 +248,43 @@
 .faq-group + .faq-group { margin-top: var(--space-12); }
 .faq-group h2 { margin-bottom: var(--space-4); }
 
-/* ---------- Gallery (the pod) ---------- */
-.gallery { display: grid; gap: var(--space-4); list-style: none; margin: 0; padding: 0; }
-.gallery .photo { aspect-ratio: 4 / 3; }
-.gallery figcaption { margin-top: var(--space-2); }
-.gallery li { display: grid; }
+/* ---------- Bento gallery (the pod) ----------
+   Eight rounded tiles of different sizes on a fixed grid. Phones and tablets:
+   two columns. From 64rem: four columns, two large tiles and two tall ones.
+   Each caption sits on the photo in a small paper chip. */
+.bento {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; gap: var(--space-3);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: clamp(9rem, 32vw, 15rem);
+  grid-template-areas:
+    "a a"
+    "a a"
+    "b c"
+    "b d"
+    "e f"
+    "e h"
+    "g g"
+    "g g";
+}
+.bento__tile--a { grid-area: a; } .bento__tile--b { grid-area: b; } .bento__tile--c { grid-area: c; }
+.bento__tile--d { grid-area: d; } .bento__tile--e { grid-area: e; } .bento__tile--f { grid-area: f; }
+.bento__tile--g { grid-area: g; } .bento__tile--h { grid-area: h; }
+.bento figure { position: relative; margin: 0; height: 100%; border-radius: var(--radius-lg); overflow: hidden; background: var(--color-surface-photo); }
+.bento img { width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s var(--ease-lux); }
+.bento figure:hover img { transform: scale(1.03); }
+.bento figcaption {
+  position: absolute; left: var(--space-3); bottom: var(--space-3); right: var(--space-3); width: fit-content;
+  padding: var(--space-1) var(--space-3); border-radius: 999px;
+  background: color-mix(in srgb, var(--color-surface-page) 90%, transparent);
+  font-size: var(--text-xs); color: var(--color-text-primary); line-height: 1.4;
+}
 
 /* ---------- Reviews ---------- */
-.reviews { display: grid; gap: 0 var(--space-10); }
-.quote__meta { display: block; margin-top: var(--space-1); }
-.reviews .quote blockquote p { font-size: var(--text-lg); }
-.quote--feature blockquote p { font-size: var(--text-xl); max-width: 44ch; }
+/* Reviews page: the statements one after another, parted by a hairline */
+.statements > .statement + .statement { margin-top: var(--space-16); padding-top: var(--space-16); border-top: var(--border-width) solid var(--color-border); }
+/* Treatments: a statement between two categories */
+.container > .statement { padding-block: var(--space-16); }
 
 /* ---------- Details list: hours, where ---------- */
 .details { display: grid; gap: var(--space-8); }
@@ -185,18 +327,27 @@
   .treatment .card__title { font-size: var(--text-2xl); }
   .treatment .card__actions { grid-column: 1 / -1; }
 
-  .steps > li { grid-template-columns: 5rem 1fr; }
-  .steps > li::before { font-size: var(--text-4xl); }
+  .bento { gap: var(--space-4); }
 
-  .gallery { grid-template-columns: repeat(2, 1fr); gap: var(--space-6); }
-  .gallery li:first-child { grid-column: 1 / -1; }
-  .gallery li:first-child .photo { aspect-ratio: 16 / 9; }
-
-  .reviews { grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr)); }
   .details { grid-template-columns: repeat(2, 1fr); gap: var(--space-12); }
 }
 
 @media (min-width: 64rem) {
+  /* Treatments: the category sits on the left and stays in view while its
+     treatments scroll past on the right. Each category is its own section, so
+     the next one pushes the last one away and takes its place. */
+  .treatment-group {
+    display: grid; grid-template-columns: minmax(15rem, 1fr) minmax(0, 2.4fr);
+    column-gap: var(--space-12); align-items: start;
+  }
+  .treatment-group__head {
+    position: sticky; top: calc(4rem + var(--space-16));
+    margin-bottom: 0; padding-bottom: var(--space-4);
+  }
+  .treatment-group__head h2 { font-size: var(--text-4xl); }
+  /* With the category column taking a third, cards stack their name above the
+     description until there is room again */
+  .treatment-group .treatment { display: flex; }
   .page-header { padding-block: var(--space-20) var(--space-16); }
   .split { gap: var(--space-20); }
 
@@ -205,9 +356,17 @@
   .faq { max-width: none; }
   .faq-group + .faq-group { margin-top: var(--space-20); }
 
-  .gallery { grid-template-columns: repeat(3, 1fr); }
-  .gallery li:first-child { grid-column: span 2; grid-row: span 2; }
-  .gallery li:first-child .photo { aspect-ratio: auto; height: 100%; }
+  .bento {
+    gap: var(--space-5);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-auto-rows: clamp(12rem, 17vw, 16rem);
+    grid-template-areas:
+      "a a b c"
+      "a a b d"
+      "e f g g"
+      "e h g g";
+  }
+  .bento figcaption { font-size: var(--text-sm); left: var(--space-4); bottom: var(--space-4); }
 }
 
 /* Text buttons that start a line sit flush with the text above them */
@@ -216,3 +375,14 @@
 /* Long-form text keeps the page's left edge and a readable line length */
 .container.prose { max-width: var(--page-max); }
 .container.prose > * { max-width: var(--measure); }
+
+/* Wide screens: room again for the name beside the description inside each card */
+@media (min-width: 80rem) {
+  .treatment-group { column-gap: var(--space-16); }
+  .treatment-group .treatment { display: grid; }
+}
+
+@media (min-width: 48rem) {
+  .page-header.page-header--card { margin-inline: var(--gutter-edge); }
+  .page-header--card .half__media { min-height: min(72vh, 40rem); }
+}

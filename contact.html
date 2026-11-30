@@ -3,23 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Contact and finding me | By.LaurenEmily, Stafford</title>
-<meta name="description" content="Find By.LaurenEmily in Stafford (ST18, Milwich area): opening hours, parking and how to get in touch. Book on Fresha.">
+<!-- LAUNCH: remove the preview gate (this script and the robots tag below) -->
+<script src="js/gate.js"></script>
+<meta name="robots" content="noindex, nofollow">
+<title>Contact and finding me | The Little Green Pod, Stafford</title>
+<meta name="description" content="Find The Little Green Pod in Stafford (ST18, Milwich area): opening hours, parking and how to get in touch. Book on Fresha.">
 <meta name="theme-color" content="#F6F5EF">
 <!-- LAUNCH: add <link rel="canonical"> and make og:url and og:image absolute once the domain is set. -->
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="By.LaurenEmily">
-<meta property="og:title" content="Contact and finding me | By.LaurenEmily, Stafford">
-<meta property="og:description" content="Find By.LaurenEmily in Stafford (ST18, Milwich area): opening hours, parking and how to get in touch. Book on Fresha.">
+<meta property="og:site_name" content="The Little Green Pod by.LaurenEmily">
+<meta property="og:title" content="Contact and finding me | The Little Green Pod, Stafford">
+<meta property="og:description" content="Find The Little Green Pod in Stafford (ST18, Milwich area): opening hours, parking and how to get in touch. Book on Fresha.">
 <meta property="og:image" content="images/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The sage-green arched door of Lauren's garden pod">
+<meta property="og:image:alt" content="Lauren's sage-green garden pod, with a wreath on the door">
 <meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/gilda-display-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.classList.add("js")</script>
 <link rel="stylesheet" href="brand/tokens.css">
 <link rel="stylesheet" href="css/fonts.css">
 <link rel="stylesheet" href="brand/components.css">
@@ -45,12 +49,11 @@
 
 <header class="site-header">
   <div class="container site-header__bar">
-    <a class="wordmark" href="index.html">By.LaurenEmily</a>
+    <a class="wordmark" href="index.html"><span class="wordmark__name">The Little Green Pod</span></a>
     <nav class="nav-inline" aria-label="Main">
       <ul>
           <li><a href="treatments.html">Treatments</a></li>
           <li><a href="mums.html">For mums</a></li>
-          <li><a href="first-visit.html">Your first visit</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="the-pod.html">The pod</a></li>
           <li><a href="contact.html" aria-current="page">Contact</a></li>
@@ -70,7 +73,6 @@
           <li><a href="index.html">Home</a></li>
           <li><a href="treatments.html">Treatments and prices</a></li>
           <li><a href="mums.html">Mums and mums-to-be</a></li>
-          <li><a href="first-visit.html">Your first visit</a></li>
           <li><a href="about.html">About Lauren</a></li>
           <li><a href="the-pod.html">The pod</a></li>
           <li><a href="reviews.html">Reviews</a></li>
@@ -85,51 +87,18 @@
 
 <main id="main">
   <div class="page-header">
-    <div class="container">
-      <svg class="ornament" viewBox="0 0 120 48" aria-hidden="true" focusable="false"><use href="#olive-sprig"/></svg>
-      <h1>Contact and finding me</h1>
-      <p class="lead">The quickest way to book is on Fresha. For anything else, send me a message here or on <a href="https://www.instagram.com/by.lauren_emily/">Instagram</a>.</p>
-      <a class="btn" href="https://www.fresha.com/a/by-laurenemily-stafford-archford-gardens-ejxsmpq6/booking" target="_blank" rel="noopener">Book on Fresha<span class="visually-hidden"> (opens in a new tab)</span></a>
-    </div>
-  </div>
-
-  <section class="section section--raised" aria-labelledby="where">
-    <div class="container details">
-      <div>
-        <h2 id="where">Finding me</h2>
-        <ul class="ticks">
-          <li>A garden pod at my home in Stafford, ST18 (Milwich area)</li>
-          <li>Your full address is in your booking confirmation</li>
-          <li>Parking available</li>
-          <li>Women only</li>
-        </ul>
+    <div class="container contact-top">
+      <div class="contact-top__intro">
+        <svg class="ornament" viewBox="0 0 120 48" aria-hidden="true" focusable="false"><use href="#olive-sprig"/></svg>
+        <h1>Contact and finding me</h1>
+        <p class="lead">The quickest way to book is on Fresha. For anything else, send me a message here or on <a href="https://www.instagram.com/by.lauren_emily/">Instagram</a>.</p>
+        <p class="contact__or">Ready to book? Choose your treatment and time on Fresha.</p>
+        <a class="btn" href="https://www.fresha.com/a/by-laurenemily-stafford-archford-gardens-ejxsmpq6/booking" target="_blank" rel="noopener">Book on Fresha<span class="visually-hidden"> (opens in a new tab)</span></a>
       </div>
-      <div>
-        <h2 id="hours">Opening hours</h2>
-        <!-- CONFIRM with Lauren: Fresha's summary line says Mon to Fri 10 to 8. These match Fresha's day-by-day hours. -->
-        <table class="hours">
-        <caption class="visually-hidden">Opening hours</caption>
-        <tbody>
-          <tr><th scope="row">Monday</th><td>10am to 8pm</td></tr>
-          <tr><th scope="row">Tuesday to Thursday</th><td>Closed</td></tr>
-          <tr><th scope="row">Friday</th><td>10am to 8pm</td></tr>
-          <tr><th scope="row">Saturday</th><td>10am to 4pm</td></tr>
-          <tr><th scope="row">Sunday</th><td>10am to 4pm</td></tr>
-        </tbody>
-      </table>
-        <p class="small" style="margin-top: var(--space-3)">Fresha always shows my latest availability.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" aria-labelledby="message">
-    <div class="container split">
-      <div>
+      <div class="contact-card">
         <h2 id="message">Send me a message</h2>
         <p>Questions about a treatment, your skin or gift vouchers? I'll get back to you as soon as I can.</p>
         <p class="small">I only use your details to reply to you. See my <a href="privacy.html">privacy notice</a>.</p>
-      </div>
-      <div>
         <!-- LAUNCH: create a free Formspree form sending to Lauren's email and replace YOUR_FORM_ID. -->
         <form class="form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate data-contact-form>
           <div class="field">
@@ -163,40 +132,82 @@
         </form>
       </div>
     </div>
+  </div>
+
+  <section class="section section--raised" aria-labelledby="where">
+    <div class="container details">
+      <div>
+        <h2 id="where">Finding me</h2>
+        <ul class="ticks">
+          <li>A garden pod at my home in Stafford, ST18 (Milwich area)</li>
+          <li>Your full address is in your booking confirmation</li>
+          <li>Parking available</li>
+          <li>Women only</li>
+        </ul>
+      </div>
+      <div>
+        <h2 id="hours">Opening hours</h2>
+        <!-- CONFIRM with Lauren: Fresha's summary line says Mon to Fri 10 to 8. These match Fresha's day-by-day hours. -->
+        <table class="hours">
+        <caption class="visually-hidden">Opening hours</caption>
+        <tbody>
+          <tr><th scope="row">Monday</th><td>10am to 8pm</td></tr>
+          <tr><th scope="row">Tuesday to Thursday</th><td>Closed</td></tr>
+          <tr><th scope="row">Friday</th><td>10am to 8pm</td></tr>
+          <tr><th scope="row">Saturday</th><td>10am to 4pm</td></tr>
+          <tr><th scope="row">Sunday</th><td>10am to 4pm</td></tr>
+        </tbody>
+      </table>
+        <p class="small" style="margin-top: var(--space-3)">Fresha always shows my latest availability.</p>
+      </div>
+    </div>
   </section>
+
 </main>
 
 <footer class="site-footer">
-  <div class="container site-footer__inner">
-    <div>
-      <a class="wordmark" href="index.html">By.LaurenEmily</a>
-      <p>Your little space to slow down.</p>
+  <div class="container site-footer__top">
+    <div class="site-footer__intro">
+      <p class="site-footer__line">Your little space to slow down.</p>
       <a class="btn btn--on-dark" href="https://www.fresha.com/a/by-laurenemily-stafford-archford-gardens-ejxsmpq6/booking" target="_blank" rel="noopener">Book on Fresha<span class="visually-hidden"> (opens in a new tab)</span></a>
     </div>
-    <div>
-      <h2 class="h3">Finding me</h2>
-      <p>A garden pod at my home in Stafford, ST18 (Milwich area). Women only. Parking available. Your full address is in your booking confirmation.</p>
+    <div class="site-footer__cols">
+      <div>
+        <h2 class="h3">Finding me</h2>
+        <p>A garden pod at my home in Stafford, ST18 (Milwich area). Women only. Parking available. Your full address is in your booking confirmation.</p>
+      </div>
+      <div>
+        <h2 class="h3">Opening hours</h2>
+        <!-- CONFIRM: Fresha's summary line says Mon to Fri 10 to 8. These match Fresha's day-by-day hours. -->
+        <ul>
+          <li>Mon and Fri: 10am to 8pm</li>
+          <li>Sat and Sun: 10am to 4pm</li>
+          <li>Tue to Thu: closed</li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="h3">More</h2>
+        <ul>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="faq.html">Questions</a></li>
+          <li><a href="gift-vouchers.html">Gift vouchers</a></li>
+          <li><a href="https://www.instagram.com/by.lauren_emily/">Instagram @by.lauren_emily</a></li>
+        </ul>
+      </div>
     </div>
-    <div>
-      <h2 class="h3">Opening hours</h2>
-      <!-- CONFIRM: Fresha's summary line says Mon to Fri 10 to 8. These match Fresha's day-by-day hours. -->
-      <ul>
-        <li>Mon and Fri: 10am to 8pm</li>
-        <li>Sat and Sun: 10am to 4pm</li>
-        <li>Tue to Thu: closed</li>
-      </ul>
-    </div>
-    <div>
-      <h2 class="h3">More</h2>
-      <ul>
-        <li><a href="reviews.html">Reviews</a></li>
-        <li><a href="faq.html">Questions</a></li>
-        <li><a href="gift-vouchers.html">Gift vouchers</a></li>
-        <li><a href="https://www.instagram.com/by.lauren_emily/">Instagram @by.lauren_emily</a></li>
-      </ul>
-    </div>
+  </div>
+  <div class="container site-footer__base">
+    <!-- The logo at the full width of the page. LAUNCH: swap the illustration for Lauren's original artwork (SVG, or PNG at 1000px+) -->
+    <a class="site-footer__logo" href="index.html">
+      <img class="site-footer__mark" src="images/brand/pod-door-illustration.webp" width="341" height="355" alt="" loading="lazy" decoding="async">
+      <span class="site-footer__words">
+        <span class="site-footer__name">The Little Green Pod</span>
+        <span class="site-footer__by">by.<i>L</i>aurenEmily</span>
+      </span>
+      <span class="visually-hidden">, home page</span>
+    </a>
     <div class="site-footer__legal">
-      <p>&copy; 2026 By.LaurenEmily</p>
+      <p>&copy; 2026 The Little Green Pod by.LaurenEmily</p>
       <ul>
         <li><a href="privacy.html">Privacy</a></li>
       </ul>
