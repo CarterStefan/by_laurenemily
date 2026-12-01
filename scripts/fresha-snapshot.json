@@ -1,0 +1,152 @@
+{
+  "s:25665399": {
+    "name": "Face & Full body lymphatic drainage massage",
+    "category": "Just want to relax - click here",
+    "price_type": "FIXED",
+    "price": 70,
+    "variants": 1,
+    "min_seconds": 3600,
+    "max_seconds": 3600,
+    "description": "Experience a gentle, flowing treatment that invites you to slow down and reconnect with your body. This soothing lymphatic drainage massage focuses on light, rhythmic movements in a calm and unhurried atmosphere. It's the perfect escape from everyday demands, allowing you uninterrupted time for self-care. \n\nMany clients find this treatment beneficial when feeling bloated or uncomfortable, or simply wish to enhance their self-care routine. You’ll leave feeling relaxed, rejuvenated, and fully prepared to ease back into your day. \n\nPlease inform us of any relevant health conditions before your appointment so we can ensure your suitability for this treatment."
+  },
+  "s:23826718": {
+    "name": "Brow Wax",
+    "category": "Lashes & Brows",
+    "price_type": "FIXED",
+    "price": 10,
+    "variants": 1,
+    "min_seconds": 1800,
+    "max_seconds": 1800,
+    "description": "A simple refresh for beautifully groomed brows. Carefully tailored shaping helps tidy the outline and enhance your natural features, leaving your brows looking neat and defined."
+  },
+  "s:24340812": {
+    "name": "Signature Brows",
+    "category": "Lashes & Brows",
+    "price_type": "FIXED",
+    "price": 25,
+    "variants": 1,
+    "min_seconds": 3600,
+    "max_seconds": 3600,
+    "description": "This treatment is tailored to each individual person. It includes brow mapping, exfoliation, tinting, waxing and finishing (gel/highlight and oil)"
+  },
+  "s:25351243": {
+    "name": "The Mama Glow (pregnancy and breastfeeding safe)",
+    "category": "For Mums & Mums to be",
+    "price_type": "FIXED",
+    "price": 45,
+    "variants": 1,
+    "min_seconds": 3600,
+    "max_seconds": 3600,
+    "description": "Growing a little person, or caring for a new baby, can leave very little time for yourself.\n\nThe Mama Glow is a gentle, personalised facial created for pregnancy and breastfeeding, using products and techniques selected for your individual needs and suitability.\n\nEnjoy a refreshing cleanse, tailored skincare and soothing facial massage in a calm, welcoming space where you can slow down and feel looked after.\n\nWhether your skin feels dry, dull or simply different from usual, this is your opportunity to give it a little attention while enjoying some much-needed time to yourself.\n\nPlease share your stage of pregnancy or breastfeeding when booking so your treatment can be tailored appropriately."
+  },
+  "s:25664624": {
+    "name": "Dermaplaning - The Smooth and Glow Facial",
+    "category": "Advanced Skin Treatments",
+    "price_type": "FIXED",
+    "price": 50,
+    "variants": 1,
+    "min_seconds": 3600,
+    "max_seconds": 3600,
+    "description": "For that beautifully smooth, fresh-faced feeling.\n\nDermaplaning gently removes surface build-up and fine facial hair, helping to leave the skin feeling smoother and looking more radiant.\n\nYour treatment includes a carefully considered skincare finish to leave your complexion feeling refreshed and soft.\n\nPerfect for those wanting a smoother skin texture and a fresh glow.\n\nSuitability will be assessed before treatment, particularly if your skin is sensitive or currently irritated."
+  },
+  "s:25351097": {
+    "name": "The Relax and Restore Facial",
+    "category": "Just want to relax - click here",
+    "price_type": "FIXED",
+    "price": 65,
+    "variants": 1,
+    "min_seconds": 5400,
+    "max_seconds": 5400,
+    "description": "Your skin treatment and self-care moment, all in one.\n\nDesigned for those who want to truly switch off, this indulgent facial combines targeted skincare with soothing massage techniques for a little luxury just for you.\n\nEnjoy a deep cleanse, gentle exfoliation, personalised skincare and a nourishing mask, alongside an extended face, neck, shoulder and scalp massage to help you unwind and leave feeling refreshed (includes 20 minutes under the LED light) \n\nPerfect for: Tired-looking skin, moments of stress, or when you simply need some well-deserved time for yourself."
+  },
+  "s:25664418": {
+    "name": "Begin your skin journey - new clients",
+    "category": "Start your skin journey here",
+    "price_type": "STARTS_AT",
+    "price": 60,
+    "variants": 1,
+    "min_seconds": 3600,
+    "max_seconds": 3600,
+    "description": "Designed for first-time clients ready to take a results-driven approach to their skin.\n\nThis appointment begins with an in-depth consultation where we discuss your skin history, concerns, goals and any factors that may be influencing your skin. I will thoroughly assess your skin on the day and decide on the most appropriate treatment based on what it truly needs.\n\nWhether you’re looking for a brighter complexion, more hydration, support with uneven texture or struggling with acne, your treatment is designed around you.\n\nThis is the foundation of your skin journey.\n\nFollowing your appointment, you’ll receive homecare advice, treatment frequency and clear next steps, so you leave feeling confident, supported and clear on the path forward."
+  },
+  "s:26312366": {
+    "name": "Leave it to Lauren - returning clients",
+    "category": "Start your skin journey here",
+    "price_type": "STARTS_AT",
+    "price": 60,
+    "variants": 1,
+    "min_seconds": 3600,
+    "max_seconds": 3600,
+    "description": "Designed for returning clients continuing their skin journey.\n\nAt each appointment, we’ll review how your skin has been since your last visit, what’s changed, and where it’s currently at. We’ll discuss any new concerns that may be influencing your skin.\n\nFrom there, I'll assess your skin on the day and tailor your treatment accordingly, selecting the most appropriate treatement to support its current needs.\n\nNo fixed facial. No guesswork.\n\nJust a fully customised treatment designed to keep you progressing with clarity and confidence."
+  },
+  "s:26523730": {
+    "name": "Extended full face and body lymphatic drainage massage",
+    "category": "Just want to relax - click here",
+    "price_type": "FIXED",
+    "price": 90,
+    "variants": 1,
+    "min_seconds": 5400,
+    "max_seconds": 5400,
+    "description": "Experience a gentle, flowing treatment that invites you to slow down and reconnect with your body. This soothing lymphatic drainage massage focuses on light, rhythmic movements in a calm and unhurried atmosphere. It's the perfect escape from everyday demands, allowing you uninterrupted time for self-care. \n\nMany clients find this treatment beneficial when feeling bloated or uncomfortable, or simply wish to enhance their self-care routine. You’ll leave feeling relaxed, rejuvenated, and fully prepared to ease back into your day. \n\nPlease inform us of any relevant health conditions before your appointment so we can ensure your suitability for this treatment."
+  },
+  "s:26311412": {
+    "name": "The Scalp Ritual",
+    "category": "Just want to relax - click here",
+    "price_type": "FIXED",
+    "price": 40,
+    "variants": 1,
+    "min_seconds": 1800,
+    "max_seconds": 1800,
+    "description": "Indulge in a escape that nurtures your mind and body. \n\nA deeply relaxing treatment that focuses on scalp, neck and shoulders to reduce stress and improve wellbeing."
+  },
+  "s:25351202": {
+    "name": "Microneedling - skin renewal",
+    "category": "Advanced Skin Treatments",
+    "price_type": "FIXED",
+    "price": 80,
+    "variants": 1,
+    "min_seconds": 3600,
+    "max_seconds": 3600,
+    "description": "A targeted skin-renewal treatment designed to support improvements in skin texture, the appearance of scarring and uneven skin tone, where suitable.\n\nYour treatment begins with an assessment of your skin and your goals, allowing us to choose an appropriate approach for your needs. I’ll guide you through each stage and explain what to expect, so you feel comfortable and informed throughout.\n\nIdeal for those looking to work towards smoother-looking, more refined skin over a course of treatments.\n\nPlease note: microneedling is an advanced treatment and may involve temporary redness and downtime. A consultation and suitability assessment are required."
+  },
+  "s:25351138": {
+    "name": "Chemical Peel - The Complexion Reset",
+    "category": "Advanced Skin Treatments",
+    "price_type": "FIXED",
+    "price": 65,
+    "variants": 1,
+    "min_seconds": 3600,
+    "max_seconds": 3600,
+    "description": "For skin that feels dull, uneven or in need of a fresh start.\n\nThis targeted treatment uses a carefully selected professional peel to exfoliate the skin and support a brighter, smoother-looking complexion. Your peel will be chosen according to your skin’s needs and suitability.\n\nExpect a professional, personalised experience with clear guidance before, during and after your treatment.\n\nPerfect for those concerned with uneven tone, congestion or rough texture.\n\nA consultation and appropriate pre- and post-treatment skincare are important. Peels may cause temporary redness, sensitivity or peeling."
+  },
+  "s:25817037": {
+    "name": "Mum and baby - skin to skin",
+    "category": "For Mums & Mums to be",
+    "price_type": "FIXED",
+    "price": 45,
+    "variants": 1,
+    "min_seconds": 3600,
+    "max_seconds": 3600,
+    "description": "Motherhood changes so much, and finding time for yourself can feel almost impossible.\n\nThe Skin to Skin Facial was created with new mums in mind - a gentle opportunity to feel cared for, without having to be apart from your baby.\n\nEnjoy personalised skincare and soothing facial massage in the comfort of my peaceful private studio. Your baby can come along. whether that’s enjoying cuddles or resting beside you, with the treatment adapted around your needs on the day.\n\nNo pressure, no expectation to have everything organised. Just a little time for you and your baby.\n\nGift vouchers are available - a thoughtful way to give a new mum something she may not think to ask for herself."
+  },
+  "s:25960803": {
+    "name": "Korean Lash Lift",
+    "category": "Lashes & Brows",
+    "price_type": "FIXED",
+    "price": 40,
+    "variants": 1,
+    "min_seconds": 4500,
+    "max_seconds": 4500,
+    "description": "Enhance your natural lashes with a lifted, more open-eyed appearance and a deeper-looking finish. Your treatment is tailored to your lashes for a result that feels effortless, polished and easy to enjoy every day.\n\nPatch test is needed 48 hours before appointment - you can book this in or message me if you can't find a slot."
+  },
+  "s:24341442": {
+    "name": "Patch test",
+    "category": "Lashes & Brows",
+    "price_type": "FREE",
+    "price": 0,
+    "variants": 1,
+    "min_seconds": 600,
+    "max_seconds": 600,
+    "description": "This is needed 48 hours before any lash lift, brow lamination or tinting appointment"
+  }
+}

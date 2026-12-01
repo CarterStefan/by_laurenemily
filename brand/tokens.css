@@ -57,17 +57,19 @@
   --color-error: var(--palette-clay-600);
   --color-error-surface: var(--palette-clay-50);
   --color-photo-scrim: rgb(58 62 50 / 0.6);            /* olive, laid over photos under white text */
-  --color-photo-dim: rgb(58 62 50 / 0.3);              /* even olive wash over the whole home hero photo */
+  --color-photo-dim: rgb(62 82 66 / 0.45);             /* sage wash over the whole home hero photo; tones down the pale brick */
   --color-surface-glass: rgb(70 74 61 / 0.86);         /* dark olive panel over a photo (hero booking card) */
 
-  /* Type: Lancelot for large headings, Optima for sub-headings and the written
-     word, Handsome (script) for the odd flourish, as the guidelines set out. */
+  /* Type: Lancelot for large headings only (32px and up), Optima (Belleza) for
+     sub-headings, Cabin for everything you read or tap (body, navigation,
+     buttons, labels), Handsome (script) for the odd flourish. */
   --font-display: "Lancelot", "Iowan Old Style", Georgia, serif;
-  --font-text: "Optima", "Belleza", "Candara", "Segoe UI", sans-serif;
+  --font-subhead: "Optima", "Belleza", "Candara", "Segoe UI", sans-serif;
+  --font-text: "Cabin", "Segoe UI", system-ui, sans-serif;
   --font-script: "Sacramento", "Segoe Script", cursive;
   --text-xs: 0.875rem;     /* 14px  small print */
   --text-sm: 1rem;         /* 16px  meta, captions */
-  --text-base: 1.125rem;   /* 18px  body: Optima and Belleza run small */
+  --text-base: 1.125rem;   /* 18px  body, buttons */
   --text-lg: 1.3125rem;    /* 21px  lead paragraph */
   --text-xl: 1.625rem;     /* 26px  h4, card titles */
   --text-2xl: 2rem;        /* 32px  h3 */
@@ -78,9 +80,10 @@
   --leading-tight: 1.1;
   --leading-body: 1.6;
   --weight-regular: 400;
-  --weight-bold: 400;      /* Belleza has one weight; emphasis comes from size and colour */
+  --weight-bold: 600;      /* Cabin: buttons, labels, strong. Lancelot and Belleza have one weight */
   --tracking-display: 0;
   --tracking-label: 0.06em;
+  --tracking-nav: 0.08em;  /* uppercase navigation links */
 
   /* Space: a 4px grid */
   --space-1: 0.25rem;

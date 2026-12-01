@@ -16,12 +16,12 @@ body {
   font-weight: var(--weight-regular);
   line-height: var(--leading-body);
   text-wrap: pretty;
-  font-synthesis-weight: none;   /* never fake a bold: Belleza has one weight */
+  font-synthesis-weight: none;   /* never fake a bold: Lancelot and Belleza have one weight */
 }
 strong, b { font-weight: var(--weight-bold); }
 img { max-width: 100%; height: auto; display: block; }
 
-/* Lancelot for large headings, Optima for sub-headings, as the guidelines set out */
+/* Lancelot for large headings, Optima (Belleza) for sub-headings */
 h1, h2, h3, h4, .display {
   font-family: var(--font-display);
   font-weight: var(--weight-regular);
@@ -34,7 +34,7 @@ h1 { font-size: var(--text-3xl); }
 h2 { font-size: var(--text-2xl); }
 h3 { font-size: var(--text-xl); }
 h4 { font-size: var(--text-lg); }
-h3, h4 { font-family: var(--font-text); line-height: 1.25; letter-spacing: 0.01em; }
+h3, h4 { font-family: var(--font-subhead); line-height: 1.25; letter-spacing: 0.01em; }
 /* Script flourish (Handsome in the guidelines): a few words at most, always large */
 .script {
   display: block; font-family: var(--font-script); font-size: var(--text-script);
@@ -83,8 +83,8 @@ a:hover { color: var(--color-accent-hover); text-decoration-thickness: 2px; }
   border-radius: var(--radius-sm);
   background: var(--color-accent);
   color: var(--color-accent-text);
-  font: var(--weight-bold) var(--text-lg) / 1.2 var(--font-text);
-  letter-spacing: 0.01em;
+  font: var(--weight-bold) var(--text-base) / 1.2 var(--font-text);
+  letter-spacing: 0.02em;
   text-align: center;
   text-decoration: none;
   cursor: pointer;
@@ -185,11 +185,12 @@ html { scroll-padding-top: calc(4rem + var(--space-10)); }
   display: inline-grid; justify-items: center; align-content: center; min-height: var(--target-min);
 }
 .wordmark__name { font-family: var(--font-display); white-space: nowrap; }
-.wordmark__by { font-family: var(--font-text); font-size: 0.5em; letter-spacing: 0.02em; margin-top: 0.2em; }
+.wordmark__by { font-family: var(--font-subhead); font-size: 0.5em; letter-spacing: 0.02em; margin-top: 0.2em; }
 .wordmark__by i { font-style: italic; }
 .wordmark:hover { color: var(--color-text-primary); }
 .site-header .wordmark, .site-header .wordmark:hover { color: var(--header-ink); }
-.site-header__actions { display: flex; align-items: center; gap: var(--space-2); }
+/* Book and the menu button sit as a matched pair: equal columns, equal height */
+.site-header__actions { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: var(--space-2); }
 
 .nav-toggle {
   display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2);
@@ -197,7 +198,7 @@ html { scroll-padding-top: calc(4rem + var(--space-10)); }
   padding: 0 var(--space-3);
   background: transparent; color: var(--header-ink, var(--color-text-primary));
   border: var(--border-width) solid currentColor; border-radius: var(--radius-sm);
-  font: var(--weight-bold) var(--text-lg) / 1 var(--font-text); cursor: pointer;
+  font: var(--weight-bold) var(--text-base) / 1 var(--font-text); letter-spacing: 0.02em; cursor: pointer;
 }
 .nav-toggle__icon { width: 18px; height: 12px; position: relative; }
 .nav-toggle__icon::before, .nav-toggle__icon::after {
@@ -211,6 +212,19 @@ html { scroll-padding-top: calc(4rem + var(--space-10)); }
 
 .nav-inline { display: none; }
 
+/* Phone menu: drops down over the page from under the bar instead of pushing
+   the page down. The bar loses its bottom corners so the two read as one card.
+   On short screens the list scrolls inside the panel. */
+.site-header:has(.nav-toggle[aria-expanded="true"]) { border-radius: var(--radius-lg) var(--radius-lg) 0 0; }
+.mobile-menu-wrap {
+  position: absolute; top: 100%; left: 0; right: 0;
+  max-height: calc(100dvh - 4rem - var(--space-6) - env(safe-area-inset-top, 0px));
+  overflow-y: auto; overscroll-behavior: contain;
+  background: var(--color-accent);
+  border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+  box-shadow: var(--shadow-raised);
+  clip-path: inset(0 -2rem -2rem -2rem);   /* keep the shadow off the bar above */
+}
 .mobile-menu {
   border-top: var(--border-width) solid var(--header-line);
   padding-block: var(--space-2) var(--space-5);
@@ -218,7 +232,8 @@ html { scroll-padding-top: calc(4rem + var(--space-10)); }
 .mobile-menu ul { list-style: none; margin: 0; padding: 0; }
 .mobile-menu li a {
   display: flex; align-items: center; min-height: 3rem;
-  font-family: var(--font-display); font-size: var(--text-xl);
+  font-size: var(--text-base); font-weight: var(--weight-regular);
+  text-transform: uppercase; letter-spacing: var(--tracking-nav);
   color: var(--header-ink); text-decoration: none;
   border-bottom: var(--border-width) solid var(--header-line);
 }
@@ -366,7 +381,7 @@ html { scroll-padding-top: calc(4rem + var(--space-10)); }
   margin-top: var(--space-6); display: flex; flex-wrap: wrap; gap: var(--space-1) var(--space-3); align-items: baseline;
   font-size: var(--text-sm); color: var(--color-text-muted);
 }
-.statement__name { font-family: var(--font-display); font-size: var(--text-lg); color: var(--color-text-primary); }
+.statement__name { font-weight: var(--weight-bold); font-size: var(--text-base); color: var(--color-text-primary); }
 .statement__foot {
   max-width: 76rem; padding-inline-start: clamp(0rem, 6vw, 6rem); margin: var(--space-8) 0 0;
   display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-3); align-items: baseline;
@@ -433,7 +448,7 @@ html { scroll-padding-top: calc(4rem + var(--space-10)); }
   color: var(--color-text-on-inverse); margin: 0; max-width: 14ch;
 }
 .site-footer__cols { display: grid; gap: var(--space-8); grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); }
-.site-footer h2, .site-footer h3 { font-size: var(--text-lg); color: var(--color-text-on-inverse); margin-bottom: var(--space-2); }
+.site-footer h2, .site-footer h3 { font-family: var(--font-subhead); font-size: var(--text-lg); color: var(--color-text-on-inverse); margin-bottom: var(--space-2); }
 .site-footer p, .site-footer li { color: var(--color-text-on-inverse-muted); font-size: var(--text-sm); }
 .site-footer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-1); }
 .site-footer a:not(.btn) { color: var(--color-text-on-inverse); display: inline-flex; align-items: center; min-height: var(--target-min); }
@@ -455,7 +470,7 @@ html { scroll-padding-top: calc(4rem + var(--space-10)); }
    illustration (0.9). The name is 7.5em wide (measured), so 0.12 of --mark. */
 .site-footer__words { display: grid; justify-items: center; font-size: calc(var(--mark) * 0.12); margin-top: var(--space-6); }
 .site-footer__name { font-family: var(--font-display); font-size: 1em; line-height: 1; white-space: nowrap; }
-.site-footer__by { font-family: var(--font-text); font-size: max(0.875rem, 0.55em); margin-top: 0.25em; letter-spacing: 0.02em; }
+.site-footer__by { font-family: var(--font-subhead); font-size: max(0.875rem, 0.55em); margin-top: 0.25em; letter-spacing: 0.02em; }
 .site-footer__by i { font-style: italic; }
 
 .site-footer__legal {
@@ -514,14 +529,16 @@ html { scroll-padding-top: calc(4rem + var(--space-10)); }
 }
 
 /* ---------- Header: the full menu needs more room than the 48rem layout ---------- */
-/* The full menu (five links at 21px and the Book button) needs about 1050px; below that, the phone menu */
+/* The full menu (five uppercase links and the Book button) needs about 1000px; below that, the phone menu */
 @media (min-width: 68rem) {
   .site-header__actions, .mobile-menu-wrap { display: none; }
   .nav-inline { display: flex; align-items: center; gap: var(--space-6); }
   .nav-inline ul { display: flex; gap: var(--space-6); list-style: none; margin: 0; padding: 0; }
   .nav-inline li a {
     display: inline-flex; align-items: center; min-height: var(--target-min);
-    color: var(--header-ink); text-decoration: none; font-size: var(--text-lg);
+    color: var(--header-ink); text-decoration: none;
+    font-size: var(--text-sm); font-weight: var(--weight-regular);
+    text-transform: uppercase; letter-spacing: var(--tracking-nav);
     white-space: nowrap;
   }
   .nav-inline li a:hover, .nav-inline li a[aria-current="page"] { color: var(--header-ink); text-decoration: underline; text-underline-offset: 0.35em; text-decoration-thickness: 1px; }

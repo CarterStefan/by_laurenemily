@@ -7,7 +7,7 @@ Read before designing any page. The values live in `brand/tokens.css`; every com
 - **Name:** The Little Green Pod
 - **Feel:** Calm and professional, quietly luxurious, with a natural and motherly warmth. "A place for wellness."
 - **Colour:** Warm white ground, dark olive text, cream bands and cards, deep sage buttons. Sage green and grey sage as fills.
-- **Type:** Lancelot (large headings) + Optima, or Belleza where Optima isn't installed (sub-headings and text) + Sacramento standing in for Handsome (script flourishes).
+- **Type:** Lancelot (large headings, 32px and up) + Optima, or Belleza where Optima isn't installed (sub-headings) + Cabin (body, navigation, buttons, labels) + Sacramento standing in for Handsome (script flourishes).
 - **Reference:** The illustrated pod door in the logo.
 
 ## Colour roles
@@ -42,7 +42,8 @@ Read before designing any page. The values live in `brand/tokens.css`; every com
 ## Type
 
 - Lancelot 400 for h1, h2, the hero, quotes, the rating and the wordmark name.
-- Optima for h3, h4, body, buttons, labels and prices, falling back to self-hosted Belleza (one weight: nothing is bold, `font-synthesis-weight: none`).
+- Optima for h3, h4 and the "by.LaurenEmily" line of the logo, falling back to self-hosted Belleza (one weight, `font-synthesis-weight: none`).
+- Cabin (self-hosted variable font, 400 to 700) for body text, buttons, labels and prices, because Belleza was hard to read at text sizes on phones. Buttons and labels at 600. Navigation links in uppercase Cabin at 400 with 0.08em tracking (`--tracking-nav`), so they stay clearly apart from the Lancelot headings. Lancelot never goes below 32px except in the logo.
 - Sacramento for script flourishes (`.script`): a few words, large, in the accent or white over photos. At most one per screen.
 - Scale (rem): xs 0.875, sm 1, base 1.125, lg 1.3125, xl 1.625, 2xl 2, 3xl 2.625, 4xl 3.25, hero clamp(2.75rem, 7vw + 0.5rem, 4.75rem).
 - Leading: 1.1 headings, 1.6 body. Measure 65ch.
@@ -53,7 +54,7 @@ Read before designing any page. The values live in `brand/tokens.css`; every com
 - Radius: 4px buttons and fields, 8px cards, 16px panels, `--radius-arch` (999px 999px 0 0) for arched photo frames only. Photos beside text are shaped with `--mask-pod-curve` (a mask, not a radius).
 - One soft shadow, `--shadow-raised`, used sparingly. Cards are flat sage, not shadowed.
 - Page max 90rem, gutter clamp(1.25rem, 5vw, 4rem): use the width, keep the air. Text stays at 65ch; photos and layout fill the rest. Arch frames up to 32rem. Phone first. Layout steps up at 48rem; the header switches from the phone menu to the full menu at 68rem (about 1090px), because five links at 21px and the Book button need the room. Buttons, nav links and the treatment-type pills use `--text-lg` (21px). On phones the Menu button drops its visible word below about 430px.
-- Site files: pages at the project root load brand/tokens.css, css/fonts.css (self-hosted Lancelot, Belleza, Sacramento), brand/components.css, then css/site.css (page layouts).
+- Site files: pages at the project root load brand/tokens.css, css/fonts.css (self-hosted Lancelot, Cabin, Belleza, Sacramento), brand/components.css, then css/site.css (page layouts).
 
 ## Component rules
 
@@ -64,7 +65,7 @@ Read before designing any page. The values live in `brand/tokens.css`; every com
 - Header (every page): a floating rounded bar (`--radius-lg`), inset from the screen edges by `--gutter-edge` (8px on phones), sticky 12px from the top. At the top of a page it is see-through with olive type (white type and an outline Book button over the home photo). Once the page scrolls, js/site.js adds `.is-scrolled` and it fills with deep sage (`--color-accent`) with warm white type and a light Book button. Opening the phone menu, or no JavaScript, shows the deep sage state. The home hero fills the screen (`100svh`) under it.
 - Home hero entrance (CSS only, `--ease-lux`): the photo settles from a 1.08 zoom over 2.8s, the headline rises word by word from behind its baseline (95ms apart), then the script line, lead and booking card drift up with a soft blur, finishing by about 2.7s. Reduced motion: no animation.
 - Photos beside text slide in from their screen edge as you scroll down (js/site.js). They start 40% of the way out, never fully hidden, move only forwards and stay put when you scroll back up. No JavaScript or reduced motion: they sit in place.
-- Hero: the pod photo full-bleed under an even olive wash (`--color-photo-dim`), deeper at the top behind the navbar and at the bottom behind the words (`--color-photo-scrim`). Big white Gilda headline and lead bottom left. Bottom right, a dark olive booking card (`--color-surface-glass`, blurred) for Begin your skin journey with a small photo of Lauren and a What to expect link, and a light full-width Book on Fresha button attached below. On phones the card sits under the words.
+- Hero: the pod photo full-bleed under an even sage wash (`--color-photo-dim`) that tones down the pale brick, deeper at the top behind the navbar and at the bottom behind the words (`--color-photo-scrim`). On phones that lower shade reaches further up, because the stacked words sit over the brick. Big white Gilda headline and lead bottom left. Bottom right, a dark olive booking card (`--color-surface-glass`, blurred) for Begin your skin journey with a small photo of Lauren and a What to expect link, and a light full-width Book on Fresha button attached below. On phones the card sits under the words.
 - Page-top card (About, Mums, Gift vouchers, Treatments): the opening section is `.page-header--card`, a cream card exactly as wide as the header, with the text on the left and a photo filling the right half edge to edge (pod curve), at least 72vh tall from 48rem. Treatments uses the treatment bed photo. The section below it alternates colour so the card never sits on cream.
 - Every photo beside text uses `.half`: the section splits in two and the photo fills one half right to the screen edge, shaped by the pod's curved edge (`--mask-pod-curve`, mirrored on the left): the stretch you see in the home hero photo at its true proportions, rising from the bottom corner on the text side and leaning gently in. At the top it takes in about a third of the photo's height; it never stretches across the photo. Never taller than the view. Alternate sides down a page. On the home page, the Mums gift section and the About text section, photo sections use `.half--card` instead: a warm white card inside the page width on a cream band, photo filling one half of the card edge to edge, text the other. The home bands alternate cream (photo cards) and warm white (Where to start, reviews). The olive sprig appears at most once per screen.
 - Header: "The Little Green Pod" alone, in Lancelot (`.wordmark`). The full lockup, with "by.LaurenEmily" in Optima centred beneath (italic L), is used in the footer and on the password screen.

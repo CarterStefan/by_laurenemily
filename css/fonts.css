@@ -1,13 +1,21 @@
 /* Self-hosted fonts, latin subset. All SIL Open Font License, free for commercial use.
    No requests go to Google, so visitors' IP addresses are not shared.
-   Lancelot is the guidelines' heading face. Belleza stands in for Optima and
-   Sacramento for Handsome, which both need paid web licences. */
+   Lancelot is the guidelines' heading face. Cabin carries body text, navigation
+   and buttons. Belleza stands in for Optima (sub-headings) and Sacramento for
+   Handsome, which both need paid web licences. */
 @font-face {
   font-family: "Lancelot";
   font-style: normal;
   font-weight: 400;
   font-display: swap;
   src: url("../fonts/lancelot-latin.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Cabin";
+  font-style: normal;
+  font-weight: 400 700;   /* one variable file covers every weight */
+  font-display: swap;
+  src: url("../fonts/cabin-latin.woff2") format("woff2");
 }
 @font-face {
   font-family: "Belleza";

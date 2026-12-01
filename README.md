@@ -9,7 +9,7 @@ Static site, plain HTML and CSS, no build step. Hosted on GitHub Pages (planned)
 | `index.html` and ten other pages | One file per page. Header and footer are repeated in each, so a menu change means editing every page. |
 | `brand/tokens.css` | Every colour, size and space. Change values here, nowhere else. |
 | `brand/components.css` | Shared components: buttons, header, hero, cards, form, footer. |
-| `css/fonts.css` | Self-hosted Lancelot, Belleza (for Optima) and Sacramento (for Handsome) in `/fonts`. |
+| `css/fonts.css` | Self-hosted Lancelot (large headings), Cabin (body, navigation, buttons), Belleza (for Optima, sub-headings) and Sacramento (for Handsome) in `/fonts`. |
 | `css/site.css` | Page layouts. |
 | `js/site.js` | Phone menu and contact form. The site works without it. |
 | `images/photos/` | Lauren's photoshoot as WebP at 480, 800, 1200 and 1600px wide (plus 1280 to 2560px landscape crops of the pod for the home hero). Browsers load only the size they need. |
@@ -22,6 +22,7 @@ Stylesheets load in this order on every page: tokens, fonts, components, site.
 ## Content sources
 
 - Treatments, prices, durations and descriptions: Lauren's Fresha listing, November 2026. Each Book on Fresha button deep-links to that service (`?offerItemId=s:<id>`).
+- **Updating prices:** when Lauren changes Fresha, run `python scripts/sync-fresha.py` (add `--check` to look without saving). It reads her public Fresha page and rewrites every price and duration tagged `data-fresha="s:<id>"`, plus the price range in the home page's structured data. New treatments on Fresha, ones that have gone, and names or descriptions she has reworded are listed for you to handle by hand, with a draft card for each new one. Then `git diff`, commit and push. Any new price you add to a page needs a `data-fresha` tag or the script won't see it. Fresha has no API, so this depends on how Fresha builds its page; if that changes, the script stops with an error and changes nothing.
 - Reviews: copied word for word from Fresha. Update them by copying, never by rewording.
 - Photos: Lauren's photoshoot (6000 by 4000px originals in `client-docs/photos/`). To add or change one, export it as WebP at 480, 800, 1200 and 1600px wide into `images/photos/` and update the `srcset`.
 

@@ -1,6 +1,6 @@
 // The Little Green Pod by.LaurenEmily site script. Progressive enhancement only: every page works without it.
 
-// Phone menu: show and hide, keep aria-expanded in step, close on Escape.
+// Phone menu: show and hide, keep aria-expanded in step, close on Escape or a tap outside the header.
 (function () {
   var toggle = document.querySelector('.site-header__actions .nav-toggle');
   var menu = document.getElementById('mobile-menu');
@@ -21,6 +21,13 @@
     if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
       setOpen(false);
       toggle.focus();
+    }
+  });
+
+  // The menu floats over the page, so a tap on the page behind it closes it
+  document.addEventListener('click', function (e) {
+    if (toggle.getAttribute('aria-expanded') === 'true' && !e.target.closest('.site-header')) {
+      setOpen(false);
     }
   });
 })();

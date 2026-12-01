@@ -27,13 +27,22 @@
   /* lines up with the logo in the floating header */
   .hero--full .hero__content { padding-inline: calc(var(--gutter-edge) + var(--space-6)); }
 }
-/* An even olive wash over the whole photo, deeper at the top behind the navbar
-   and towards the bottom where the words sit */
+/* An even sage wash over the whole photo, deeper at the top behind the navbar
+   and towards the bottom where the words sit. On phones the words stack higher,
+   over the pale brick, so the lower shade reaches further up. */
 .hero--full::after {
   background:
     linear-gradient(to bottom, var(--color-photo-scrim) 0%, transparent 9rem),
-    linear-gradient(to top, var(--color-photo-scrim) 0%, var(--color-photo-scrim) 20%, transparent 65%),
+    linear-gradient(to top, var(--color-photo-scrim) 0%, var(--color-photo-scrim) 45%, transparent 90%),
     var(--color-photo-dim);
+}
+@media (min-width: 48rem) {
+  .hero--full::after {
+    background:
+      linear-gradient(to bottom, var(--color-photo-scrim) 0%, transparent 9rem),
+      linear-gradient(to top, var(--color-photo-scrim) 0%, var(--color-photo-scrim) 20%, transparent 65%),
+      var(--color-photo-dim);
+  }
 }
 .hero--full .hero__content {
   width: 100%; display: grid; gap: var(--space-8);
@@ -155,12 +164,27 @@
   display: inline-flex; align-items: center; min-height: var(--target-min);
   padding: 0 var(--space-4); border-radius: 999px;
   border: var(--border-width) solid var(--color-border-strong);
-  color: var(--color-text-primary); text-decoration: none; font-size: var(--text-lg); font-weight: var(--weight-bold);
+  color: var(--color-text-primary); text-decoration: none; font-size: var(--text-base); font-weight: var(--weight-bold);
 }
 .jump-links a:hover { border-color: var(--color-accent); color: var(--color-accent); }
 
 .treatment-group { padding-block: var(--space-10); border-top: var(--border-width) solid var(--color-border); }
 .treatment-group__head { max-width: 40rem; margin-bottom: var(--space-6); }
+/* Phones and tablets: the category name sticks under the floating header while
+   its treatments scroll beneath, and the next category takes its place. Only
+   the name sticks; the intro line scrolls away to keep the screen clear.
+   display: contents lets the name stick for the length of the whole section. */
+@media (max-width: 63.99rem) {
+  .treatment-group__head { display: contents; }
+  .treatment-group__head h2 {
+    position: sticky; z-index: 2;
+    top: calc(env(safe-area-inset-top, 0px) + var(--space-3) + 4rem);
+    margin: 0 calc(var(--gutter) * -1) var(--space-2);
+    padding: var(--space-3) var(--gutter);
+    background: var(--color-surface-page);
+  }
+  .treatment-group__head p { max-width: 40rem; margin-bottom: var(--space-6); }
+}
 /* One card per row, full width. Phone: head, body, actions stacked.
    Wide: name and price on the left, description on the right,
    then a footer row with the tag bottom left and Book on Fresha bottom right. */
