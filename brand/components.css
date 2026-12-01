@@ -356,6 +356,19 @@ html { scroll-padding-top: calc(4rem + var(--space-10)); }
 }
 .half.half--card .half__text { padding: var(--space-8) var(--space-6); }
 .half--card .half__media img { aspect-ratio: 4 / 3; }
+/* Phones: the photo sits under the text, so half an arch would look cut off at
+   the top. Instead it becomes the whole pod door: a full arch, like the logo
+   and the guidelines' swatches, running the card's full width down to its
+   bottom edge. */
+@media (max-width: 47.99rem) {
+  .js-slide .half--card .half__media { transform: none; }   /* a sliding arch would show clipped */
+  .half--card .half__media img,
+  .half--card.half--media-left .half__media img {
+    aspect-ratio: 4 / 5;
+    border-radius: var(--radius-arch);
+    -webkit-mask: none; mask: none;
+  }
+}
 
 /* ---------- Quote and rating ---------- */
 .rating { display: flex; align-items: baseline; flex-wrap: wrap; gap: var(--space-2) var(--space-3); margin: 0 0 var(--space-6); }
