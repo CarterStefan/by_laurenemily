@@ -50,9 +50,9 @@
 }
 .hero--full .hero__title {
   font-size: clamp(3rem, 5.5vw + 1rem, 6.25rem); line-height: 1.02;
-  max-width: 10ch; margin-bottom: var(--space-5);
+  max-width: 17ch; text-wrap: balance; margin-bottom: var(--space-5);   /* two lines on wider screens */
 }
-.hero--full .hero__lead { font-size: var(--text-lg); max-width: 30ch; margin: 0; }
+.hero--full .hero__lead { font-family: var(--font-subhead); font-size: var(--text-lg); letter-spacing: 0.01em; max-width: 30ch; margin: 0; }
 .hero__script { color: var(--color-text-on-photo); }
 
 /* Entrance: the photo settles from a slight zoom, the headline rises word by
@@ -187,10 +187,16 @@
 }
 /* One card per row, full width. Phone: head, body, actions stacked.
    Wide: name and price on the left, description on the right,
-   then a footer row with the tag bottom left and Book on Fresha bottom right. */
+   then a footer row with Book on Fresha bottom right. */
 .treatment-list { display: grid; gap: var(--space-5); }
 .treatment { gap: var(--space-4); }
-.treatment__head { display: grid; gap: var(--space-2); align-content: start; }
+/* Name on its own line, then price and time with the tag beside them; a long
+   tag drops under the price rather than pushing the Book button about */
+.treatment__head {
+  display: flex; flex-wrap: wrap; align-items: center; align-content: start;
+  gap: var(--space-2) var(--space-4);
+}
+.treatment__head .card__title { flex-basis: 100%; }
 .treatment .card__body { margin: 0; max-width: var(--measure); }
 .treatment .card__body p { margin-bottom: var(--space-3); }
 .treatment .card__body p:last-child { margin-bottom: 0; }

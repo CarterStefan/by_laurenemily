@@ -83,7 +83,7 @@
   --weight-bold: 600;      /* Cabin: buttons, labels, strong. Lancelot and Belleza have one weight */
   --tracking-display: 0;
   --tracking-label: 0.06em;
-  --tracking-nav: 0.08em;  /* uppercase navigation links */
+  --tracking-nav: 0.02em;  /* navigation links, sentence case in Optima (Belleza) */
 
   /* Space: a 4px grid */
   --space-1: 0.25rem;
