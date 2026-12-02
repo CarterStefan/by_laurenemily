@@ -65,6 +65,7 @@ a:hover { color: var(--color-accent-hover); text-decoration-thickness: 2px; }
   padding: var(--space-3) var(--space-4); border-radius: var(--radius-sm); z-index: 10;
 }
 .skip-link:focus { top: var(--space-4); }
+.skip-link:hover { color: var(--color-accent-text); }
 
 .visually-hidden {
   position: absolute !important; width: 1px; height: 1px; overflow: hidden;
@@ -122,6 +123,15 @@ a:hover { color: var(--color-accent-hover); text-decoration-thickness: 2px; }
 
 .btn--on-dark { background: var(--color-accent-text); border-color: var(--color-accent-text); color: var(--color-accent); }
 .btn--on-dark:hover, .btn--on-dark.is-hover { background: var(--color-surface-raised); border-color: var(--color-surface-raised); color: var(--color-accent-hover); }
+
+/* Buttons that open Fresha (or any new tab) carry a small arrow, so the new tab is no surprise.
+   Screen readers already hear "(opens in a new tab)" from the hidden text inside. */
+.btn[target="_blank"]::after {
+  content: ""; flex: none; width: 0.75em; height: 0.75em;
+  background: currentColor;
+  -webkit-mask: var(--icon-external) center / contain no-repeat;
+  mask: var(--icon-external) center / contain no-repeat;
+}
 
 /* ---------- Header and navigation ----------
    The same floating, rounded bar on every page, inset from the screen edges
@@ -415,7 +425,7 @@ html { scroll-padding-top: calc(4rem + var(--space-10)); }
 /* Quote marks hang outside the text, so the words line up on the left */
 .statement blockquote p::before { content: "\201C"; position: absolute; right: 100%; padding-right: 0.06em; }
 .statement blockquote p::after { content: "\201D"; }
-.statement--long blockquote p { font-size: clamp(1.5rem, 1.4vw + 1rem, 2.375rem); line-height: 1.22; }
+.statement--long blockquote p { font-size: clamp(1.5rem, 1.4vw + 1rem, 2.375rem); line-height: 1.22; max-width: 48ch; }
 .statement figcaption {
   margin-top: var(--space-6); display: flex; flex-wrap: wrap; gap: var(--space-1) var(--space-3); align-items: baseline;
   font-size: var(--text-sm); color: var(--color-text-muted);
@@ -466,6 +476,22 @@ html { scroll-padding-top: calc(4rem + var(--space-10)); }
 .alert--success p:not(.alert__title) { color: var(--color-text-primary); }
 .alert--error { background: var(--color-error-surface); color: var(--color-error); }
 
+/* ---------- Placeholders for facts still to confirm ----------
+   Visible on the preview so Lauren can see what is missing. Every one starts
+   with CONFIRM, so a search for CONFIRM finds them all before launch. */
+.tbc {
+  padding: 0 0.3em; border-radius: var(--radius-sm);
+  background: none; outline: 1px dashed currentColor; outline-offset: -1px;
+  color: inherit; font-style: normal;
+  -webkit-box-decoration-break: clone; box-decoration-break: clone;   /* each wrapped line keeps its own box */
+}
+
+/* ---------- Booking hand-off ----------
+   One quiet line wherever someone is about to leave for Fresha: what opens,
+   the name they will see there, and where paying and cancelling are explained. */
+.handoff-note { font-size: var(--text-sm); color: var(--color-text-muted); max-width: var(--measure); }
+.handoff-note a { color: inherit; }
+
 /* ---------- Footer ----------
    A sign-off line with the Book button, three short columns, then the logo at
    the full width of the page: the pod door illustration above "The Little
@@ -493,6 +519,8 @@ html { scroll-padding-top: calc(4rem + var(--space-10)); }
 .site-footer a:not(.btn) { color: var(--color-text-on-inverse); display: inline-flex; align-items: center; min-height: var(--target-min); }
 .site-footer a:not(.btn):hover { color: var(--color-text-on-inverse-muted); }
 .site-footer :focus-visible { outline-color: var(--color-text-on-inverse); }
+/* The khaki ring disappears on deep sage and olive, so dark surfaces use warm white */
+.cta-band :focus-visible, .help-card :focus-visible, .hero-card :focus-visible { outline-color: var(--color-accent-text); }
 
 /* The logo, in the proportions of Lauren's logo artwork. Everything is sized
    from the illustration's width (--mark), which scales with the page */

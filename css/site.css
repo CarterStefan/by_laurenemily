@@ -32,14 +32,14 @@
    over the pale brick, so the lower shade reaches further up. */
 .hero--full::after {
   background:
-    linear-gradient(to bottom, var(--color-photo-scrim) 0%, transparent 9rem),
+    linear-gradient(to bottom, var(--color-photo-scrim) 0%, var(--color-photo-scrim) 3rem, transparent 10rem),
     linear-gradient(to top, var(--color-photo-scrim) 0%, var(--color-photo-scrim) 45%, transparent 90%),
     var(--color-photo-dim);
 }
 @media (min-width: 48rem) {
   .hero--full::after {
     background:
-      linear-gradient(to bottom, var(--color-photo-scrim) 0%, transparent 9rem),
+      linear-gradient(to bottom, var(--color-photo-scrim) 0%, var(--color-photo-scrim) 3rem, transparent 10rem),
       linear-gradient(to top, var(--color-photo-scrim) 0%, var(--color-photo-scrim) 20%, transparent 65%),
       var(--color-photo-dim);
   }
@@ -77,16 +77,15 @@
 }
 @keyframes hero-settle { from { transform: scale(1.08); } }
 @keyframes hero-word { from { transform: translateY(110%); } }
-@keyframes hero-float { from { opacity: 0; transform: translateY(1.5rem); filter: blur(6px); } }
+@keyframes hero-float { from { opacity: 0; transform: translateY(1.5rem); } }
 @keyframes hero-fade { from { opacity: 0; } }
 
-/* Booking card, bottom right: a dark olive panel with a light button attached below */
+/* Booking card, bottom right: a solid dark olive panel with a light button attached below */
 .hero-card { display: grid; gap: var(--space-2); width: 100%; }
 .hero-card__panel {
   display: grid; grid-template-columns: minmax(0, 1fr) 5.5rem; gap: var(--space-4); align-items: end;
   padding: var(--space-5);
   background: var(--color-surface-glass);
-  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
   border-radius: var(--radius-md);
   color: var(--color-text-on-inverse);
 }
@@ -99,6 +98,12 @@
   text-underline-offset: 0.3em;
 }
 .hero-card__link:hover { color: var(--color-text-on-inverse); text-decoration-thickness: 2px; }
+.hero-card__note {
+  grid-column: 1 / -1; margin: 0; padding-top: var(--space-3);
+  border-top: var(--border-width) solid color-mix(in srgb, var(--color-text-on-inverse) 20%, transparent);
+  font-size: var(--text-xs); color: var(--color-text-on-inverse-muted);
+}
+.hero-card__note a { color: var(--color-text-on-inverse); }
 .hero-card__img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: 50% 20%; border-radius: var(--radius-sm); }
 .hero-card__btn {
   width: 100%; min-height: 3.5rem; border-radius: var(--radius-md);
@@ -208,21 +213,44 @@
 }
 .treatment .card__actions .btn { margin-inline-start: auto; }
 .price { font-variant-numeric: tabular-nums; }
+/* The first paragraph and any note stay open; the rest of the description folds away */
+.treatment__more { margin-bottom: var(--space-3); }
+.treatment__more summary {
+  display: inline-flex; align-items: center; gap: var(--space-2); min-height: var(--target-min);
+  color: var(--color-accent); cursor: pointer; list-style: none;
+  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.25em;
+}
+.treatment__more summary::-webkit-details-marker { display: none; }
+.treatment__more summary::after {
+  content: ""; width: 0.5rem; height: 0.5rem; margin-left: var(--space-1);
+  border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor;
+  transform: rotate(45deg) translateY(-25%);
+  transition: transform var(--duration-fast) var(--ease-out);
+}
+.treatment__more[open] summary::after { transform: rotate(-135deg) translateY(-25%); }
+.treatment__more summary:hover { color: var(--color-accent-hover); text-decoration-thickness: 2px; }
+.treatment__more[open] summary { margin-bottom: var(--space-2); }
+.treatment__more p:last-child { margin-bottom: 0; }
+/* Phones and tablets: a long page, so each category ends with a way back to the list of types */
+.back-link { margin: var(--space-2) 0 0; font-size: var(--text-sm); }
+@media (min-width: 64rem) { .back-link { display: none; } }
 /* Cards on a cream band sit on the paper ground so they still read as cards */
 .section--raised .treatment { background: var(--color-surface-page); }
 
 /* ---------- Help card (treatments): the one place a dark sage card is used ---------- */
 .help-card {
   display: grid; gap: var(--space-6);
-  margin-top: var(--space-12);
+  margin-block: var(--space-8) var(--space-4);
   padding: var(--space-8) var(--space-6);
   border-radius: var(--radius-lg);
   background: var(--color-accent); color: var(--color-accent-text);
 }
+.help-card .handoff-note { margin-top: var(--space-3); color: color-mix(in srgb, var(--color-accent-text) 85%, transparent); font-size: var(--text-sm); }
 .help-card h2 { color: var(--color-accent-text); margin-bottom: var(--space-3); }
 .help-card p { margin: 0; font-size: var(--text-lg); }
+.page-header .handoff-note { margin: var(--space-4) 0 var(--space-6); }
 .help-card__actions { display: flex; flex-wrap: wrap; gap: var(--space-3); }
-.price-note { margin: var(--space-4) 0 var(--space-12); }
+.price-note { margin: var(--space-8) 0 var(--space-12); }
 
 /* ---------- Contact: two choices side by side ----------
    Left, the page intro with Book on Fresha. Right, the message form in a
@@ -331,6 +359,18 @@
   transform: rotate(45deg);
 }
 
+/* Short facts in a row across a band (The pod: Visiting) */
+@media (min-width: 48rem) {
+  .ticks--row { grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); column-gap: var(--space-8); }
+  .ticks--row li { max-width: none; }
+}
+
+/* Label and answer pairs (Mums: pregnancy, bringing your baby) */
+.facts { margin: 0 0 var(--space-6); display: grid; gap: var(--space-4); }
+.facts > div { display: grid; gap: var(--space-1); padding-bottom: var(--space-4); border-bottom: var(--border-width) solid var(--color-border); }
+.facts dt { font-weight: var(--weight-bold); }
+.facts dd { margin: 0; max-width: var(--measure); }
+
 /* ---------- Plain text pages ---------- */
 .prose { max-width: var(--measure); }
 .prose h2 { font-size: var(--text-2xl); margin-top: var(--space-10); }
@@ -342,7 +382,11 @@
   .page-header { padding-block: var(--space-16) var(--space-12); }
   .split { grid-template-columns: 1fr 1fr; gap: var(--space-12); }
 
-  .paths-layout { display: grid; grid-template-columns: 1fr 1.6fr; gap: var(--space-12); align-items: start; }
+  /* Where to start: the link to every treatment stays under the heading, beside the three picks */
+  .paths-layout { display: grid; grid-template-columns: 1fr 1.6fr; grid-template-rows: auto 1fr; column-gap: var(--space-12); align-items: start; }
+  .paths-layout > .section__head { grid-column: 1; grid-row: 1; margin-bottom: var(--space-4); }
+  .paths-layout > .paths { grid-column: 2; grid-row: 1 / span 2; }
+  .paths-layout > .section__foot { grid-column: 1; grid-row: 2; margin-top: 0; }
   .paths li { grid-template-columns: 1fr auto; column-gap: var(--space-8); align-items: start; }
   .paths li > * { grid-column: 1; }
   .paths li > .paths__actions { grid-column: 2; grid-row: 1 / span 3; margin-top: 0; }

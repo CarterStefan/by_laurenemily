@@ -58,7 +58,7 @@
   --color-error-surface: var(--palette-clay-50);
   --color-photo-scrim: rgb(58 62 50 / 0.6);            /* olive, laid over photos under white text */
   --color-photo-dim: rgb(62 82 66 / 0.45);             /* sage wash over the whole home hero photo; tones down the pale brick */
-  --color-surface-glass: rgb(70 74 61 / 0.86);         /* dark olive panel over a photo (hero booking card) */
+  --color-surface-glass: rgb(70 74 61 / 0.92);         /* dark olive panel over a photo (hero booking card), solid enough to need no blur */
 
   /* Type: Lancelot for large headings only (32px and up), Optima (Belleza) for
      sub-headings, Cabin for everything you read or tap (body, navigation,
@@ -110,6 +110,8 @@
      height. Used as a mask; the wide SVG covers any photo width. */
   --mask-pod-curve: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='2000' height='292' viewBox='0 0 2000 292'><path d='M0 292A290 444 0 0 1 94 0H2000V292Z'/></svg>");
   --mask-pod-curve-mirror: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='2000' height='292' viewBox='0 0 2000 292'><path d='M2000 292A290 444 0 0 0 1906 0H0V292Z'/></svg>");
+  /* Arrow up and to the right (Lucide arrow-up-right), used as a mask: links that open Fresha in a new tab */
+  --icon-external: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M7 7h10v10'/><path d='M7 17 17 7'/></svg>");
   --shadow-raised: 0 1px 2px rgb(70 74 61 / 0.06), 0 8px 24px rgb(70 74 61 / 0.08);
   --border-width: 1px;
   --focus-width: 3px;
@@ -122,7 +124,7 @@
   --duration-slow: 400ms;
 
   /* Layout */
-  --measure: 65ch;
+  --measure: 34rem;  /* about 70 characters of Cabin at 18px; ch overshoots because Cabin's 0 is wider than its letters */
   --page-max: 90rem;
   --gutter: clamp(1.25rem, 5vw, 4rem);
   --gutter-edge: clamp(1.25rem, 2.5vw, 2.5rem);  /* home hero and its header: close to the screen edge */

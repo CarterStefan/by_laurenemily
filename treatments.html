@@ -8,7 +8,7 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Treatments and prices | The Little Green Pod, Stafford</title>
 <meta name="description" content="Facials, advanced skin treatments, lymphatic drainage massage, lashes and brows in Stafford, with prices. Book each treatment on Fresha.">
-<meta name="theme-color" content="#F6F5EF">
+<meta name="theme-color" content="#FBF8F3">
 <!-- LAUNCH: add <link rel="canonical"> and make og:url and og:image absolute once the domain is set. -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Little Green Pod by.LaurenEmily">
@@ -71,16 +71,16 @@
     <nav class="container mobile-menu" aria-label="Main">
       <ul>
           <li><a href="index.html">Home</a></li>
-          <li><a href="treatments.html" aria-current="page">Treatments and prices</a></li>
-          <li><a href="mums.html">New mums and mums-to-be</a></li>
-          <li><a href="about.html">About Lauren</a></li>
+          <li><a href="treatments.html" aria-current="page">Treatments</a></li>
+          <li><a href="mums.html">For mums</a></li>
+          <li><a href="about.html">About</a></li>
           <li><a href="the-pod.html">The pod</a></li>
       </ul>
       <ul class="mobile-menu__more">
           <li><a href="reviews.html">Reviews</a></li>
           <li><a href="faq.html">Questions</a></li>
           <li><a href="gift-vouchers.html">Gift vouchers</a></li>
-          <li><a href="contact.html">Contact and finding me</a></li>
+          <li><a href="contact.html">Contact</a></li>
       </ul>
       <a class="btn" href="https://www.fresha.com/a/by-laurenemily-stafford-archford-gardens-ejxsmpq6/booking" target="_blank" rel="noopener">Book on Fresha<span class="visually-hidden"> (opens in a new tab)</span></a>
     </nav>
@@ -92,8 +92,10 @@
     <div class="half__text">
       <p class="script">Treatment list&hellip;</p>
       <h1>Treatments and prices</h1>
-      <p class="lead">Every treatment is booked and paid for on Fresha. Tap Book on Fresha and you'll go straight to that treatment.</p>
-      <nav aria-label="Treatment types">
+      <p class="lead">Every treatment is booked on Fresha. Tap Book on Fresha and you'll go straight to that treatment.</p>
+      <!-- CONFIRM with Lauren: when payment is taken and her cancellation notice, then replace the two marks. -->
+      <p class="handoff-note">Fresha opens in a new tab, where I&rsquo;m listed as By.LaurenEmily. <mark class="tbc">CONFIRM: when you pay</mark>. <mark class="tbc">CONFIRM: cancellation notice</mark>. <a href="faq.html#paying">Paying and cancelling</a></p>
+      <nav id="types" aria-label="Treatment types">
         <ul class="jump-links">
           <li><a href="#start">Start your skin journey</a></li>
           <li><a href="#relax">Just want to relax</a></li>
@@ -109,6 +111,17 @@
   </div>
 
   <div class="container">
+    <aside class="help-card" aria-labelledby="help-title">
+      <div>
+        <h2 id="help-title">Not sure which to choose?</h2>
+        <p>Book Begin your skin journey and I'll choose the right treatment for your skin on the day, or send me a message.</p>
+        <p class="handoff-note">Booking opens Fresha, where I&rsquo;m listed as By.LaurenEmily. <a href="faq.html#paying">Paying and cancelling</a></p>
+      </div>
+      <div class="help-card__actions">
+        <a class="btn btn--on-dark" href="https://www.fresha.com/a/by-laurenemily-stafford-archford-gardens-ejxsmpq6/booking?offerItemId=s:25664418" target="_blank" rel="noopener">Book Begin your skin journey<span class="visually-hidden"> (opens in a new tab)</span></a>
+        <a class="btn btn--ghost-light" href="contact.html">Send me a message</a>
+      </div>
+    </aside>
     <section class="treatment-group" id="start" aria-labelledby="start-title">
       <div class="treatment-group__head">
         <h2 id="start-title">Start your skin journey</h2>
@@ -122,9 +135,13 @@
             <span class="tag">New clients</span>
           </div>
           <div class="card__body">
-            <p>Designed for first-time clients ready to take a results-driven approach to their skin.</p>
             <p>We start with an in-depth consultation about your skin history, concerns and goals. I'll assess your skin on the day and choose the treatment it truly needs, whether that's a brighter complexion, more hydration, smoother texture or support with acne.</p>
-            <p>You'll leave with homecare advice, how often to come back and clear next steps.</p>
+            <details class="treatment__more">
+              <summary>More about this treatment</summary>
+              <p>Designed for first-time clients ready to take a results-driven approach to their skin.</p>
+              <p>You'll leave with homecare advice, how often to come back and clear next steps.</p>
+            </details>
+            <p class="treatment__note">The price depends on the treatment your skin needs.</p>
           </div>
           <div class="card__actions">
             <a class="btn" href="https://www.fresha.com/a/by-laurenemily-stafford-archford-gardens-ejxsmpq6/booking?offerItemId=s:25664418" target="_blank" rel="noopener">Book on Fresha<span class="visually-hidden">: Begin your skin journey</span><span class="visually-hidden"> (opens in a new tab)</span></a>
@@ -138,12 +155,16 @@
           </div>
           <div class="card__body">
             <p>For returning clients continuing their skin journey. We'll look at how your skin has been since your last visit and talk through anything new.</p>
-            <p>Then I'll tailor your treatment to what your skin needs that day. No fixed facial. No guesswork.</p>
+            <details class="treatment__more">
+              <summary>More about this treatment</summary>
+              <p>Then I'll tailor your treatment to what your skin needs that day. No fixed facial. No guesswork.</p>
+            </details>
           </div>
           <div class="card__actions">
             <a class="btn" href="https://www.fresha.com/a/by-laurenemily-stafford-archford-gardens-ejxsmpq6/booking?offerItemId=s:26312366" target="_blank" rel="noopener">Book on Fresha<span class="visually-hidden">: Leave it to Lauren</span><span class="visually-hidden"> (opens in a new tab)</span></a>
           </div>
         </article>
+        <p class="back-link"><a href="#types">Back to treatment types</a></p>
       </div>
     </section>
     <section class="treatment-group" id="relax" aria-labelledby="relax-title">
@@ -158,9 +179,12 @@
             <p class="card__meta" data-fresha="s:25351097"><strong class="price">£65</strong><span>1 hr 30 min</span></p>
           </div>
           <div class="card__body">
-            <p>Your skin treatment and self-care moment, all in one.</p>
             <p>A deep cleanse, gentle exfoliation, personalised skincare and a nourishing mask, with an extended face, neck, shoulder and scalp massage and 20 minutes under the LED light.</p>
-            <p>Perfect for tired-looking skin, moments of stress, or when you simply need some time for yourself.</p>
+            <details class="treatment__more">
+              <summary>More about this treatment</summary>
+              <p>Your skin treatment and self-care moment, all in one.</p>
+              <p>Perfect for tired-looking skin, moments of stress, or when you simply need some time for yourself.</p>
+            </details>
           </div>
           <div class="card__actions">
             <a class="btn" href="https://www.fresha.com/a/by-laurenemily-stafford-archford-gardens-ejxsmpq6/booking?offerItemId=s:25351097" target="_blank" rel="noopener">Book on Fresha<span class="visually-hidden">: The Relax and Restore Facial</span><span class="visually-hidden"> (opens in a new tab)</span></a>
@@ -173,7 +197,10 @@
           </div>
           <div class="card__body">
             <p>A gentle, flowing massage of light, rhythmic movements that invites you to slow down and reconnect with your body.</p>
-            <p>Many clients find it helps when they feel bloated or uncomfortable, or simply want to add to their self-care routine.</p>
+            <details class="treatment__more">
+              <summary>More about this treatment</summary>
+              <p>Many clients find it helps when they feel bloated or uncomfortable, or simply want to add to their self-care routine.</p>
+            </details>
             <p class="treatment__note">Please tell me about any health conditions before your appointment so I can check this treatment is right for you.</p>
           </div>
           <div class="card__actions">
@@ -205,6 +232,7 @@
             <a class="btn" href="https://www.fresha.com/a/by-laurenemily-stafford-archford-gardens-ejxsmpq6/booking?offerItemId=s:26311412" target="_blank" rel="noopener">Book on Fresha<span class="visually-hidden">: The Scalp Ritual</span><span class="visually-hidden"> (opens in a new tab)</span></a>
           </div>
         </article>
+        <p class="back-link"><a href="#types">Back to treatment types</a></p>
       </div>
     </section>
     <figure class="statement">
@@ -215,6 +243,7 @@
       <div class="treatment-group__head">
         <h2 id="advanced-title">Advanced skin treatments</h2>
         <p>Targeted treatments for texture, tone and glow. Each one starts with a check that it's right for your skin.</p>
+        <p>Every one is carried out by me. <mark class="tbc">CONFIRM: training and insurance, in one line</mark> <a href="about.html#training">My training</a></p>
       </div>
       <div class="treatment-list">
         <article class="card treatment" id="microneedling">
@@ -225,8 +254,11 @@
           </div>
           <div class="card__body">
             <p>A targeted skin-renewal treatment to support improvements in skin texture, the appearance of scarring and uneven skin tone, where suitable.</p>
-            <p>I'll assess your skin and your goals first, then guide you through each stage so you feel comfortable and informed. It works best as a course of treatments.</p>
-            <p class="treatment__note">Microneedling is an advanced treatment and may involve temporary redness and downtime. A consultation and suitability assessment are required.</p>
+            <details class="treatment__more">
+              <summary>More about this treatment</summary>
+              <p>I'll assess your skin and your goals first, then guide you through each stage so you feel comfortable and informed. It works best as a course of treatments.</p>
+            </details>
+            <p class="treatment__note">Microneedling is an advanced treatment and may involve temporary redness and downtime. A consultation and suitability assessment are required: <mark class="tbc">CONFIRM: part of this appointment, or booked first</mark>. New to me? Book <a href="#begin">Begin your skin journey</a> first, or <a href="contact.html">send me a message</a>.</p>
           </div>
           <div class="card__actions">
             <a class="btn" href="https://www.fresha.com/a/by-laurenemily-stafford-archford-gardens-ejxsmpq6/booking?offerItemId=s:25351202" target="_blank" rel="noopener">Book on Fresha<span class="visually-hidden">: Microneedling: skin renewal</span><span class="visually-hidden"> (opens in a new tab)</span></a>
@@ -239,7 +271,10 @@
           </div>
           <div class="card__body">
             <p>For that beautifully smooth, fresh-faced feeling. Dermaplaning gently removes surface build-up and fine facial hair, leaving skin feeling smoother and looking more radiant.</p>
-            <p>Finished with carefully chosen skincare so your complexion feels refreshed and soft.</p>
+            <details class="treatment__more">
+              <summary>More about this treatment</summary>
+              <p>Finished with carefully chosen skincare so your complexion feels refreshed and soft.</p>
+            </details>
             <p class="treatment__note">Suitability is checked before treatment, especially if your skin is sensitive or irritated.</p>
           </div>
           <div class="card__actions">
@@ -254,13 +289,17 @@
           </div>
           <div class="card__body">
             <p>For skin that feels dull, uneven or in need of a fresh start. A professional peel, chosen for your skin, exfoliates and supports a brighter, smoother-looking complexion.</p>
-            <p>Perfect if you're concerned about uneven tone, congestion or rough texture. You'll get clear guidance before, during and after.</p>
-            <p class="treatment__note">A consultation and the right skincare before and after are important. Peels may cause temporary redness, sensitivity or peeling.</p>
+            <details class="treatment__more">
+              <summary>More about this treatment</summary>
+              <p>Perfect if you're concerned about uneven tone, congestion or rough texture. You'll get clear guidance before, during and after.</p>
+            </details>
+            <p class="treatment__note">A consultation and the right skincare before and after are important. Peels may cause temporary redness, sensitivity or peeling. The consultation is <mark class="tbc">CONFIRM: part of this appointment, or booked first</mark>. New to me? Book <a href="#begin">Begin your skin journey</a> first, or <a href="contact.html">send me a message</a>.</p>
           </div>
           <div class="card__actions">
             <a class="btn" href="https://www.fresha.com/a/by-laurenemily-stafford-archford-gardens-ejxsmpq6/booking?offerItemId=s:25351138" target="_blank" rel="noopener">Book on Fresha<span class="visually-hidden">: Chemical Peel: The Complexion Reset</span><span class="visually-hidden"> (opens in a new tab)</span></a>
           </div>
         </article>
+        <p class="back-link"><a href="#types">Back to treatment types</a></p>
       </div>
     </section>
     <section class="treatment-group" id="mums" aria-labelledby="mums-title">
@@ -277,7 +316,10 @@
           </div>
           <div class="card__body">
             <p>A gentle, personalised facial created for pregnancy and breastfeeding, with products and techniques chosen for your needs.</p>
-            <p>A refreshing cleanse, tailored skincare and soothing facial massage, in a calm space where you can slow down and feel looked after. Whether your skin feels dry, dull or simply different from usual, this is your time to give it a little attention.</p>
+            <details class="treatment__more">
+              <summary>More about this treatment</summary>
+              <p>A refreshing cleanse, tailored skincare and soothing facial massage, in a calm space where you can slow down and feel looked after. Whether your skin feels dry, dull or simply different from usual, this is your time to give it a little attention.</p>
+            </details>
             <p class="treatment__note">Please share your stage of pregnancy or breastfeeding when you book so I can tailor your treatment.</p>
           </div>
           <div class="card__actions">
@@ -292,14 +334,18 @@
           </div>
           <div class="card__body">
             <p>Created with new mums in mind: a gentle chance to feel cared for without being apart from your baby.</p>
-            <p>Personalised skincare and soothing facial massage in my peaceful garden pod. Your baby can come along, for cuddles or resting beside you, and the treatment adapts around you both on the day.</p>
-            <p>No pressure, no expectation to have everything organised. Just a little time for you and your baby.</p>
+            <details class="treatment__more">
+              <summary>More about this treatment</summary>
+              <p>Personalised skincare and soothing facial massage in my peaceful garden pod. Your baby can come along, for cuddles or resting beside you, and the treatment adapts around you both on the day.</p>
+              <p>No pressure, no expectation to have everything organised. Just a little time for you and your baby.</p>
+            </details>
             <p class="treatment__note">Listed on Fresha as “Mum and baby, skin to skin”.</p>
           </div>
           <div class="card__actions">
             <a class="btn" href="https://www.fresha.com/a/by-laurenemily-stafford-archford-gardens-ejxsmpq6/booking?offerItemId=s:25817037" target="_blank" rel="noopener">Book on Fresha<span class="visually-hidden">: The Skin to Skin Facial</span><span class="visually-hidden"> (opens in a new tab)</span></a>
           </div>
         </article>
+        <p class="back-link"><a href="#types">Back to treatment types</a></p>
       </div>
     </section>
     <section class="treatment-group" id="lashes-brows" aria-labelledby="lashes-brows-title">
@@ -315,7 +361,7 @@
           </div>
           <div class="card__body">
             <p>Lifts your natural lashes for a more open-eyed look and a deeper-looking finish, tailored to your lashes so they look polished and are easy to live with every day.</p>
-            <p class="treatment__note">You'll need a free patch test 48 hours before. Book it on Fresha, or message me if you can't find a slot.</p>
+            <p class="treatment__note">You'll need a free patch test 48 hours before. <a href="https://www.fresha.com/a/by-laurenemily-stafford-archford-gardens-ejxsmpq6/booking?offerItemId=s:24341442" target="_blank" rel="noopener">Book your patch test<span class="visually-hidden"> on Fresha (opens in a new tab)</span></a>, or <a href="contact.html">message me</a> if you can't find a slot.</p>
           </div>
           <div class="card__actions">
             <a class="btn" href="https://www.fresha.com/a/by-laurenemily-stafford-archford-gardens-ejxsmpq6/booking?offerItemId=s:25960803" target="_blank" rel="noopener">Book on Fresha<span class="visually-hidden">: Korean Lash Lift</span><span class="visually-hidden"> (opens in a new tab)</span></a>
@@ -328,7 +374,7 @@
           </div>
           <div class="card__body">
             <p>Tailored to you: brow mapping, exfoliation, tinting, waxing and a finishing gel, highlight and oil.</p>
-            <p class="treatment__note">Includes tinting, so you'll need a free patch test 48 hours before.</p>
+            <p class="treatment__note">Includes tinting, so you'll need a free patch test 48 hours before. <a href="https://www.fresha.com/a/by-laurenemily-stafford-archford-gardens-ejxsmpq6/booking?offerItemId=s:24341442" target="_blank" rel="noopener">Book your patch test<span class="visually-hidden"> on Fresha (opens in a new tab)</span></a></p>
           </div>
           <div class="card__actions">
             <a class="btn" href="https://www.fresha.com/a/by-laurenemily-stafford-archford-gardens-ejxsmpq6/booking?offerItemId=s:24340812" target="_blank" rel="noopener">Book on Fresha<span class="visually-hidden">: Signature Brows</span><span class="visually-hidden"> (opens in a new tab)</span></a>
@@ -352,24 +398,16 @@
             <p class="card__meta" data-fresha="s:24341442"><strong class="price">Free</strong><span>10 min</span></p>
           </div>
           <div class="card__body">
-            <p>Needed 48 hours before any lash lift, brow lamination or tinting appointment.</p>
+            <!-- CONFIRM with Lauren: brow lamination was taken out here because it is not on the treatment list. Put it back if she offers it. -->
+            <p>Needed 48 hours before any lash lift or tinting appointment, including Signature Brows.</p>
           </div>
           <div class="card__actions">
             <a class="btn" href="https://www.fresha.com/a/by-laurenemily-stafford-archford-gardens-ejxsmpq6/booking?offerItemId=s:24341442" target="_blank" rel="noopener">Book on Fresha<span class="visually-hidden">: Patch test</span><span class="visually-hidden"> (opens in a new tab)</span></a>
           </div>
         </article>
+        <p class="back-link"><a href="#types">Back to treatment types</a></p>
       </div>
     </section>
-    <aside class="help-card" aria-labelledby="help-title">
-      <div>
-        <h2 id="help-title">Not sure which to choose?</h2>
-        <p>Book Begin your skin journey and I'll choose the right treatment for your skin on the day, or send me a message.</p>
-      </div>
-      <div class="help-card__actions">
-        <a class="btn btn--on-dark" href="https://www.fresha.com/a/by-laurenemily-stafford-archford-gardens-ejxsmpq6/booking?offerItemId=s:25664418" target="_blank" rel="noopener">Book Begin your skin journey<span class="visually-hidden"> (opens in a new tab)</span></a>
-        <a class="btn btn--ghost-light" href="contact.html">Send me a message</a>
-      </div>
-    </aside>
     <p class="small price-note">Prices are kept up to date on Fresha. If a price here ever differs, Fresha is right.</p>
   </div>
 
@@ -378,7 +416,7 @@
 <footer class="site-footer">
   <div class="container site-footer__top">
     <div class="site-footer__intro">
-      <p class="site-footer__line">Your little space to slow down.</p>
+      <p class="site-footer__line">Your little space to slow down</p>
       <a class="btn btn--on-dark" href="https://www.fresha.com/a/by-laurenemily-stafford-archford-gardens-ejxsmpq6/booking" target="_blank" rel="noopener">Book on Fresha<span class="visually-hidden"> (opens in a new tab)</span></a>
     </div>
     <div class="site-footer__cols">
