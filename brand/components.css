@@ -407,8 +407,17 @@ html { scroll-padding-top: calc(4rem + var(--space-10)); }
 }
 
 /* ---------- Quote and rating ---------- */
-.rating { display: flex; align-items: baseline; flex-wrap: wrap; gap: var(--space-2) var(--space-3); margin: 0 0 var(--space-6); }
-.rating__score { font-family: var(--font-display); font-size: var(--text-4xl); line-height: 1; color: var(--color-accent); }
+/* The 5.0 sits in a deep sage seal: a filled circle with a fine ring around it */
+.rating { display: flex; align-items: center; flex-wrap: wrap; gap: var(--space-3) var(--space-5); margin: 0 0 var(--space-6); }
+.rating__score {
+  display: grid; place-items: center; flex: none;
+  width: 4.5rem; aspect-ratio: 1; border-radius: 50%;
+  margin: 4px;   /* room for the ring */
+  padding-top: 0.06em;   /* Lancelot's figures sit high in their box */
+  background: var(--color-accent); color: var(--color-accent-text);
+  outline: var(--border-width) solid var(--color-accent); outline-offset: 3px;
+  font-family: var(--font-display); font-size: var(--text-2xl); line-height: 1;
+}
 .rating__label { font-size: var(--text-sm); color: var(--color-text-muted); }
 
 /* Statement quote: one review as a large line of Lancelot in deep sage,
