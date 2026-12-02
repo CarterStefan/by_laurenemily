@@ -53,10 +53,9 @@
   max-width: 17ch; text-wrap: balance; margin-bottom: var(--space-5);   /* two lines on wider screens */
 }
 .hero--full .hero__lead { font-family: var(--font-subhead); font-size: var(--text-lg); letter-spacing: 0.01em; max-width: 30ch; margin: 0; }
-.hero__script { color: var(--color-text-on-photo); }
 
 /* Entrance: the photo settles from a slight zoom, the headline rises word by
-   word from behind its own baseline, then the script, lead and booking card
+   word from behind its own baseline, then the lead and booking card
    drift up in turn. CSS only; with reduced motion everything simply appears. */
 .hero__word { display: inline-block; }
 @media (prefers-reduced-motion: no-preference) {
@@ -70,7 +69,6 @@
     animation: hero-word 1.2s var(--ease-lux) both;
     animation-delay: calc(450ms + var(--i) * 95ms);
   }
-  .hero__script { animation: hero-float 1.4s var(--ease-lux) 250ms both; }
   .hero--full .hero__lead { animation: hero-float 1.4s var(--ease-lux) 1100ms both; }
   .hero-card { animation: hero-float 1.4s var(--ease-lux) 1350ms both; }
   .site-header--over .site-header__bar { animation: hero-fade 1.2s var(--ease-lux) 150ms both; }
