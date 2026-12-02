@@ -5,5 +5,4 @@ Disallow: /
 # LAUNCH: replace everything above with these rules (uncomment them).
 # User-agent: *
 # Allow: /
-# Disallow: /brand/
 # Sitemap: https://<domain>/sitemap.xml

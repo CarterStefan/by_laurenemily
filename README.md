@@ -38,10 +38,10 @@ While the site is a preview, every page sits behind a password screen (`js/gate.
 ## Before launch
 
 - Replace `YOUR_FORM_ID` in `contact.html` with a Formspree form that sends to Lauren's email.
-- Set the domain: add canonical links, make `og:url` and `og:image` absolute, add `sitemap.xml` and the Sitemap line in `robots.txt`.
-- Confirm opening hours, product brands, vegan and cruelty-free status, what to bring, and gift voucher details.
+- Set the domain: in `404.html` replace every `/by_laurenemily/` with `/` (its paths are absolute so it keeps its styles at any missed address), add canonical links, make `og:url` and `og:image` absolute, add `sitemap.xml` and the Sitemap line in `robots.txt`.
+- Confirm product brands, vegan and cruelty-free status, what to bring, and gift voucher details.
 - Fill every `<mark class="tbc">` box: training and insurance, payment and cancellation terms, whether a Fresha account is needed, downtime, how consultations work for microneedling and peels, pregnancy positioning and timing, the practical questions about bringing a baby, voucher terms and an email address. None may remain at launch.
-- Fresha listing name: if it changes from By.LaurenEmily, update the booking hand-off lines (search for `listed as By.LaurenEmily`). The listing web address also contains a street name; check what Fresha shows publicly.
+- Fresha listing name: if it changes from By.LaurenEmily, update the booking hand-off lines (search for `listed as By.LaurenEmily`).
 - Swap the Instagram bio link from the old Sage Beauty Fresha page to this site or the By.LaurenEmily Fresha page.
 - Get the illustrated logo as SVG (or PNG at 1000px+, transparent) and replace `images/brand/pod-door-illustration.webp` (cut from a 432px file, so soft on high-resolution screens). Also use it for the favicon and social card.
 - Ask whether Lauren has, or wants, web licences for Optima and Handsome; until then Belleza and Sacramento stand in.

@@ -6,7 +6,7 @@ Taken from the discovery call (29 November 2026), then updated from Lauren's bra
 
 - **In her words:** "Your little space to slow down. A cosy, home-based beauty retreat in Stafford focused on relaxation and results-focused skincare."
 - **Who:** Lauren, owner and therapist. Works alone. Sole trader.
-- **Where:** A garden pod at her home in Stafford (ST18, Milwich area). Women only, parking available. The site shows the area only; the full address is given after booking.
+- **Where:** A garden pod at her home, listed as Archford Gardens, Stafford, England. Women only, parking available. The site shows the street; the full address is given after booking.
 - **Name:** The Little Green Pod by.LaurenEmily, from her brand guidelines (November 2026). On the discovery call it was By.LaurenEmily, which is still the name of her Fresha listing. The old name, Sage Beauty, is retired.
 
 ## The site
@@ -36,7 +36,6 @@ Taken from the discovery call (29 November 2026), then updated from Lauren's bra
 
 ## Still to confirm with Lauren
 
-- Opening hours: Fresha shows Mon and Fri 10am to 8pm, Sat and Sun 10am to 4pm, but its summary says Mon to Fri 10 to 8.
 - The booking link in her Instagram bio goes to the old Sage Beauty Fresha page.
 - Whether she sells gift vouchers, and how.
 - Product brands she uses, and whether they are vegan, cruelty free and suitable for sensitive skin (all common client questions).
