@@ -3,6 +3,7 @@ exclude:
   - client-notes
   - client-docs
   - unslop
+  - video
   - scripts
   - DESIGN.md
   - README.md

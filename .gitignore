@@ -11,3 +11,6 @@ client-docs/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Case study pack: screens, reel and notes for the portfolio (large, and private)
+portfolio-pack/
