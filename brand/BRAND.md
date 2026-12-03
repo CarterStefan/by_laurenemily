@@ -83,7 +83,7 @@ The footer shows the full logo at the width of the page: the illustration, then 
 ## Signature details
 
 - **The arch:** from the pod door, as on the logo and the guidelines' colour swatches. Photos beside text run to the edge of the screen with the pod's curved edge on the text side. Gallery photos on The pod page stay plain rectangles.
-- **The olive sprig:** a small line drawing above headings that open a new topic, like the sprigs on the mood board. One per screen at most.
+- **No olive sprig.** The small sprig drawing that sat above headings was removed from the site on 3 December 2026. Do not bring it back.
 - **Line-drawn flowers:** the guidelines' daisies and sunflowers are not on the site yet. They need Lauren's or Emilie's original artwork.
 
 ## Images

@@ -8,7 +8,7 @@ From Lauren's brand guidelines (The Emilie Edit), November 2026. Values in `bran
 - **Character:** Calm and professional, natural and motherly, with a quietly luxurious finish.
 - **World:** The little green pod itself: sage arch, cream door, wreath, potted olive trees, warm wood inside. Line-drawn daisies and sprigs on cream.
 - **Moments:** Her own photos of the pod and treatments, full-bleed with white Lancelot text over them. The 5.0 Fresha rating. A few words of script, "a place for wellness".
-- **Signature:** The arch of the pod door, as in the logo and the guidelines' arched colour swatches. The olive sprig is a quiet second.
+- **Signature:** The arch of the pod door, as in the logo and the guidelines' arched colour swatches.
 
 ## Surface
 

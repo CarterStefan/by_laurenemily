@@ -37,7 +37,7 @@
   --color-surface-page: var(--palette-paper);
   --color-surface-raised: var(--palette-cream);
   --color-surface-field: var(--palette-paper);
-  --color-surface-fill: var(--palette-sage);           /* sage bands, ornaments; never a text colour */
+  --color-surface-fill: var(--palette-sage);           /* sage bands; never a text colour */
   --color-surface-quiet: var(--palette-greysage);      /* grey sage decoration */
   --color-surface-photo: var(--palette-sage-700);      /* behind photos while they load */
   --color-surface-inverse: var(--palette-olive);
