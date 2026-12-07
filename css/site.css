@@ -29,9 +29,15 @@
 }
 /* An even sage wash over the whole photo, deeper at the top behind the navbar
    and towards the bottom where the words sit. On phones the words stack higher,
-   over the pale brick, so the lower shade reaches further up. */
+   over the pale brick, so the lower shade reaches further up. On top, a soft
+   vignette darkens the corners and leaves the door, at the photo's focal
+   point, clear. */
+.hero--full {
+  --hero-vignette: radial-gradient(ellipse at 50% 40%, transparent 45%, var(--color-photo-vignette) 100%);
+}
 .hero--full::after {
   background:
+    var(--hero-vignette),
     linear-gradient(to bottom, var(--color-photo-scrim) 0%, var(--color-photo-scrim) 3rem, transparent 10rem),
     linear-gradient(to top, var(--color-photo-scrim) 0%, var(--color-photo-scrim) 45%, transparent 90%),
     var(--color-photo-dim);
@@ -39,6 +45,7 @@
 @media (min-width: 48rem) {
   .hero--full::after {
     background:
+      var(--hero-vignette),
       linear-gradient(to bottom, var(--color-photo-scrim) 0%, var(--color-photo-scrim) 3rem, transparent 10rem),
       linear-gradient(to top, var(--color-photo-scrim) 0%, var(--color-photo-scrim) 20%, transparent 65%),
       var(--color-photo-dim);

@@ -58,6 +58,7 @@
   --color-error-surface: var(--palette-clay-50);
   --color-photo-scrim: rgb(58 62 50 / 0.6);            /* olive, laid over photos under white text */
   --color-photo-dim: rgb(62 82 66 / 0.45);             /* sage wash over the whole home hero photo; tones down the pale brick */
+  --color-photo-vignette: rgb(58 62 50 / 0.45);        /* olive, darkens the corners of the home hero photo */
   --color-surface-glass: rgb(70 74 61 / 0.92);         /* dark olive panel over a photo (hero booking card), solid enough to need no blur */
 
   /* Type: Lancelot for large headings only (32px and up), Optima (Belleza) for
