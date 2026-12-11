@@ -26,7 +26,7 @@ Stylesheets load in this order on every page: tokens, fonts, components, site.
 - Reviews: copied word for word from Fresha. Update them by copying, never by rewording.
 - Photos: Lauren's photoshoot (6000 by 4000px originals in `client-docs/photos/`). To add or change one, export it as WebP at 480, 800, 1200 and 1600px wide into `images/photos/` and update the `srcset`.
 
-Search the HTML for `CONFIRM` (facts to check with Lauren) and `LAUNCH` (jobs before going live). Facts still missing also show on the preview as dashed `<mark class="tbc">CONFIRM: …</mark>` boxes, so Lauren can see them in place.
+Search the HTML for `CONFIRM` (facts to check with Lauren), `LAUNCH` (jobs before going live) and `PARKED` (set aside for now, not blocking launch). Facts still missing also show on the preview as dashed `<mark class="tbc">CONFIRM: …</mark>` boxes, so Lauren can see them in place.
 
 ## Preview password
 
@@ -40,7 +40,7 @@ While the site is a preview, every page sits behind a password screen (`js/gate.
 - Replace `YOUR_FORM_ID` in `contact.html` with a Formspree form that sends to Lauren's email.
 - Set the domain: in `404.html` replace every `/by_laurenemily/` with `/` (its paths are absolute so it keeps its styles at any missed address), add canonical links, make `og:url` and `og:image` absolute, swap the preview address in the home page's structured data for the domain, add `sitemap.xml` and the Sitemap line in `robots.txt`.
 - Confirm product brands, vegan and cruelty-free status, what to bring, and gift voucher details.
-- Fill every `<mark class="tbc">` box: training and insurance, payment and cancellation terms, whether a Fresha account is needed, downtime, how consultations work for microneedling and peels, pregnancy positioning and timing, the practical questions about bringing a baby, voucher terms and an email address. None may remain at launch.
+- Fill every `<mark class="tbc">` box: cancellation terms. None may remain at launch.
 - Fresha listing name: if it changes from By.LaurenEmily, update the booking hand-off lines (search for `listed as By.LaurenEmily`).
 - Swap the Instagram bio link from the old Sage Beauty Fresha page to this site or the By.LaurenEmily Fresha page.
 - Get the illustrated logo as SVG (or PNG at 1000px+, transparent) and replace `images/brand/pod-door-illustration.webp` (cut from a 432px file, so soft on high-resolution screens). Also use it for the favicon and social card.
