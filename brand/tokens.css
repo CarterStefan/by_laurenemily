@@ -81,6 +81,7 @@
   --leading-tight: 1.1;
   --leading-body: 1.6;
   --weight-regular: 400;
+  --weight-medium: 500;    /* Cabin only: FAQ questions, so they stand apart from the answers at the same size */
   --weight-bold: 600;      /* Cabin: buttons, labels, strong. Lancelot and Belleza have one weight */
   --tracking-display: 0;
   --tracking-label: 0.06em;

@@ -40,7 +40,7 @@ While the site is a preview, every page sits behind a password screen (`js/gate.
 - Replace `YOUR_FORM_ID` in `contact.html` with a Formspree form that sends to Lauren's email.
 - Set the domain: in `404.html` replace every `/by_laurenemily/` with `/` (its paths are absolute so it keeps its styles at any missed address), add canonical links, make `og:url` and `og:image` absolute, swap the preview address in the home page's structured data for the domain, add `sitemap.xml` and the Sitemap line in `robots.txt`.
 - Confirm product brands, vegan and cruelty-free status, what to bring, and gift voucher details.
-- Fill every `<mark class="tbc">` box: cancellation terms. None may remain at launch.
+- Every `<mark class="tbc">` box is filled. Keep it that way: none may remain at launch.
 - Fresha listing name: if it changes from By.LaurenEmily, update the booking hand-off lines (search for `listed as By.LaurenEmily`).
 - Swap the Instagram bio link from the old Sage Beauty Fresha page to this site or the By.LaurenEmily Fresha page.
 - Get the illustrated logo as SVG (or PNG at 1000px+, transparent) and replace `images/brand/pod-door-illustration.webp` (cut from a 432px file, so soft on high-resolution screens). Also use it for the favicon and social card.
